@@ -1,0 +1,79 @@
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap);
+}
+.education-group {
+  border-top: var(--line);
+  padding: 20px 0;
+}
+.education-group h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+.education-group h4 {
+  display: block;
+  font-size: 17px;
+  line-height: 1.45;
+}
+.education-group p {
+  font-size: var(--font-size-secondary);
+  line-height: var(--line-height-card);
+  margin: 5px 0 0;
+}
+.education-meta {
+  color: var(--muted);
+  font-size: 13px;
+}
+.language-list {
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+.language-list dt {
+  font-weight: var(--font-weight-semibold);
+  color: var(--ink);
+  font-size: var(--font-size-secondary);
+}
+.language-list dd {
+  font: inherit;
+  font-size: var(--font-size-secondary);
+  letter-spacing: normal;
+  color: var(--muted);
+  margin: 3px 0 0;
+}
+.course + .course {
+  margin-top: 22px;
+}
+@media screen and (max-width: 740px) {
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.education-group .education-identity {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 7px;
+}
+.credential-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 10px;
+}
+.credential-links a {
+  color: var(--active);
+  min-height: 44px;
+  font-size: 13px;
+}
+.credential-links a svg {
+  width: 14px;
+  height: 14px;
+}
+.credential-links a:hover {
+  text-decoration: underline;
+}

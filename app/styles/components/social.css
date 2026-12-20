@@ -1,0 +1,30 @@
+@media screen and (max-width: 960px) {
+  .social a {
+    padding: 0 9px;
+  }
+  .social {
+    gap: 8px;
+  }
+}
+@media screen and (max-width: 510px) {
+  .social,
+  footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .social a:last-child {
+    grid-column: 1/-1;
+  }
+  footer a {
+    justify-content: start;
+  }
+  footer a:last-child {
+    margin: 0;
+  }
+}
+@media print {
+  #research,
+  .research-link {
+    display: none;
+  }
+}

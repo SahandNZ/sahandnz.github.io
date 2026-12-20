@@ -1,0 +1,31 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#faf9f6, #191a18);
+  --surface: light-dark(white, #232421);
+  --ink: light-dark(#20211e, #faf9f6);
+  --muted: light-dark(#565852, #c0c1bb);
+  --accent: light-dark(#e75026, #ff8055);
+  --active: light-dark(#ac3210, #ff916c);
+  --line: 1px solid light-dark(#dcdcd5, #40413c);
+  --radius: 16px;
+  --gap: clamp(16px, 2vw, 28px);
+  --space: clamp(48px, 6vw, 88px);
+  --shadow: 0 8px 24px #1112;
+  --control: 44px;
+  --offset: 73px;
+  --container-max-width: 1120px;
+  --container-width: 90%;
+  --header-height: 72px;
+  --button-radius: 9px;
+  --control-border: 1px solid light-dark(#c7c8c1, #62635d);
+  --font-metadata: 'Courier New', monospace;
+  --font-size-caption: 12px;
+  --font-size-secondary: 14px;
+  --font-weight-semibold: 600;
+  --line-height-body: 1.6;
+  --line-height-card: 1.55;
+  --icon-gap: 8px;
+  --transition-theme: 0.22s;
+  --transition-control: 0.2s;
+  scroll-padding-top: var(--offset);
+}

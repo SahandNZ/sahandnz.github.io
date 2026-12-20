@@ -1,0 +1,61 @@
+.brand-icon {
+  flex: none;
+  object-fit: contain;
+}
+.header-profiles {
+  display: none;
+}
+@media screen and (min-width: 1100px) {
+  .header-profiles {
+    display: flex;
+  }
+  .header-profiles a {
+    width: var(--control);
+    border-radius: var(--button-radius);
+  }
+  .header-profiles a:hover:not(:focus-visible) {
+    background: var(--surface);
+    outline: var(--line);
+  }
+}
+#experience h3,
+.category h3,
+li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.card h4 {
+  justify-content: start;
+  gap: clamp(5px, 0.7vw, 9px);
+}
+.card h4 > svg:last-child {
+  flex: none;
+  margin-left: auto;
+}
+.skill-list {
+  display: flex;
+  gap: 10px 22px;
+  flex-wrap: wrap;
+  margin: 0;
+  color: var(--ink);
+  font: inherit;
+}
+.meta li {
+  min-height: 28px;
+}
+.research-card li {
+  gap: 6px;
+}
+@media print {
+  .skill-list,
+  .skill-list li {
+    display: inline;
+  }
+  .skill-list li + li:before {
+    content: ', ';
+  }
+  .meta li {
+    min-height: 0;
+  }
+}

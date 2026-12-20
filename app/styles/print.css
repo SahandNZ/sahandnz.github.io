@@ -1,0 +1,103 @@
+@page {
+  size: A4;
+  margin: 11mm 13mm;
+}
+@media print {
+  :root,
+  :root[data-theme] {
+    color-scheme: light;
+    --control: 0;
+  }
+  body {
+    background: white;
+    font-size: 10pt;
+  }
+  main {
+    width: 100%;
+  }
+  header,
+  figure,
+  .social,
+  .stats,
+  footer,
+  small,
+  a svg,
+  .skip,
+  .header-profiles,
+  h1 br,
+  .category .date,
+  .card img,
+  .card p,
+  .brand-icon {
+    display: none;
+  }
+  aside {
+    display: block;
+    font-size: 9pt;
+  }
+  .hero {
+    display: block;
+    padding: 0;
+  }
+  h1 {
+    font-size: 24pt;
+    margin: 0 0 6px;
+  }
+  .hero h2,
+  section[id] > h2 {
+    font-size: 14pt;
+    margin-bottom: 8px;
+  }
+  .company-description {
+    display: none;
+  }
+  .hero p,
+  p {
+    font-size: 9pt;
+    margin: 4px 0;
+    line-height: 1.4;
+  }
+  section[id] {
+    padding-top: 12px;
+  }
+  article,
+  #skills article,
+  .collection {
+    display: grid;
+    grid-template-columns: 27% auto;
+    gap: 0;
+    padding: 5px 0;
+  }
+  h3,
+  h3 a,
+  #skills h3 {
+    font-size: 11pt;
+    margin: 0;
+  }
+  .date,
+  ul {
+    font-size: 8pt;
+    letter-spacing: 0;
+    margin: 0;
+    line-height: 1.25;
+  }
+  .category {
+    margin: 0;
+  }
+  .category h3 {
+    font-size: 9pt;
+  }
+  .cards {
+    display: flex;
+    gap: 14px;
+  }
+  .card,
+  .card > div,
+  h4 {
+    border: 0;
+    margin: 0;
+    padding: 0;
+    font-size: 9pt;
+    letter-spacing: 0;
+  }
+}

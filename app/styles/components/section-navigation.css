@@ -1,0 +1,72 @@
+.section-dots {
+  display: none;
+}
+@media screen and (min-width: 960px) and (min-height: 390px) {
+  .section-dots {
+    position: fixed;
+    right: clamp(8px, 1.1vw, 24px);
+    top: calc(50% + var(--offset) / 2);
+    transform: translateY(-50%);
+    display: grid;
+    border: var(--line);
+    border-radius: 99px;
+    padding-block: 5px;
+    background: var(--surface);
+  }
+  .section-dots a {
+    position: relative;
+    width: 26px;
+    min-height: 30px;
+    border-radius: 99px;
+  }
+  .section-dots a::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background: var(--muted);
+    opacity: 0.55;
+    border-radius: 99px;
+  }
+  .section-dots a:is(:hover, :focus-visible)::before {
+    opacity: 1;
+  }
+  .section-dots [aria-current]::before {
+    height: 18px;
+    background: var(--accent);
+    opacity: 1;
+  }
+  .section-dots span {
+    position: absolute;
+    right: calc(100% + 10px);
+    padding: 5px 10px;
+    white-space: nowrap;
+    border: var(--line);
+    border-radius: 7px;
+    background: var(--surface);
+    color: var(--ink);
+    font-size: var(--font-size-caption);
+    pointer-events: none;
+    opacity: 0;
+  }
+  .section-dots a:is(:hover, :focus-visible) span {
+    opacity: 1;
+  }
+}
+@media screen and (min-width: 960px) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-snap-type: y proximity;
+  }
+  main > section {
+    scroll-snap-align: start;
+  }
+  footer {
+    scroll-snap-align: end;
+  }
+  .section-dots a::before,
+  .section-dots span {
+    transition:
+      height 0.18s,
+      opacity 0.18s,
+      background-color 0.18s;
+  }
+}
