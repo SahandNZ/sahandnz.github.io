@@ -121,15 +121,15 @@ export const stats = [
   ['40', '%+', 'API throughput increase'],
 ]
 export const skills = [
-  ['Backend', 'Python, FastAPI, Django, Celery, REST APIs'],
-  ['Cloud & DevOps', 'Kubernetes, Docker, Helm, GitLab CI, Linux'],
-  ['Platform & Infrastructure', 'VMware ESXi, pfSense, Networking'],
-  ['Databases', 'PostgreSQL, Redis, ClickHouse, Elasticsearch'],
+  ['Backend & Scripting', 'Python, Bash, FastAPI, Django, Celery, REST APIs'],
+  ['Containers & Orchestration', 'Kubernetes, Helm, Docker, Docker Compose, Flannel, Longhorn'],
+  ['CI/CD & Automation', 'GitLab CI, GitLab Runner, GitHub Actions, Git, Terraform, Ansible'],
+  ['Platform & Infrastructure', 'Linux, VMware ESXi'],
+  ['Networking & Security', 'Networking, Nginx, Traefik, pfSense, Firewalls, Routing, IPsec VPN, SSL/TLS, DNS, CDN'],
+  ['Cloud Platforms', 'AWS, Google Cloud Platform, Microsoft Azure, Hetzner, OVHcloud, Cloudflare'],
+  ['Databases & Data Infrastructure', 'PostgreSQL, Redis, Elasticsearch, PostGIS, InfluxDB, Chroma, ClickHouse'],
   ['Object Storage', 'MinIO, SeaweedFS'],
-  [
-    'Education',
-    'BSc in Computer Engineering, Iran University of Science and Technology (2018–2023)',
-  ],
+  ['Education', 'BSc in Computer Engineering, Iran University of Science and Technology (2018–2023)'],
 ]
 export const name = 'Sahand Nazarzadeh Dinar'
 export const role = 'Backend & Platform Engineer'
