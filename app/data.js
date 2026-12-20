@@ -98,11 +98,41 @@ export const intro =
 
 export const huggingFace = 'https://huggingface.co/SahandNZ'
 export const research = [
+  // FinTorch retains Finbright attribution. Obtain explicit publication approval
+  // after ownership and redistribution permissions have been resolved.
+  {
+    title: 'FinTorch',
+    category: 'Python Package',
+    platform: 'GitHub',
+    publisher: 'SahandNZ/fintorch',
+    url: 'https://github.com/SahandNZ/fintorch',
+    cta: 'View Repository',
+    description:
+      'A Python framework for financial machine learning, market data processing, and quantitative strategy backtesting.',
+    tags: ['Python', 'PyTorch', 'NumPy', 'Pandas', 'Quantitative Finance'],
+  },
+  {
+    title: 'PyCCX',
+    category: 'Python Package',
+    platform: 'GitHub',
+    publisher: 'SahandNZ/pyccx',
+    url: 'https://github.com/SahandNZ/pyccx',
+    cta: 'View Repository',
+    description:
+      'A modular Python SDK for cryptocurrency exchange integration, real-time market data, and trading operations.',
+    tags: ['Python', 'REST API', 'WebSocket', 'Binance', 'Bitget'],
+  },
   {
     title: 'Crypto News & Price Momentum Dataset',
     category: 'Dataset',
     platform: 'Hugging Face',
     publisher: 'SahandNZ',
+    links: [
+      {
+        label: 'GitHub Repository',
+        url: 'https://github.com/SahandNZ/cryptonews-articles-with-price-momentum-labels',
+      },
+    ],
     url: 'https://huggingface.co/datasets/SahandNZ/cryptonews-articles-with-price-momentum-labels',
     description:
       'Cryptocurrency news articles with price momentum labels for financial machine learning research.',

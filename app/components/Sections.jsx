@@ -170,7 +170,7 @@ export function Projects() {
     <section id="projects">
       <h2>Selected projects</h2>
       <a className="research-link" href="#research">
-        Open Source &amp; Research ↓
+        Software &amp; Research ↓
       </a>
       <ProjectCollection
         title="Independent &amp; Open Source"

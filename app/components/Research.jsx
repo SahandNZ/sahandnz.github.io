@@ -13,6 +13,7 @@ export function ResearchCard({ entry }) {
     tags,
     details,
   } = entry
+  const technologyIcons = ['Python', 'PyTorch', 'NumPy', 'Pandas', 'Binance']
   const action = entry.cta ?? 'View Dataset'
   return (
     <article className="research-card">
@@ -31,7 +32,9 @@ export function ResearchCard({ entry }) {
         <ul aria-label="Topics" className="research-tags">
           {tags.map((tag) => (
             <li key={tag}>
-              {tag === 'Python' && <BrandIcon name={tag} size={14} />}
+              {technologyIcons.includes(tag) && (
+                <BrandIcon name={tag} size={14} />
+              )}
               {tag}
             </li>
           ))}
@@ -67,6 +70,11 @@ export function ResearchCard({ entry }) {
         <External href={url} label={action + ' — ' + title}>
           {action}
         </External>
+        {entry.links?.map(({ label, url }) => (
+          <External key={url} href={url} label={label + ' — ' + title}>
+            {label}
+          </External>
+        ))}
       </div>
     </article>
   )
@@ -75,10 +83,8 @@ export function ResearchCard({ entry }) {
 export function Research() {
   return (
     <section id="research" aria-labelledby="research-title">
-      <h2 id="research-title">Open Source &amp; Research</h2>
-      <p>
-        Public datasets, research experiments, and open-source contributions.
-      </p>
+      <h2 id="research-title">Software &amp; Research</h2>
+      <p>Python packages, public datasets, and research software.</p>
       <div className="research-grid">
         {research.map((entry) => (
           <ResearchCard key={entry.url} entry={entry} />
