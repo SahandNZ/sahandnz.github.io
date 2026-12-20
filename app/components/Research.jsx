@@ -1,5 +1,7 @@
 import BrandIcon from './BrandIcon'
 import TechnologyList from './TechnologyList'
+import Card from './Card'
+import { MetadataList } from './Metadata'
 import { research } from '../data/research'
 import { ExternalLink, LabeledLinks } from './Links'
 
@@ -16,7 +18,7 @@ export function ResearchCard({ entry }) {
   } = entry
   const action = entry.cta ?? 'View Dataset'
   return (
-    <article
+    <Card
       className={
         entry.layoutVariant === 'wide'
           ? 'research-card research-card-wide'
@@ -56,16 +58,7 @@ export function ResearchCard({ entry }) {
       </div>
       {(details?.length > 0 || entry.upstream) && (
         <div className="research-metadata">
-          {details?.length > 0 && (
-            <dl>
-              {details.map(({ label, value }) => (
-                <div key={label}>
-                  <dt>{label}</dt>
-                  <dd>{value}</dd>
-                </div>
-              ))}
-            </dl>
-          )}
+          {details?.length > 0 && <MetadataList items={details} />}
           {entry.upstream && (
             <p className="upstream">
               Forked from{' '}
@@ -82,7 +75,7 @@ export function ResearchCard({ entry }) {
         </ExternalLink>
         {entry.links && <LabeledLinks links={entry.links} context={title} />}
       </div>
-    </article>
+    </Card>
   )
 }
 

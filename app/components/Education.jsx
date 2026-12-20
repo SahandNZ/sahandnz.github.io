@@ -1,6 +1,7 @@
 import { education, languages } from '../data/education'
 import { courses } from '../data/certifications'
 import BrandIcon from './BrandIcon'
+import { IconText, MetadataList } from './Metadata'
 import { ExternalLink, LabeledLinks } from './Links'
 
 export function Education() {
@@ -14,7 +15,10 @@ export function Education() {
         <div>
           <div className="education-group">
             <h3>
-              <BrandIcon name="Education" size={20} /> Education
+              <IconText icon="Education" size={20}>
+                {' '}
+                Education
+              </IconText>
             </h3>
             <h4 className="education-identity">
               <BrandIcon name="University" size={19} />
@@ -28,23 +32,18 @@ export function Education() {
           </div>
           <div className="education-group">
             <h3>
-              <BrandIcon name="Languages" size={20} />
-              Languages
+              <IconText icon="Languages" size={20}>
+                Languages
+              </IconText>
             </h3>
-            <dl className="language-list">
-              {languages.map(({ language, level }) => (
-                <div key={language}>
-                  <dt>{language}</dt>
-                  <dd>{level}</dd>
-                </div>
-              ))}
-            </dl>
+            <MetadataList className="language-list" items={languages} />
           </div>
         </div>
         <div className="education-group">
           <h3>
-            <BrandIcon name="Courses & Certifications" size={20} />
-            Courses &amp; Certifications
+            <IconText icon="Courses & Certifications" size={20}>
+              Courses &amp; Certifications
+            </IconText>
           </h3>
           {courses.map((course) => (
             <div className="course" key={course.title}>

@@ -1,6 +1,8 @@
 import { images, portrait } from '../assets'
 import BrandIcon from './BrandIcon'
 import TechnologyList from './TechnologyList'
+import Card from './Card'
+import { DateRange } from './Metadata'
 import { jobs } from '../data/experience'
 import { stats, name, role, location, intro } from '../data/profile'
 import { skills } from '../data/skills'
@@ -56,10 +58,6 @@ export function Hero() {
   )
 }
 
-function employmentPeriod(range) {
-  return range.replace(/\b\d{1,2} (?=[A-Z][a-z]{2} \d{4})/g, '')
-}
-
 export function Experience() {
   return (
     <section id="experience">
@@ -80,7 +78,7 @@ export function Experience() {
         }) => (
           <article key={company}>
             <div className="meta">
-              <div className="date">{employmentPeriod(date)}</div>
+              <DateRange range={date} />
               <TechnologyList items={stack} />
             </div>
             <div>
@@ -123,7 +121,7 @@ export function Experience() {
 function ProjectCard({ name, domain, slug, description, technical }) {
   const image = images + 'projects/' + slug
   return (
-    <ExternalLink className="card" href={'https://' + domain} arrow={false}>
+    <Card className="card" href={'https://' + domain}>
       <img
         loading="lazy"
         decoding="async"
@@ -157,7 +155,7 @@ function ProjectCard({ name, domain, slug, description, technical }) {
           </div>
         )}
       </div>
-    </ExternalLink>
+    </Card>
   )
 }
 function ProjectCollection({ title, items, period }) {
@@ -168,7 +166,7 @@ function ProjectCollection({ title, items, period }) {
           <BrandIcon name={title} size={23} />
           {title}
         </h3>
-        {period && <div className="date">{employmentPeriod(period)}</div>}
+        {period && <DateRange range={period} />}
       </div>
       <div className="cards">
         {items.map((project) => (

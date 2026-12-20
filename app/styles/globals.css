@@ -336,11 +336,13 @@ ul {
   grid-auto-columns: 1fr;
   gap: var(--gap);
 }
-.card {
-  display: block;
+.portfolio-card {
   background: var(--surface);
   border: var(--line);
   border-radius: var(--radius);
+}
+.card {
+  display: block;
   overflow: hidden;
 }
 .card:is(:hover, :focus-visible) {

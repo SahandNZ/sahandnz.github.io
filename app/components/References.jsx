@@ -1,5 +1,7 @@
 import { references } from '../data/references'
 import BrandIcon from './BrandIcon'
+import Card from './Card'
+import { IconText } from './Metadata'
 import { ExternalLink } from './Links'
 
 const referenceLinkTypes = [
@@ -23,7 +25,7 @@ export function References() {
 
 function ReferenceCard({ reference }) {
   return (
-    <article className="reference-card">
+    <Card className="reference-card">
       <div className="reference-header">
         <h3>{reference.name}</h3>
         <p className="reference-relationship">
@@ -58,15 +60,16 @@ function ReferenceCard({ reference }) {
         )}
       </div>
       <ReferenceFooter name={reference.name} links={reference.links} />
-    </article>
+    </Card>
   )
 }
 
 function ReferenceDetail({ icon, children }) {
   return (
     <div className="reference-row">
-      <BrandIcon name={icon} size={16} />
-      <div>{children}</div>
+      <IconText icon={icon} size={16}>
+        <div>{children}</div>
+      </IconText>
     </div>
   )
 }

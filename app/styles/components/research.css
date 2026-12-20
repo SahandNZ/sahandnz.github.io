@@ -22,10 +22,7 @@
   align-items: stretch;
   gap: 10px;
   min-width: 0;
-  background: var(--surface);
   padding: clamp(18px, 1.55vw, 24px);
-  border: var(--line);
-  border-radius: var(--radius);
 }
 .research-card .kind {
   display: flex;
