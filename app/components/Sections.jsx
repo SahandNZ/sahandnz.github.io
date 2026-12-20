@@ -46,9 +46,7 @@ export function Hero() {
             fetchPriority="high"
             alt={name}
           />
-          <figcaption>
-            {location} <span>63°26′ N &nbsp; 10°24′ E</span>
-          </figcaption>
+          <figcaption>{location}</figcaption>
         </figure>
       </section>
       <dl className="stats">

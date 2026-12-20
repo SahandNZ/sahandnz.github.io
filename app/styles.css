@@ -94,7 +94,6 @@ header {
 nav,
 footer,
 .social,
-figcaption,
 .category,
 h4 {
   display: flex;
@@ -170,7 +169,6 @@ button:hover,
   padding: clamp(42px, 5vw, 70px) 0;
 }
 small,
-figcaption,
 .date {
   font:
     600 12px/1.5 'Courier New',
@@ -238,7 +236,6 @@ img:not(.brand-icon) {
 figure img {
   border-radius: var(--radius);
 }
-figcaption,
 .category,
 h4 {
   justify-content: space-between;
@@ -248,7 +245,6 @@ figcaption {
   font-size: 11px;
   margin-top: 14px;
 }
-figcaption span,
 .date,
 ul,
 dt {
@@ -382,9 +378,6 @@ aside {
   display: none;
 }
 @media screen and (max-width: 960px) {
-  figcaption span {
-    display: none;
-  }
   .stats div + div {
     padding-left: 7%;
   }
@@ -458,10 +451,6 @@ aside {
   figcaption {
     display: block;
     margin: 0;
-  }
-  figcaption span {
-    display: block;
-    margin-top: 4px;
   }
   h1 {
     font-size: min(13.5vw, 76px);
