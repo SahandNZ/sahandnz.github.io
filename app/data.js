@@ -8,11 +8,12 @@ export const jobs = [
     company: 'Eosensing',
     website: 'https://eosensing.com/',
     companyDescription: 'Geospatial and environmental technology company.',
-    title: 'Software Developer',
+    title: 'Lead Software Engineer',
     location: 'Trondheim, Norway',
     employmentType: 'Freelance',
     arrangement: 'Remote',
     achievements: [
+      "Led end-to-end software engineering across the company's products, including system architecture, backend services, frontend applications, AI integrations, databases, infrastructure, deployment, and production operations.",
       'Developed three web applications: WildfirePath, EyeShine Alert and MapCanva.',
       'Developed conversational GIS and map-design workflows and plugins connecting MapCanva to Claude and ChatGPT.',
       'Built FastAPI backends and web application components for MapCanva and EyeShine Alert, deploying and operating both products with Docker Compose.',
