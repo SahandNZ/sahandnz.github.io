@@ -108,6 +108,10 @@ export const skills = [
     ],
   },
   {
+    label: 'Python Data Persistence',
+    items: ['pickle', 'shelve'],
+  },
+  {
     label: 'Object Storage',
     items: ['minio', 'seaweedfs'],
   },

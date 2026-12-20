@@ -211,7 +211,7 @@ export const jobs = [
   },
   {
     date: 'Jan 2021 – Sep 2023',
-    company: 'Finbright',
+    company: 'FinBright',
     companyDescription:
       'Low-latency financial data and trading infrastructure.',
     title: 'DevOps & Backend Engineer',
@@ -235,18 +235,7 @@ export const jobs = [
           text: ' with Layer 3 tunnels and maintained production services and infrastructure.',
         },
       ],
-      [
-        {
-          text: 'Redesigned data pipelines using Aerospike native partitioning, reducing ingestion and read latency to ',
-        },
-        {
-          text: 'approximately one-third',
-          emphasis: true,
-        },
-        {
-          text: ' of previous levels.',
-        },
-      ],
+      "Built financial data pipelines using InfluxDB for time-series data, Python's pickle for serialization and shelve for persistent key-value storage.",
     ],
     stack: [
       'python',
@@ -258,7 +247,9 @@ export const jobs = [
       'basics-of-reinforcement-learning',
       'quantitative-finance',
       'vectorized-backtesting',
-      'aerospike',
+      'influxdb',
+      'pickle',
+      'shelve',
       'linux',
       'docker',
       'kubernetes',

@@ -20,7 +20,7 @@ export const references = [
   {
     id: 'reza-entezari-maleki',
     name: 'Reza Entezari-Maleki, PhD',
-    company: 'Finbright',
+    company: 'FinBright',
     professionalRole: 'Founder',
     academic: {
       title:

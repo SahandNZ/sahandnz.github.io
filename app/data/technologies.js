@@ -1,8 +1,4 @@
 export const technologies = {
-  aerospike: {
-    name: 'Aerospike',
-    icon: 'aerospike',
-  },
   'ai-agents': {
     name: 'AI Agents',
     icon: 'bot',
@@ -276,6 +272,10 @@ export const technologies = {
     name: 'PostGIS',
     icon: 'map',
   },
+  pickle: {
+    name: 'pickle',
+    icon: 'binary',
+  },
   postgresql: {
     name: 'PostgreSQL',
     icon: 'postgresql',
@@ -331,6 +331,10 @@ export const technologies = {
   simulation: {
     name: 'Simulation',
     icon: 'activity',
+  },
+  shelve: {
+    name: 'shelve',
+    icon: 'archive',
   },
   'ssl-tls': {
     name: 'SSL/TLS',

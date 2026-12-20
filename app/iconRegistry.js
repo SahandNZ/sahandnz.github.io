@@ -35,6 +35,7 @@ const canonicalIcons = {
   'Platform & Infrastructure': 'server',
   Databases: 'database',
   'Object Storage': 'database',
+  'Python Data Persistence': 'layers',
   Education: 'graduation-cap',
   Dataset: 'database',
   'Public GitHub Repository': 'code-xml',

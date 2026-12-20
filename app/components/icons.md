@@ -19,3 +19,5 @@ Keep SVG view boxes intact. For raster-only sources, use a small lossless WebP w
 - Valkey and Flannel use glyphs from their [official website repository](https://github.com/valkey-io/valkey-io.github.io/blob/main/static/img/Valkey-logo.svg) and [official Flannel logo directory](https://github.com/flannel-io/flannel/tree/master/logos). Chroma uses the glyph paths from its [official documentation logo](https://github.com/chroma-core/chroma/blob/main/docs/mintlify/images/light-logo.svg), with neutral opacity for the overlapping shapes. Brand marks retain their owners’ trademarks and original proportions.
 
 - Bitget uses the exchange mark from [Web3 Icons](https://github.com/0xa3k5/web3icons/blob/main/raw-svgs/exchanges/mono/bitget.svg), with currentColor and the original 24 × 24 geometry. The collection’s MIT license is included.
+
+- Python persistence modules use Lucide conceptual marks: binary for pickle serialization and archive for shelve storage.
