@@ -3,10 +3,6 @@ export const technologies = {
     name: 'AI Agents',
     icon: 'bot',
   },
-  ansible: {
-    name: 'Ansible',
-    icon: 'ansible',
-  },
   'applied-ai': {
     name: 'Applied AI',
     icon: 'brain-circuit',
@@ -339,10 +335,6 @@ export const technologies = {
   'ssl-tls': {
     name: 'SSL/TLS',
     icon: 'lock-keyhole',
-  },
-  terraform: {
-    name: 'Terraform',
-    icon: 'terraform',
   },
   'time-series-forecasting': {
     name: 'Time-Series Forecasting',

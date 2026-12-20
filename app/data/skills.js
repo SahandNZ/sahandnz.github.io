@@ -56,14 +56,7 @@ export const skills = [
   },
   {
     label: 'CI/CD & Automation',
-    items: [
-      'gitlab-ci',
-      'gitlab-runner',
-      'github-actions',
-      'git',
-      'terraform',
-      'ansible',
-    ],
+    items: ['gitlab-ci', 'gitlab-runner', 'github-actions', 'git'],
   },
   {
     label: 'Platform & Infrastructure',

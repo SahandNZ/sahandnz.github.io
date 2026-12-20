@@ -42,39 +42,18 @@ export const jobs = [
     location: 'Tehran, Iran',
     employmentType: 'Full-time',
     achievements: [
-      'Worked on chatbot, agentic AI and retrieval-augmented generation (RAG) systems covering document ingestion, embeddings, retrieval and LLM-generated responses.',
-      'Built FastAPI services, AI and reply workers, document ingestion services and an OpenAI-compatible proxy.',
+      'Implemented document ingestion services, embeddings, retrieval workflows and LLM integrations for chatbot, agentic AI and retrieval-augmented generation (RAG) systems.',
+      'Built FastAPI services and AI and reply workers for AI-powered customer communication, including an OpenAI-compatible proxy.',
       'Conducted prompt engineering and question-answering experiments for the conversational assistant.',
+      'Migrated production data to a PostgreSQL cluster under business-critical deadlines.',
       [
-        {
-          text: 'Operated ',
-        },
-        {
-          text: '300+ production services',
-          emphasis: true,
-        },
-        {
-          text: ', established Kubernetes infrastructure and migrated data to a PostgreSQL cluster under business-critical deadlines.',
-        },
-      ],
-      [
-        {
-          text: 'Built a ',
-        },
-        {
-          text: 'six-node Kubernetes cluster',
-          emphasis: true,
-        },
-        {
-          text: ' with replicated services, ',
-        },
-        {
-          text: 'at least doubling throughput',
-          emphasis: true,
-        },
-        {
-          text: ', and deployed and scaled AI workloads on it.',
-        },
+        { text: 'Built and operated a ' },
+        { text: 'six-node Kubernetes cluster', emphasis: true },
+        { text: ' supporting ' },
+        { text: 'more than 300 production services', emphasis: true },
+        { text: ', with replicated services ' },
+        { text: 'at least doubling throughput', emphasis: true },
+        { text: '. Deployed and scaled AI workloads on the cluster.' },
       ],
       [
         {
@@ -88,10 +67,10 @@ export const jobs = [
           text: '.',
         },
       ],
-      'Automated Kubernetes provisioning with Terraform and Ansible and packaged services with Helm charts.',
+      'Automated Kubernetes provisioning and packaged services with Helm charts.',
       [
         {
-          text: 'Brought virtualization in-house with VMware ESXi and consolidated servers, reducing infrastructure costs by ',
+          text: 'Built and managed in-house virtualization infrastructure with VMware ESXi and consolidated servers, reducing infrastructure costs by ',
         },
         {
           text: 'more than 50%',
@@ -101,7 +80,7 @@ export const jobs = [
           text: '.',
         },
       ],
-      'Secured infrastructure with pfSense, firewall rules, routing and IPsec VPNs.',
+      'Configured networking, firewall policies, routing and IPsec VPNs using pfSense.',
       [
         {
           text: 'Moved content delivery to a CDN and reworked routing with Traefik, reducing page-load times by ',
@@ -127,8 +106,6 @@ export const jobs = [
       'kubernetes',
       'helm',
       'docker',
-      'terraform',
-      'ansible',
       'postgresql',
       'vmware-esxi',
       'pfsense',
