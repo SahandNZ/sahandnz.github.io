@@ -37,7 +37,12 @@ const sections = ['experience', 'projects', 'skills']
 export default function Header({ cv, children }) {
   const [active, setActive] = useState('intro')
   const [links, setLinks] = useState([])
-  const topSection = active === 'research' ? 'projects' : active
+  const topSection =
+    active === 'research'
+      ? 'projects'
+      : active === 'education'
+        ? 'skills'
+        : active
   useEffect(() => {
     const targets = [...document.querySelectorAll('main > section[id]')]
     setLinks(
