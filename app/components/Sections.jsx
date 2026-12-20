@@ -77,7 +77,9 @@ export function Experience() {
           companyDescription,
           title,
           location,
-          text,
+          employmentType,
+          arrangement,
+          achievements,
           stack,
         }) => (
           <article key={company}>
@@ -106,9 +108,14 @@ export function Experience() {
               </div>
               <b>
                 {title}
-                {location && ` · ${location}`}
+
               </b>
-              <p>{text}</p>
+              <p className="employment-context">{[employmentType, arrangement, location].filter(Boolean).join(' · ')}</p>
+              <ul className="achievements">
+                {achievements.map(achievement => (
+                  <li key={achievement}>{achievement.split('**').map((part, index) => index % 2 ? <strong key={index}>{part}</strong> : part)}</li>
+                ))}
+              </ul>
             </div>
           </article>
         ),
