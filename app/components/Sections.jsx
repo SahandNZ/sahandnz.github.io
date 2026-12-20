@@ -64,6 +64,10 @@ export function Hero() {
   )
 }
 
+function employmentPeriod(range) {
+  return range.replace(/\b\d{1,2} (?=[A-Z][a-z]{2} \d{4})/g, '')
+}
+
 export function Experience() {
   return (
     <section id="experience">
@@ -71,7 +75,7 @@ export function Experience() {
       {jobs.map(([date, company, title, text, stack]) => (
         <article key={company}>
           <div className="meta">
-            <div className="date">{date}</div>
+            <div className="date">{employmentPeriod(date)}</div>
             <ul>
               {stack.split(' · ').map((skill) => (
                 <li key={skill}>
@@ -145,7 +149,7 @@ function ProjectCollection({ title, items, period }) {
           <BrandIcon name={title} size={23} />
           {title}
         </h3>
-        {period && <div className="date">{period}</div>}
+        {period && <div className="date">{employmentPeriod(period)}</div>}
       </div>
       <div className="cards">
         {items.map(([name, domain, description]) => (
