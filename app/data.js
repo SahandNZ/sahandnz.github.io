@@ -21,7 +21,8 @@ export const jobs = [
   {
     date: 'Mar 2024 – Aug 2026',
     company: 'ChatYar',
-    companyDescription: 'Enterprise conversational AI and intelligent automation platform.',
+    companyDescription:
+      'Enterprise conversational AI and intelligent automation platform.',
     title: 'DevOps & Platform Engineer',
     location: 'Tehran, Iran',
     employmentType: 'Full-time',
@@ -34,7 +35,8 @@ export const jobs = [
       'Secured infrastructure with pfSense, firewall rules, routing and IPsec VPNs.',
       'Moved content delivery to a CDN and reworked routing with Traefik, reducing page-load times by **approximately 50%**.',
     ],
-    stack: 'Kubernetes · Helm · Docker · Terraform · Ansible · PostgreSQL · VMware ESXi · pfSense · Traefik · Networking · CI/CD',
+    stack:
+      'Kubernetes · Helm · Docker · Terraform · Ansible · PostgreSQL · VMware ESXi · pfSense · Traefik · Networking · CI/CD',
   },
   {
     date: 'Sep 2023 – Mar 2024',
@@ -49,12 +51,14 @@ export const jobs = [
       'Optimized Dockerfiles and container builds, reducing image sizes by **approximately 50%**.',
       'Converted **nearly 100 critical financial API endpoints** to asynchronous execution, increasing throughput by **at least 40%** on the same hardware.',
     ],
-    stack: 'GitLab CI · GitLab Runner · Docker · Python · Asynchronous Programming · REST APIs · PostgreSQL · CI/CD',
+    stack:
+      'GitLab CI · GitLab Runner · Docker · Python · Asynchronous Programming · REST APIs · PostgreSQL · CI/CD',
   },
   {
     date: 'Jan 2021 – Sep 2023',
     company: 'Finbright',
-    companyDescription: 'Low-latency financial data and trading infrastructure.',
+    companyDescription:
+      'Low-latency financial data and trading infrastructure.',
     title: 'DevOps & Backend Engineer',
     location: 'Tehran, Iran',
     employmentType: 'Part-time',
@@ -64,7 +68,8 @@ export const jobs = [
       'Improved connectivity to external services by **approximately 30%** with Layer 3 tunnels and maintained production services and infrastructure.',
       'Redesigned data pipelines using Aerospike native partitioning, reducing ingestion and read latency to **approximately one-third** of previous levels.',
     ],
-    stack: 'Linux · Docker · Kubernetes · Python · Aerospike · CI/CD · Networking · Hybrid Infrastructure · Cloud Infrastructure',
+    stack:
+      'Linux · Docker · Kubernetes · Python · Aerospike · CI/CD · Networking · Hybrid Infrastructure · Cloud Infrastructure',
   },
 ]
 export const independent = [
@@ -81,8 +86,21 @@ export const independent = [
     'Design a geothermal heating and cooling plant with AI agents and evaluate it with a digital twin.',
     {
       context: 'SPE GeoHackathon 2026',
-      contribution: 'Built the backend and background processing, deployed the complete stack behind a reverse proxy and tunnel, and integrated relational, time-series, vector, cache and object storage.',
-      tags: ['Python', 'FastAPI', 'Celery', 'Docker Compose', 'Traefik', 'Cloudflare Tunnel', 'PostgreSQL', 'Redis', 'MinIO', 'InfluxDB', 'Chroma'],
+      contribution:
+        'Built the backend and background processing, deployed the complete stack behind a reverse proxy and tunnel, and integrated relational, time-series, vector, cache and object storage.',
+      tags: [
+        'Python',
+        'FastAPI',
+        'Celery',
+        'Docker Compose',
+        'Traefik',
+        'Cloudflare Tunnel',
+        'PostgreSQL',
+        'Redis',
+        'MinIO',
+        'InfluxDB',
+        'Chroma',
+      ],
     },
   ],
 ]
@@ -99,8 +117,18 @@ export const eosensing = [
     'eyeshine-alert',
     'Warn drivers about wildlife ahead using collision hotspots and live driver reports.',
     {
-      contribution: 'Built the backend, background processing, monitoring dashboard, admin panel and typed API client, integrating geospatial data storage.',
-      tags: ['Python', 'FastAPI', 'Celery', 'PostgreSQL', 'PostGIS', 'Redis', 'MinIO', 'TypeScript'],
+      contribution:
+        'Built the backend, background processing, monitoring dashboard, admin panel and typed API client, integrating geospatial data storage.',
+      tags: [
+        'Python',
+        'FastAPI',
+        'Celery',
+        'PostgreSQL',
+        'PostGIS',
+        'Redis',
+        'MinIO',
+        'TypeScript',
+      ],
     },
   ],
   [
@@ -109,8 +137,16 @@ export const eosensing = [
     'mapcanva',
     'An AI-powered mapping platform for discovering data, performing GIS analysis and designing maps through conversation.',
     {
-      contribution: 'Developed a substantial portion of the application, including the backend, dashboard, interactive map editor, admin panel, Claude and ChatGPT integrations, and deployment.',
-      tags: ['Python', 'React', 'TypeScript', 'Docker Compose', 'GIS', 'Applied AI'],
+      contribution:
+        'Developed a substantial portion of the application, including the backend, dashboard, interactive map editor, admin panel, Claude and ChatGPT integrations, and deployment.',
+      tags: [
+        'Python',
+        'React',
+        'TypeScript',
+        'Docker Compose',
+        'GIS',
+        'Applied AI',
+      ],
     },
   ],
 ]
@@ -122,14 +158,28 @@ export const stats = [
 ]
 export const skills = [
   ['Backend & Scripting', 'Python, Bash, FastAPI, Django, Celery, REST APIs'],
-  ['Containers & Orchestration', 'Kubernetes, Helm, Docker, Docker Compose, Flannel, Longhorn'],
-  ['CI/CD & Automation', 'GitLab CI, GitLab Runner, GitHub Actions, Git, Terraform, Ansible'],
+  [
+    'Containers & Orchestration',
+    'Kubernetes, Helm, Docker, Docker Compose, Flannel, Longhorn',
+  ],
+  [
+    'CI/CD & Automation',
+    'GitLab CI, GitLab Runner, GitHub Actions, Git, Terraform, Ansible',
+  ],
   ['Platform & Infrastructure', 'Linux, VMware ESXi'],
-  ['Networking & Security', 'Networking, Nginx, Traefik, pfSense, Firewalls, Routing, IPsec VPN, SSL/TLS, DNS, CDN'],
-  ['Cloud Platforms', 'AWS, Google Cloud Platform, Microsoft Azure, Hetzner, OVHcloud, Cloudflare'],
-  ['Databases & Data Infrastructure', 'PostgreSQL, Redis, Elasticsearch, PostGIS, InfluxDB, Chroma, ClickHouse'],
+  [
+    'Networking & Security',
+    'Networking, Nginx, Traefik, pfSense, Firewalls, Routing, IPsec VPN, SSL/TLS, DNS, CDN',
+  ],
+  [
+    'Cloud Platforms',
+    'AWS, Google Cloud Platform, Microsoft Azure, Hetzner, OVHcloud, Cloudflare',
+  ],
+  [
+    'Databases & Data Infrastructure',
+    'PostgreSQL, Redis, Elasticsearch, PostGIS, InfluxDB, Chroma, ClickHouse',
+  ],
   ['Object Storage', 'MinIO, SeaweedFS'],
-  ['Education', 'BSc in Computer Engineering, Iran University of Science and Technology (2018–2023)'],
 ]
 export const name = 'Sahand Nazarzadeh Dinar'
 export const role = 'Backend & Platform Engineer'
@@ -218,4 +268,29 @@ export const research = [
       ['First upload', '7 June 2023'],
     ],
   },
+]
+
+export const education = {
+  institution: 'Iran University of Science and Technology (IUST)',
+  degree: 'Bachelor of Science in Computer Engineering',
+  period: '2018 – 2023',
+  location: 'Tehran, Iran',
+  activity: 'Teaching assistant in core computer science courses',
+}
+export const courses = [
+  {
+    title: 'Java Microservices with Spring Boot & Spring Cloud',
+    provider: 'Google Cloud',
+    date: 'September 2026',
+  },
+  {
+    title: 'Data Structures and Algorithms',
+    provider: 'University of California San Diego · Coursera',
+    scope: 'Five courses',
+    date: 'August 2020',
+  },
+]
+export const languages = [
+  ['English', 'Professional working proficiency (B2–C1)'],
+  ['Norwegian', 'Beginner · Currently learning'],
 ]

@@ -106,14 +106,21 @@ export function Experience() {
                 </h3>
                 <p className="company-description">{companyDescription}</p>
               </div>
-              <b>
-                {title}
-
-              </b>
-              <p className="employment-context">{[employmentType, arrangement, location].filter(Boolean).join(' · ')}</p>
+              <b>{title}</b>
+              <p className="employment-context">
+                {[employmentType, arrangement, location]
+                  .filter(Boolean)
+                  .join(' · ')}
+              </p>
               <ul className="achievements">
-                {achievements.map(achievement => (
-                  <li key={achievement}>{achievement.split('**').map((part, index) => index % 2 ? <strong key={index}>{part}</strong> : part)}</li>
+                {achievements.map((achievement) => (
+                  <li key={achievement}>
+                    {achievement
+                      .split('**')
+                      .map((part, index) =>
+                        index % 2 ? <strong key={index}>{part}</strong> : part,
+                      )}
+                  </li>
                 ))}
               </ul>
             </div>
@@ -152,11 +159,18 @@ function ProjectCard({ name, domain, slug, description, technical }) {
         <p>{description}</p>
         {technical && (
           <div className="project-technical">
-            {technical.context && <p className="project-context">{technical.context}</p>}
+            {technical.context && (
+              <p className="project-context">{technical.context}</p>
+            )}
             <h5>My contributions</h5>
             <p>{technical.contribution}</p>
             <ul className="project-tags" aria-label="Technologies">
-              {technical.tags.map(tag => <li key={tag}><BrandIcon name={tag} size={14}/>{tag}</li>)}
+              {technical.tags.map((tag) => (
+                <li key={tag}>
+                  <BrandIcon name={tag} size={14} />
+                  {tag}
+                </li>
+              ))}
             </ul>
           </div>
         )}
@@ -176,7 +190,10 @@ function ProjectCollection({ title, items, period }) {
       </div>
       <div className="cards">
         {items.map(([name, domain, slug, description, technical]) => (
-          <ProjectCard key={domain} {...{ name, domain, slug, description, technical }} />
+          <ProjectCard
+            key={domain}
+            {...{ name, domain, slug, description, technical }}
+          />
         ))}
       </div>
     </div>
@@ -205,24 +222,23 @@ export function Skills() {
   return (
     <section id="skills">
       <h2>Technical skills</h2>
+      <a className="research-link" href="#education">
+        Education &amp; Credentials ↓
+      </a>
       {skills.map(([label, value]) => (
         <article key={label}>
           <h3>
             <BrandIcon name={label} size={20} />
             {label}
           </h3>
-          {label === 'Education' ? (
-            <div>{value}</div>
-          ) : (
-            <ul className="skill-list">
-              {value.split(', ').map((skill) => (
-                <li key={skill}>
-                  <BrandIcon name={skill} />
-                  {skill}
-                </li>
-              ))}
-            </ul>
-          )}
+          <ul className="skill-list">
+            {value.split(', ').map((skill) => (
+              <li key={skill}>
+                <BrandIcon name={skill} />
+                {skill}
+              </li>
+            ))}
+          </ul>
         </article>
       ))}
     </section>

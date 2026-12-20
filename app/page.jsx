@@ -1,4 +1,5 @@
 import { portrait, resume } from './assets'
+import { Education } from './components/Education'
 import { Research } from './components/Research'
 import Header from './components/Header'
 import { Footer, Social } from './components/Links'
@@ -33,6 +34,7 @@ export default function Home() {
         <Projects />
         <Research />
         <Skills />
+        <Education />
       </main>
       <Footer />
     </>
