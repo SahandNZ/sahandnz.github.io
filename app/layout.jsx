@@ -8,5 +8,5 @@ export const metadata = {
 }
 
 export default function Layout({ children }) {
-  return <html lang="en"><body>{children}</body></html>
+  return <html lang="en" id="top"><body>{children}</body></html>
 }

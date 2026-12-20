@@ -1,0 +1,83 @@
+export const base = process.env.BASE_PATH || ''
+export const linkedin = 'https://www.linkedin.com/in/sahand-nazarzadeh/'
+export const github = 'https://github.com/sahandnz'
+export const jobs = [
+  [
+    'Sep 2026 – 1 Dec 2026',
+    'Eosensing',
+    'Software Developer · Remote',
+    'I developed three web applications for Eosensing: WildfirePath, EyeShine Alert and MapCanva.',
+    'Web development · GIS · Web APIs',
+  ],
+  [
+    'Mar 2024 – Aug 2026',
+    'ChatYar',
+    'DevOps & Platform Engineer',
+    'I managed over 300 services and built a six-node Kubernetes cluster. I automated releases that used to take one to two days, bringing deployment time below 15 minutes.',
+    'Kubernetes · Helm · PostgreSQL · Traefik',
+  ],
+  [
+    'Sep 2023 – Mar 2024',
+    'Behsazan Mellat',
+    'DevOps & Backend Engineer',
+    'I converted nearly 100 financial API endpoints to asynchronous processing. The same hardware handled at least 40% more requests. I also added health checks and automatic rollbacks to deployments.',
+    'GitLab CI · Docker · REST APIs · PostgreSQL',
+  ],
+  [
+    'Jan 2021 – Sep 2023',
+    'Finbright',
+    'DevOps & Backend Engineer',
+    'I rebuilt the data pipelines around Aerospike partitions. Ingestion and read latency fell to about a third of their previous levels.',
+    'Aerospike · Linux · Docker · Kubernetes',
+  ],
+]
+export const independent = [
+  [
+    'TickEra',
+    'tickera.xyz',
+    'Explore financial charts, test trading ideas on historical data and practise with simulated funds.',
+  ],
+  [
+    'GeoMind',
+    'geomind.team',
+    'Design a geothermal heating and cooling plant with AI agents and evaluate it with a digital twin.',
+  ],
+]
+export const eosensing = [
+  [
+    'WildfirePath',
+    'wildfirepath.com',
+    'Simulate wildfire spread and retrieve burn probabilities and fire perimeters through an API.',
+  ],
+  [
+    'EyeShine Alert',
+    'eyeshinealert.com',
+    'Warn drivers about wildlife ahead using collision hotspots and reports from other drivers.',
+  ],
+  [
+    'MapCanva',
+    'mapcanva.com',
+    'Find geographic data, analyse it and turn it into interactive maps.',
+  ],
+]
+
+export const stats = [
+  ['300', '+', 'Production services managed'],
+  ['<15', ' min', 'Deployment time at ChatYar'],
+  ['40', '%+', 'API throughput increase'],
+]
+export const skills = [
+  ['Backend', 'Python, FastAPI, Django, Celery, REST APIs'],
+  ['Cloud & DevOps', 'Kubernetes, Docker, Helm, Argo CD, GitLab CI, Linux'],
+  ['Data', 'PostgreSQL, Redis, Aerospike, Elasticsearch'],
+  [
+    'Education',
+    'BSc in Computer Engineering, Iran University of Science and Technology (2018–2023)',
+  ],
+]
+export const name = 'Sahand Nazarzadeh Dinar'
+export const role = 'Backend & Platform Engineer'
+export const location = 'Trondheim, Norway'
+export const site = 'https://sahandnz.github.io' + base + '/'
+export const intro =
+  'I build APIs, run Kubernetes clusters and automate deployments. I’m also building TickEra, an AI tool for financial research.'

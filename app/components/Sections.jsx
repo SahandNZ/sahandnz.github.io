@@ -1,0 +1,161 @@
+import {
+  base,
+  jobs,
+  stats,
+  skills,
+  independent,
+  eosensing,
+  name,
+  role,
+  location,
+  intro,
+  linkedin,
+  github,
+} from '../data'
+import { Social, External, Arrow } from './Links'
+
+export function Hero() {
+  return (
+    <>
+      <section className="hero" aria-labelledby="name">
+        <div>
+          <small>Open to work</small>
+          <h1 id="name">
+            Sahand <br />
+            Nazarzadeh Dinar<span>.</span>
+          </h1>
+          <h2>{role}</h2>
+          <p>{intro}</p>
+          <div className="social">
+            <Social />
+          </div>
+          <aside>
+            {location} · {github.slice(8)} · {linkedin.slice(12)}
+          </aside>
+        </div>
+        <figure>
+          <img
+            src={base + '/headshot.webp'}
+            width="1254"
+            height="1254"
+            alt={name}
+          />
+          <figcaption>
+            {location} <span>63°26′ N &nbsp; 10°24′ E</span>
+          </figcaption>
+        </figure>
+      </section>
+      <dl className="stats">
+        {stats.map(([n, u, t]) => (
+          <div key={t}>
+            <dt>{t}</dt>
+            <dd>
+              {n}
+              <span>{u}</span>
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </>
+  )
+}
+
+export function Experience() {
+  return (
+    <section id="experience">
+      <h2>Experience</h2>
+      {jobs.map(([date, company, title, text, stack]) => (
+        <article key={company}>
+          <div className="meta">
+            <div className="date">{date}</div>
+            <ul>
+              {stack.split(' · ').map((skill) => (
+                <li key={skill}>{skill}</li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h3>
+              {company === 'ChatYar' ? (
+                <External href="https://chatyar.ir">{company}</External>
+              ) : (
+                company
+              )}
+            </h3>
+            <b>{title}</b>
+            <p>{text}</p>
+          </div>
+        </article>
+      ))}
+    </section>
+  )
+}
+
+function ProjectCard({ name, domain, description }) {
+  return (
+    <a
+      className="card"
+      href={'https://' + domain}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <img
+        width="1280"
+        height="800"
+        src={base + '/shots/' + domain + '.jpg'}
+        alt={name + ' homepage'}
+      />
+      <div>
+        <h4>
+          {name}
+          <Arrow />
+        </h4>
+        <p>{description}</p>
+      </div>
+    </a>
+  )
+}
+function ProjectCollection({ title, items, period }) {
+  return (
+    <div className="collection">
+      <div className="category">
+        <h3>{title}</h3>
+        {period && <div className="date">{period}</div>}
+      </div>
+      <div className="cards">
+        {items.map(([name, domain, description]) => (
+          <ProjectCard key={domain} {...{ name, domain, description }} />
+        ))}
+      </div>
+    </div>
+  )
+}
+export function Projects() {
+  return (
+    <section id="projects">
+      <h2>Selected projects</h2>
+      <ProjectCollection
+        title="Independent &amp; Open Source"
+        items={independent}
+      />
+      <ProjectCollection
+        title="Eosensing"
+        items={eosensing}
+        period={jobs[0][0]}
+      />
+    </section>
+  )
+}
+export function Skills() {
+  return (
+    <section id="skills">
+      <h2>Technical skills</h2>
+      {skills.map(([label, value]) => (
+        <article key={label}>
+          <h3>{label}</h3>
+          <div>{value}</div>
+        </article>
+      ))}
+    </section>
+  )
+}
