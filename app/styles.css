@@ -1134,9 +1134,7 @@ li {
   margin: 3px 0 0;
 }
 .course + .course {
-  border-top: var(--line);
-  margin-top: 16px;
-  padding-top: 16px;
+  margin-top: 22px;
 }
 @media screen and (max-width: 740px) {
   .education-grid {
