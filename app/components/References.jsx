@@ -5,11 +5,12 @@ import { External } from './Links'
 export function References() {
   return (
     <section id="references">
-      <h2>Professional References</h2>
+      <h2>References</h2>
       {references.map((reference) => (
         <article className="reference-card" key={reference.profile}>
           <div className="reference-details">
             <h3>{reference.name}</h3>
+            <p className="reference-relationship">{reference.relationship}</p>
             <p className="reference-row">
               <BrandIcon name="Organization" />
               {reference.position} · {reference.organization}
@@ -29,6 +30,9 @@ export function References() {
               Contact details available upon request.
             </p>
             <div className="reference-links">
+              <External href={reference.companyWebsite} label={`EOSensing — ${reference.name}`}>
+                EOSensing
+              </External>
               <External
                 href={reference.profile}
                 label={`Official profile — ${reference.name}`}

@@ -1164,11 +1164,6 @@ li {
   text-decoration: underline;
 }
 
-@media screen {
-  main > #references {
-    min-height: auto;
-  }
-}
 .reference-card {
   grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
   align-items: start;
@@ -1188,6 +1183,11 @@ li {
   font-size: 14px;
   line-height: 1.55;
   margin: 6px 0 0;
+}
+.reference-card .reference-relationship {
+  color: var(--active);
+  font-weight: 600;
+  margin-bottom: 12px;
 }
 .reference-row {
   display: flex;

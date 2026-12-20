@@ -373,12 +373,14 @@ export const languages = [
 export const references = [
   {
     name: 'Dr. Masoud Mahdianpari, PhD',
+    relationship: 'Professional Reference — EOSensing',
+    companyWebsite: 'https://eosensing.com/',
     position: 'Remote Sensing Technical Lead',
     organization: 'C-CORE',
     academicPosition: 'Cross-Appointed Professor',
     university: 'Memorial University of Newfoundland',
     department: 'Electrical and Computer Engineering',
-    location: "St. John's, Newfoundland and Labrador, Canada",
+    location: "St. John's, Canada",
     profile:
       'https://www.mun.ca/engineering/about/our-people/masoud-mahdianpari/',
     website: 'https://mahdianpari.ca/',
