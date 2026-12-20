@@ -1,5 +1,5 @@
 import localFont from 'next/font/local'
-import { base, site, name, role } from './data'
+import { brandAsset, site, name, role } from './data'
 import './styles.css'
 
 const inter = localFont({
@@ -19,26 +19,31 @@ const description =
   role +
   ' based in Trondheim, Norway. APIs, Kubernetes and continuous delivery.'
 const images = [
-  { url: site + 'social.jpg', width: 1200, height: 630, alt: title },
+  {
+    url: new URL(brandAsset('social.jpg'), site).href,
+    width: 1200,
+    height: 630,
+    alt: title,
+  },
 ]
 export const metadata = {
   title: { default: 'Sahand Nazarzadeh', template: '%s · Sahand Nazarzadeh' },
   icons: {
     icon: [
       {
-        url: base + '/favicon.ico',
+        url: brandAsset('favicon.ico'),
         sizes: '16x16 32x32',
         type: 'image/x-icon',
       },
       ...[16, 32, 192, 512].map((n) => ({
-        url: base + '/favicon-' + n + 'x' + n + '.png',
+        url: brandAsset('favicon-' + n + 'x' + n + '.png'),
         sizes: n + 'x' + n,
         type: 'image/png',
       })),
-      { url: base + '/favicon.svg', sizes: 'any', type: 'image/svg+xml' },
+      { url: brandAsset('favicon.svg'), sizes: 'any', type: 'image/svg+xml' },
     ],
     apple: {
-      url: base + '/apple-touch-icon.png',
+      url: brandAsset('apple-touch-icon.png'),
       sizes: '180x180',
       type: 'image/png',
     },
