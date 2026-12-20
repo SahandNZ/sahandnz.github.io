@@ -195,6 +195,7 @@ try {
           `Visual difference at ${key}: ${diffPercent}%`,
         )
       }
+      assert.deepEqual(snapshot.duplicateIds, [], `Duplicate IDs at ${key}`)
       assert(!snapshot.overflow, `Horizontal overflow: ${key}`)
       assert.deepEqual(errors, [])
       const result = {
