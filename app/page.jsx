@@ -1,3 +1,4 @@
+import { Research } from './components/Research'
 import Header from './components/Header'
 import { Footer } from './components/Links'
 import { Hero, Experience, Projects, Skills } from './components/Sections'
@@ -27,6 +28,7 @@ export default function Home() {
         <Hero />
         <Experience />
         <Projects />
+        <Research />
         <Skills />
       </main>
       <Footer />

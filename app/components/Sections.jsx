@@ -152,6 +152,9 @@ export function Projects() {
   return (
     <section id="projects">
       <h2>Selected projects</h2>
+      <a className="research-link" href="#research">
+        Open Source &amp; Research ↓
+      </a>
       <ProjectCollection
         title="Independent &amp; Open Source"
         items={independent}

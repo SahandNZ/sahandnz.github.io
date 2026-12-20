@@ -85,3 +85,20 @@ export const intro =
   'I build APIs, run Kubernetes clusters and automate deployments. I’m also building TickEra, an AI tool for financial research.'
 
 export const huggingFace = 'https://huggingface.co/SahandNZ'
+export const research = [
+  {
+    title: 'Crypto News & Price Momentum Dataset',
+    category: 'Dataset',
+    platform: 'Hugging Face',
+    url: 'https://huggingface.co/datasets/SahandNZ/cryptonews-articles-with-price-momentum-labels',
+    description:
+      'Cryptocurrency news articles with price momentum labels for financial machine learning research.',
+    tags: ['NLP', 'Machine Learning', 'Quantitative Finance', 'Financial Data'],
+    details: [
+      ['Data', '180,345 rows · CSV · 52.4 MB'],
+      ['Tasks', 'Text classification, sentiment analysis'],
+      ['License', 'OpenRAIL'],
+      ['First upload', '7 June 2023'],
+    ],
+  },
+]

@@ -63,6 +63,7 @@ export default function Header({ cv }) {
       }),
     )
     targets.forEach((el) => observer.observe(el))
+    observer.observe(document.getElementById('research'))
     return () => {
       observer.disconnect()
       window.removeEventListener('scroll', update)
