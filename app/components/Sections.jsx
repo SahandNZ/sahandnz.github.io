@@ -124,7 +124,7 @@ export function Experience() {
   )
 }
 
-function ProjectCard({ name, domain, slug, description }) {
+function ProjectCard({ name, domain, slug, description, technical }) {
   const image = images + 'projects/' + slug
   return (
     <a
@@ -150,6 +150,16 @@ function ProjectCard({ name, domain, slug, description }) {
           <Arrow />
         </h4>
         <p>{description}</p>
+        {technical && (
+          <div className="project-technical">
+            {technical.context && <p className="project-context">{technical.context}</p>}
+            <h5>My contributions</h5>
+            <p>{technical.contribution}</p>
+            <ul className="project-tags" aria-label="Technologies">
+              {technical.tags.map(tag => <li key={tag}><BrandIcon name={tag} size={14}/>{tag}</li>)}
+            </ul>
+          </div>
+        )}
       </div>
     </a>
   )
@@ -165,8 +175,8 @@ function ProjectCollection({ title, items, period }) {
         {period && <div className="date">{employmentPeriod(period)}</div>}
       </div>
       <div className="cards">
-        {items.map(([name, domain, slug, description]) => (
-          <ProjectCard key={domain} {...{ name, domain, slug, description }} />
+        {items.map(([name, domain, slug, description, technical]) => (
+          <ProjectCard key={domain} {...{ name, domain, slug, description, technical }} />
         ))}
       </div>
     </div>

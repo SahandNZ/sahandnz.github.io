@@ -79,6 +79,11 @@ export const independent = [
     'geomind.team',
     'geomind',
     'Design a geothermal heating and cooling plant with AI agents and evaluate it with a digital twin.',
+    {
+      context: 'SPE GeoHackathon 2026',
+      contribution: 'Built the backend and background processing, deployed the complete stack behind a reverse proxy and tunnel, and integrated relational, time-series, vector, cache and object storage.',
+      tags: ['Python', 'FastAPI', 'Celery', 'Docker Compose', 'Traefik', 'Cloudflare Tunnel', 'PostgreSQL', 'Redis', 'MinIO', 'InfluxDB', 'Chroma'],
+    },
   ],
 ]
 export const eosensing = [
@@ -92,13 +97,21 @@ export const eosensing = [
     'EyeShine Alert',
     'eyeshinealert.com',
     'eyeshine-alert',
-    'Warn drivers about wildlife ahead using collision hotspots and reports from other drivers.',
+    'Warn drivers about wildlife ahead using collision hotspots and live driver reports.',
+    {
+      contribution: 'Built the backend, background processing, monitoring dashboard, admin panel and typed API client, integrating geospatial data storage.',
+      tags: ['Python', 'FastAPI', 'Celery', 'PostgreSQL', 'PostGIS', 'Redis', 'MinIO', 'TypeScript'],
+    },
   ],
   [
     'MapCanva',
     'mapcanva.com',
     'mapcanva',
-    'Find geographic data, analyse it and turn it into interactive maps.',
+    'An AI-powered mapping platform for discovering data, performing GIS analysis and designing maps through conversation.',
+    {
+      contribution: 'Developed a substantial portion of the application, including the backend, dashboard, interactive map editor, admin panel, Claude and ChatGPT integrations, and deployment.',
+      tags: ['Python', 'React', 'TypeScript', 'Docker Compose', 'GIS', 'Applied AI'],
+    },
   ],
 ]
 
