@@ -16,30 +16,38 @@ export function ResearchCard({ entry }) {
   const technologyIcons = ['Python', 'PyTorch', 'NumPy', 'Pandas', 'Binance']
   const action = entry.cta ?? 'View Dataset'
   return (
-    <article className="research-card">
+    <article
+      className={
+        entry.layoutVariant === 'wide'
+          ? 'research-card research-card-wide'
+          : 'research-card'
+      }
+    >
       <div className="kind">
         <BrandIcon name={platform} size={18} />
         <span>
           {platform} · {category}
         </span>
       </div>
-      <div className="research-heading">
-        <h3>{title}</h3>
-        {publisher && <p className="research-publisher">{publisher}</p>}
+      <div className="research-content">
+        <div className="research-heading">
+          <h3>{title}</h3>
+          {publisher && <p className="research-publisher">{publisher}</p>}
+        </div>
+        <p className="research-description">{description}</p>
+        {tags?.length > 0 && (
+          <ul aria-label="Topics" className="research-tags">
+            {tags.map((tag) => (
+              <li key={tag}>
+                {technologyIcons.includes(tag) && (
+                  <BrandIcon name={tag} size={14} />
+                )}
+                {tag}
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
-      <p className="research-description">{description}</p>
-      {tags?.length > 0 && (
-        <ul aria-label="Topics" className="research-tags">
-          {tags.map((tag) => (
-            <li key={tag}>
-              {technologyIcons.includes(tag) && (
-                <BrandIcon name={tag} size={14} />
-              )}
-              {tag}
-            </li>
-          ))}
-        </ul>
-      )}
       {(details?.length > 0 || entry.upstream) && (
         <div className="research-metadata">
           {details?.length > 0 && (

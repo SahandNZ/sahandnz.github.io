@@ -123,28 +123,6 @@ export const research = [
     tags: ['Python', 'REST API', 'WebSocket', 'Binance', 'Bitget'],
   },
   {
-    title: 'Crypto News & Price Momentum Dataset',
-    category: 'Dataset',
-    platform: 'Hugging Face',
-    publisher: 'SahandNZ',
-    links: [
-      {
-        label: 'GitHub Repository',
-        url: 'https://github.com/SahandNZ/cryptonews-articles-with-price-momentum-labels',
-      },
-    ],
-    url: 'https://huggingface.co/datasets/SahandNZ/cryptonews-articles-with-price-momentum-labels',
-    description:
-      'Cryptocurrency news articles with price momentum labels for financial machine learning research.',
-    tags: ['NLP', 'Machine Learning', 'Quantitative Finance', 'Financial Data'],
-    details: [
-      ['Data', '180,345 rows · CSV · 52.4 MB'],
-      ['Tasks', 'Text classification, sentiment analysis'],
-      ['License', 'OpenRAIL'],
-      ['First upload', '7 June 2023'],
-    ],
-  },
-  {
     title: 'GeoMind',
     category: 'Repository',
     publisher: 'geomind-team/geomind',
@@ -169,5 +147,28 @@ export const research = [
     upstreamName: 'GEMINI Digital Twin',
     upstream:
       'https://github.com/GEMINI-Digital-Twin/gemini-geothermal-suite-open',
+  },
+  {
+    title: 'Crypto News & Price Momentum Dataset',
+    category: 'Dataset',
+    layoutVariant: 'wide',
+    platform: 'Hugging Face',
+    publisher: 'SahandNZ',
+    links: [
+      {
+        label: 'GitHub Repository',
+        url: 'https://github.com/SahandNZ/cryptonews-articles-with-price-momentum-labels',
+      },
+    ],
+    url: 'https://huggingface.co/datasets/SahandNZ/cryptonews-articles-with-price-momentum-labels',
+    description:
+      'Cryptocurrency news articles with price momentum labels for financial machine learning research.',
+    tags: ['NLP', 'Machine Learning', 'Quantitative Finance', 'Financial Data'],
+    details: [
+      ['Data', '180,345 rows · CSV · 52.4 MB'],
+      ['Tasks', 'Text classification, sentiment analysis'],
+      ['License', 'OpenRAIL'],
+      ['First upload', '7 June 2023'],
+    ],
   },
 ]
