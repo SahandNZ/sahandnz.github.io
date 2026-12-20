@@ -102,6 +102,7 @@ export const research = [
   // after ownership and redistribution permissions have been resolved.
   {
     title: 'FinTorch',
+    startYear: 2023,
     category: 'Python Package',
     platform: 'GitHub',
     publisher: 'SahandNZ/fintorch',
@@ -113,6 +114,7 @@ export const research = [
   },
   {
     title: 'PyCCX',
+    startYear: 2023,
     category: 'Python Package',
     platform: 'GitHub',
     publisher: 'SahandNZ/pyccx',
@@ -124,6 +126,7 @@ export const research = [
   },
   {
     title: 'GeoMind',
+    startYear: 2026,
     category: 'Repository',
     publisher: 'geomind-team/geomind',
     platform: 'GitHub',
@@ -135,6 +138,7 @@ export const research = [
   },
   {
     title: 'GEMINI',
+    startYear: 2026,
     category: 'Fork',
     publisher: 'geomind-team/gemini',
     platform: 'GitHub',
@@ -150,6 +154,7 @@ export const research = [
   },
   {
     title: 'Crypto News & Price Momentum Dataset',
+    startYear: 2023,
     category: 'Dataset',
     layoutVariant: 'wide',
     platform: 'Hugging Face',

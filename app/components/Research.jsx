@@ -28,6 +28,11 @@ export function ResearchCard({ entry }) {
         <span>
           {platform} · {category}
         </span>
+        {entry.startYear && (
+          <time className="research-year" dateTime={String(entry.startYear)}>
+            {entry.startYear}
+          </time>
+        )}
       </div>
       <div className="research-content">
         <div className="research-heading">

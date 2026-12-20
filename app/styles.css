@@ -723,6 +723,12 @@ aside {
 .research-card .kind .brand-icon {
   color: var(--ink);
 }
+.research-card .research-year {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  color: var(--muted);
+}
 .research-card .kind span {
   color: inherit;
 }
