@@ -72,13 +72,16 @@ export const jobs = [
     location: 'Tehran, Iran',
     employmentType: 'Part-time',
     achievements: [
+      'Designed PyTorch models for trading signal refinement, market direction forecasting, and take-profit and stop-loss prediction.',
+      'Built a vectorized backtesting and strategy optimization framework using NumPy and pandas.',
+      'Developed a futures market simulator for reinforcement learning, including an order matching engine and order book.',
       'Replaced manual deployment workflows with automated CI/CD pipelines.',
       'Consolidated local compute and cloud resources in a private network, reducing infrastructure costs.',
       'Improved connectivity to external services by **approximately 30%** with Layer 3 tunnels and maintained production services and infrastructure.',
       'Redesigned data pipelines using Aerospike native partitioning, reducing ingestion and read latency to **approximately one-third** of previous levels.',
     ],
     stack:
-      'Linux · Docker · Kubernetes · Python · Aerospike · CI/CD · Networking · Hybrid Infrastructure · Cloud Infrastructure',
+      'Python · PyTorch · NumPy · Pandas · Machine Learning · Time-Series Forecasting · Reinforcement Learning · Quantitative Finance · Vectorized Backtesting · Aerospike · Linux · Docker · Kubernetes · CI/CD · Networking · Hybrid Infrastructure · Cloud Infrastructure',
   },
 ]
 export const independent = [
