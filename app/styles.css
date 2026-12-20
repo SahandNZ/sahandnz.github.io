@@ -1143,3 +1143,27 @@ li {
     grid-template-columns: 1fr;
   }
 }
+
+.education-group .education-identity {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 7px;
+}
+.credential-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 10px;
+}
+.credential-links a {
+  color: var(--active);
+  min-height: 44px;
+  font-size: 13px;
+}
+.credential-links a svg {
+  width: 14px;
+  height: 14px;
+}
+.credential-links a:hover {
+  text-decoration: underline;
+}
