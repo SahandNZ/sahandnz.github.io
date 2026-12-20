@@ -372,54 +372,62 @@ export const languages = [
 
 export const references = [
   {
+    id: 'masoud-mahdianpari',
     name: 'Masoud Mahdianpari, PhD',
-    relationship: 'Professional Reference · EOSensing',
     company: 'EOSensing',
-    companyWebsite: 'https://eosensing.com/',
-    position: 'Remote Sensing Technical Lead',
-    organization: 'C-CORE',
-    academicPosition: 'Cross-Appointed Professor',
-    university: 'Memorial University of Newfoundland',
-    department: 'Electrical and Computer Engineering',
+    professionalRole: 'Remote Sensing Technical Lead · C-CORE',
+    academic: {
+      title: 'Cross-Appointed Professor · Memorial University of Newfoundland',
+      description: 'Electrical and Computer Engineering',
+    },
     location: "St. John's, Canada",
-    profile:
-      'https://www.mun.ca/engineering/about/our-people/masoud-mahdianpari/',
-    website: 'https://mahdianpari.ca/',
+    links: {
+      linkedin:
+        'https://ca.linkedin.com/in/masoud-mahdianpari-phd-peng-096142112',
+      profile:
+        'https://www.mun.ca/engineering/about/our-people/masoud-mahdianpari/',
+      scholar: 'https://scholar.google.com/citations?user=kszvgF0AAAAJ',
+    },
   },
   {
+    id: 'reza-entezari-maleki',
     name: 'Reza Entezari-Maleki, PhD',
-    relationship: 'Professional Reference · Finbright',
     company: 'Finbright',
-    position: 'Founder, Finbright',
-    organization: 'Finbright',
-    academicPosition: 'Assistant Professor',
-    department: 'School of Computer Engineering',
-    university: 'Iran University of Science and Technology (IUST)',
+    professionalRole: 'Founder',
+    academic: {
+      title:
+        'Assistant Professor · Iran University of Science and Technology (IUST)',
+      description: 'School of Computer Engineering',
+    },
     location: 'Tehran, Iran',
-    linkedin: 'https://ir.linkedin.com/in/reza-entezari-maleki-b4030b14a',
-    academicWebsite: 'https://webpages.iust.ac.ir/entezari/',
-    researchGate: 'https://www.researchgate.net/profile/Reza-Entezari-Maleki',
-    orcid: 'https://orcid.org/0000-0003-3356-661X',
+    links: {
+      linkedin: 'https://ir.linkedin.com/in/reza-entezari-maleki-b4030b14a',
+      scholar: 'https://scholar.google.com/citations?user=nOx3MnAAAAAJ',
+    },
   },
   {
+    id: 'mostafa-ahooei',
     name: 'Mostafa Ahooei',
-    relationship: 'Professional Reference · ChatYar',
     company: 'ChatYar',
-    position: 'Chief Technology Officer (CTO)',
-    organization: 'ChatYar',
-    education: "Master's Degree in Computer Engineering",
+    professionalRole: 'Chief Technology Officer (CTO)',
+    academic: {
+      title: "Master's Degree in Computer Engineering",
+    },
     location: 'Tehran, Iran',
-    companyWebsite: 'https://chatyar.ir/',
-    linkedin: 'https://www.linkedin.com/in/mostafa-ahooei-1b82531a3/',
+    links: {
+      linkedin: 'https://www.linkedin.com/in/mostafa-ahooei-1b82531a3/',
+    },
   },
   {
+    id: 'siavash-azizi',
     name: 'Siavash Azizi',
-    relationship: 'Professional Reference · Behsazan Mellat',
     company: 'Behsazan Mellat',
-    position: 'Business Intelligence Team Lead',
-    organization: 'Behsazan Mellat',
-    education: "Master's Degree in Artificial Intelligence",
-    relationshipRole: 'Former Direct Manager',
+    professionalRole: 'Business Intelligence Team Lead',
+    academic: {
+      title: "Master's Degree in Artificial Intelligence",
+    },
+    relationship: 'Former Direct Manager',
     location: 'Tehran, Iran',
+    links: {},
   },
 ]

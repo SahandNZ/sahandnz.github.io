@@ -51,8 +51,6 @@ const canonicalIcons = {
   'Professional Role': 'briefcase',
   'Professional Relationship': 'network',
   Website: 'globe',
-  ResearchGate: 'file-search',
-  ORCID: 'graduation-cap',
   Location: 'map-pin',
   'Microsoft Azure': 'azure',
   Longhorn: 'longhorn',

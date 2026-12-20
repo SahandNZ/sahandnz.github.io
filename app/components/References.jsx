@@ -1,6 +1,11 @@
 import { references } from '../data'
 import BrandIcon from './BrandIcon'
-import { External } from './Links'
+
+const referenceLinkTypes = [
+  { key: 'linkedin', label: 'LinkedIn', icon: 'LinkedIn Monochrome' },
+  { key: 'profile', label: 'Profile', icon: 'Website' },
+  { key: 'scholar', label: 'Google Scholar', icon: 'Education' },
+]
 
 export function References() {
   return (
@@ -8,7 +13,7 @@ export function References() {
       <h2>References</h2>
       <div className="references-grid">
         {references.map((reference) => (
-          <ReferenceCard key={reference.name} reference={reference} />
+          <ReferenceCard key={reference.id} reference={reference} />
         ))}
       </div>
     </section>
@@ -18,95 +23,88 @@ export function References() {
 function ReferenceCard({ reference }) {
   return (
     <article className="reference-card">
-      <div className="reference-details">
+      <div className="reference-header">
         <h3>{reference.name}</h3>
-        <p className="reference-relationship">{reference.relationship}</p>
-        <p className="reference-row">
-          <BrandIcon name="Professional Role" />
-          {reference.position}
-          {reference.organization !== reference.company &&
-            ` · ${reference.organization}`}
+        <p className="reference-relationship">
+          Professional Reference · {reference.company}
         </p>
-        {reference.relationshipRole && (
-          <p className="reference-row">
-            <BrandIcon name="Professional Relationship" />
-            {reference.relationshipRole}
-          </p>
+      </div>
+      <div className="reference-details">
+        <ReferenceDetail icon="Professional Role">
+          {reference.professionalRole}
+        </ReferenceDetail>
+        {reference.academic && (
+          <ReferenceDetail
+            icon={reference.academic.description ? 'University' : 'Education'}
+          >
+            {reference.academic.title}
+            {reference.academic.description && (
+              <div className="reference-academic-description">
+                {reference.academic.description}
+              </div>
+            )}
+          </ReferenceDetail>
         )}
-        {reference.academicPosition && (
-          <>
-            <p className="reference-row">
-              <BrandIcon name="University" />
-              {reference.academicPosition} · {reference.university}
-            </p>
-            <p className="reference-department">{reference.department}</p>
-          </>
-        )}
-        {reference.education && (
-          <p className="reference-row">
-            <BrandIcon name="Education" />
-            {reference.education}
-          </p>
+        {reference.relationship && (
+          <ReferenceDetail icon="Professional Relationship">
+            {reference.relationship}
+          </ReferenceDetail>
         )}
         {reference.location && (
-          <p className="reference-row">
-            <BrandIcon name="Location" />
+          <ReferenceDetail icon="Location">
             {reference.location}
-          </p>
+          </ReferenceDetail>
         )}
       </div>
-      <div className="reference-footer">
-        <p className="reference-contact reference-row">
-          <BrandIcon name="Email" />
-          Contact details available upon request.
-        </p>
-        <div className="reference-links">
-          {reference.companyWebsite && (
-            <External
-              href={reference.companyWebsite}
-              label={`${reference.company} · ${reference.name}`}
-            >
-              <BrandIcon name="Organization" size={16} />
-              Company website
-            </External>
-          )}
-          {reference.profile && (
-            <External
-              href={reference.profile}
-              label={`Official profile · ${reference.name}`}
-            >
-              <BrandIcon name="University" size={16} />
-              Official profile
-            </External>
-          )}
-          {reference.website && (
-            <External
-              href={reference.website}
-              label={`Personal website · ${reference.name}`}
-            >
-              <BrandIcon name="Website" size={16} />
-              Personal website
-            </External>
-          )}
-          {[
-            ['LinkedIn', reference.linkedin, 'LinkedIn Monochrome'],
-            ['Academic website', reference.academicWebsite, 'Website'],
-            ['ResearchGate', reference.researchGate, 'ResearchGate'],
-            ['ORCID', reference.orcid, 'ORCID'],
-          ]
-            .filter(([, href]) => href)
-            .map(([label, href, icon]) => (
-              <External
-                key={label}
-                href={href}
-                label={`${label} · ${reference.name}`}
-              >
-                <BrandIcon name={icon} size={16} />
-                {label}
-              </External>
-            ))}
-        </div>
-      </div>
+      <ReferenceFooter name={reference.name} links={reference.links} />
     </article>
+  )
+}
+
+function ReferenceDetail({ icon, children }) {
+  return (
+    <div className="reference-row">
+      <BrandIcon name={icon} size={16} />
+      <div>{children}</div>
+    </div>
+  )
+}
+
+function ReferenceFooter({ name, links = {} }) {
+  const availableLinks = referenceLinkTypes.filter(({ key }) => links[key])
+  return (
+    <div className="reference-footer">
+      <ReferenceDetail icon="Email">
+        Contact details available upon request.
+      </ReferenceDetail>
+      {availableLinks.length > 0 && (
+        <div className="reference-links">
+          {availableLinks.map((type) => (
+            <ReferenceLink
+              key={type.key}
+              name={name}
+              type={type}
+              href={links[type.key]}
+            />
+          ))}
+        </div>
+      )}
+    </div>
+  )
+}
+
+function ReferenceLink({ name, type, href }) {
+  const label =
+    type.key === 'profile' ? 'Academic profile' : `${type.label} profile`
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`${label} of ${name}`}
+    >
+      <BrandIcon name={type.icon} size={16} />
+      {type.label}
+    </a>
   )
 }

@@ -1177,58 +1177,75 @@ li {
 .references-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-auto-rows: 1fr;
-  gap: clamp(12px, 2vw, 20px);
+  gap: 20px;
 }
 .reference-card {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 14px;
+  display: grid;
+  grid-column: auto;
+  grid-row: span 4;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: subgrid;
+  row-gap: 16px;
   min-width: 0;
-  padding: clamp(16px, 2vw, 22px);
+  padding: 22px;
   background: var(--surface);
   border: var(--line);
   border-radius: var(--radius);
 }
-.reference-footer {
-  margin-top: auto;
-}
 .reference-card h3 {
   font-size: clamp(19px, 2vw, 22px);
-  margin-bottom: 8px;
-}
-.reference-card p {
-  font-size: 14px;
-  line-height: 1.55;
-  margin: 6px 0 0;
+  line-height: 1.3;
+  margin: 0 0 6px;
 }
 .reference-card .reference-relationship {
   color: var(--active);
+  font-size: 14px;
   font-weight: 600;
-  margin-bottom: 12px;
+  line-height: 1.5;
+  margin: 0;
 }
-.reference-row {
-  display: flex;
-  align-items: flex-start;
+.reference-details {
+  display: grid;
+  align-content: start;
   gap: 8px;
 }
-.reference-row .brand-icon {
-  margin-top: 2px;
+.reference-row {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  align-items: start;
+  column-gap: 8px;
+  font-size: 14px;
+  line-height: 1.55;
 }
-.reference-details .reference-department {
-  margin-left: 25px;
+.reference-row .brand-icon {
+  margin-top: 3px;
+  color: var(--muted);
+}
+.reference-academic-description {
+  display: block;
+  color: var(--muted);
+  font-size: inherit;
+}
+.reference-footer {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  row-gap: 10px;
+  color: var(--muted);
 }
 .reference-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 14px;
-  margin-top: 6px;
+  align-items: flex-start;
+  gap: 4px 16px;
 }
 .reference-links a {
+  display: inline-flex;
+  gap: 6px;
   color: var(--active);
   font-size: 14px;
-  padding-block: 6px;
+  min-height: 36px;
+  white-space: nowrap;
 }
 .reference-links .brand-icon {
   color: var(--muted);
@@ -1236,10 +1253,22 @@ li {
 .reference-links a:hover {
   text-decoration: underline;
 }
-@media screen and (max-width: 740px) {
+@media screen and (max-width: 800px) {
   .references-grid {
     grid-template-columns: minmax(0, 1fr);
-    grid-auto-rows: auto;
+    gap: 16px;
+  }
+  .reference-card {
+    grid-row: auto;
+    grid-template-rows: auto;
+    padding: 16px;
+  }
+  .reference-footer {
+    grid-row: auto;
+    grid-template-rows: auto;
+  }
+  .reference-links a {
+    min-height: var(--control);
   }
 }
 @media print {
