@@ -37,7 +37,12 @@ const sections = ['experience', 'projects', 'skills', 'education']
 export default function Header({ cv, children }) {
   const [active, setActive] = useState('intro')
   const [links, setLinks] = useState([])
-  const topSection = active === 'research' ? 'projects' : active
+  const topSection =
+    active === 'research'
+      ? 'projects'
+      : active === 'references'
+        ? 'education'
+        : active
   useEffect(() => {
     const targets = [...document.querySelectorAll('main > section[id]')]
     setLinks(
@@ -53,7 +58,9 @@ export default function Header({ cv, children }) {
       const section = targets.findLast(
         (el) => el.getBoundingClientRect().top <= midpoint,
       )
-      setActive(section?.id ?? 'intro')
+      const atEnd =
+        scrollY + innerHeight >= document.documentElement.scrollHeight - 2
+      setActive(atEnd ? targets.at(-1)?.id : (section?.id ?? 'intro'))
       frame = undefined
     }
     function schedule() {

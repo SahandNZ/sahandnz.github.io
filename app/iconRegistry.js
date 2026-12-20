@@ -45,6 +45,8 @@ const canonicalIcons = {
   'Courses & Certifications': 'award',
   Languages: 'languages',
   University: 'university',
+  Organization: 'building-2',
+  Location: 'map-pin',
   'Microsoft Azure': 'azure',
   Longhorn: 'longhorn',
   Coursera: 'coursera',

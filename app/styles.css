@@ -1163,3 +1163,63 @@ li {
 .credential-links a:hover {
   text-decoration: underline;
 }
+
+@media screen {
+  main > #references {
+    min-height: auto;
+  }
+}
+.reference-card {
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: start;
+  padding: clamp(18px, 2vw, 24px);
+  background: var(--surface);
+  border: var(--line);
+  border-radius: var(--radius);
+}
+.reference-card + .reference-card {
+  margin-top: 16px;
+}
+.reference-card h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+.reference-card p {
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 6px 0 0;
+}
+.reference-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.reference-row .brand-icon {
+  margin-top: 2px;
+}
+.reference-details .reference-department {
+  margin-left: 25px;
+}
+.reference-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+}
+.reference-links a {
+  color: var(--active);
+  font-size: 14px;
+}
+.reference-links a:hover {
+  text-decoration: underline;
+}
+@media screen and (max-width: 740px) {
+  .reference-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media print {
+  #references,
+  a[href='#references'] {
+    display: none;
+  }
+}

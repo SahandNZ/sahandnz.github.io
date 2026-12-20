@@ -369,3 +369,18 @@ export const languages = [
   ['English', 'Professional working proficiency (B2–C1)'],
   ['Norwegian', 'Beginner · Currently learning'],
 ]
+
+export const references = [
+  {
+    name: 'Dr. Masoud Mahdianpari, PhD',
+    position: 'Remote Sensing Technical Lead',
+    organization: 'C-CORE',
+    academicPosition: 'Cross-Appointed Professor',
+    university: 'Memorial University of Newfoundland',
+    department: 'Electrical and Computer Engineering',
+    location: "St. John's, Newfoundland and Labrador, Canada",
+    profile:
+      'https://www.mun.ca/engineering/about/our-people/masoud-mahdianpari/',
+    website: 'https://mahdianpari.ca/',
+  },
+]
