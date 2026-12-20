@@ -7,7 +7,7 @@ const canonicalIcons = {
   Python: 'python',
   'Background Processing': 'list-todo',
   'Time-Series Forecasting': 'chart-no-axes-combined',
-  'Reinforcement Learning': 'repeat',
+  'Basics of Reinforcement Learning': 'repeat',
   'Natural Language Processing': 'messages-square',
   LLMs: 'brain',
   'Prompt Engineering': 'terminal',
