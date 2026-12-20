@@ -13,5 +13,7 @@ Keep SVG view boxes intact. For raster-only sources, use a small lossless WebP w
 
 - Azure uses the monochrome [Devicon](https://github.com/devicons/devicon/blob/master/icons/azure/azure-plain.svg) mark (MIT license). Longhorn uses the official [CNCF Artwork](https://github.com/cncf/artwork/tree/main/projects/longhorn/icon) monochrome mark; the trademark guidance is stored with the asset licenses.
 - Coursera uses Simple Icons. Google Cloud reuses the technology symbol. IUST and UC San Diego use Lucide university pictograms because a suitable compact institution mark was not selected.
-- Flannel, PostGIS, Chroma, Bitget, Word2Vec and SentencePiece use conceptual network, map, retrieval, market chart, network and text symbols respectively. These pictograms are not organization logos.
+- PostGIS, Bitget, Word2Vec and SentencePiece use conceptual map, market chart, network and text symbols respectively. These pictograms are not organization logos.
 - `npm run test:icons` checks every displayed skill, technology tag, and mapped asset.
+
+- Valkey and Flannel use glyphs from their [official website repository](https://github.com/valkey-io/valkey-io.github.io/blob/main/static/img/Valkey-logo.svg) and [official Flannel logo directory](https://github.com/flannel-io/flannel/tree/master/logos). Chroma uses the glyph paths from its [official documentation logo](https://github.com/chroma-core/chroma/blob/main/docs/mintlify/images/light-logo.svg), with neutral opacity for the overlapping shapes. Brand marks retain their owners’ trademarks and original proportions.
