@@ -1,48 +1,51 @@
 import BrandIcon from './BrandIcon'
-import { linkedin, github, huggingFace } from '../data/social'
-export function Arrow() {
+import InterfaceIcon from './InterfaceIcon'
+import { socialProfiles } from '../data/social'
+
+export function ExternalLink({
+  href,
+  children,
+  label,
+  className,
+  arrow = true,
+}) {
+  if (!href) return null
   return (
-    <svg
-      aria-hidden="true"
-      width="17"
-      height="17"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.8"
+    <a
+      className={className}
+      aria-label={label}
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
     >
-      <path d="M5 19 19 5M5 5H19V19" />
-    </svg>
-  )
-}
-export function External({ href, children, label }) {
-  return (
-    <a aria-label={label} href={href} target="_blank" rel="noopener noreferrer">
       {children}
-      <Arrow />
+      {arrow && <InterfaceIcon name="external" />}
     </a>
   )
 }
 
-const profiles = [
-  ['LinkedIn', linkedin],
-  ['GitHub', github],
-  ['Hugging Face', huggingFace],
-]
+export function LabeledLinks({ links, context }) {
+  return links.map(({ url, label }) => (
+    <ExternalLink key={url} href={url} label={label + ' · ' + context}>
+      {label}
+    </ExternalLink>
+  ))
+}
+
 export function Social({ compact = false }) {
-  return profiles.map(([name, href]) => (
-    <a
+  return socialProfiles.map(({ name, href }) => (
+    <ExternalLink
       key={name}
       href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label={compact ? name : undefined}
+      arrow={false}
+      label={compact ? name : undefined}
     >
       <BrandIcon name={name} size={20} />
       {!compact && name}
-    </a>
+    </ExternalLink>
   ))
 }
+
 export function Footer() {
   return (
     <footer>

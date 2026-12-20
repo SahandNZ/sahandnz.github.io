@@ -6,7 +6,7 @@ import Header from './components/Header'
 import { Footer, Social } from './components/Links'
 import { Hero, Experience, Projects, Skills } from './components/Sections'
 import { site, name, role } from './data/profile'
-import { linkedin, github, huggingFace } from './data/social'
+import { socialProfiles } from './data/social'
 import { education } from './data/education'
 
 export default function Home() {
@@ -31,7 +31,7 @@ export default function Home() {
       'Quantitative engineering',
       'Financial data systems',
     ],
-    sameAs: [linkedin, github, huggingFace],
+    sameAs: socialProfiles.map(({ href }) => href),
   }
   return (
     <>

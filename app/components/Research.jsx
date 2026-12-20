@@ -1,7 +1,7 @@
 import BrandIcon from './BrandIcon'
 import TechnologyList from './TechnologyList'
 import { research } from '../data/research'
-import { External } from './Links'
+import { ExternalLink, LabeledLinks } from './Links'
 
 export function ResearchCard({ entry }) {
   const {
@@ -69,26 +69,18 @@ export function ResearchCard({ entry }) {
           {entry.upstream && (
             <p className="upstream">
               Forked from{' '}
-              <a
-                href={entry.upstream}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <ExternalLink href={entry.upstream} arrow={false}>
                 {entry.upstreamName}
-              </a>
+              </ExternalLink>
             </p>
           )}
         </div>
       )}
       <div className="research-action">
-        <External href={url} label={action + ' · ' + title}>
+        <ExternalLink href={url} label={action + ' · ' + title}>
           {action}
-        </External>
-        {entry.links?.map(({ label, url }) => (
-          <External key={url} href={url} label={label + ' · ' + title}>
-            {label}
-          </External>
-        ))}
+        </ExternalLink>
+        {entry.links && <LabeledLinks links={entry.links} context={title} />}
       </div>
     </article>
   )

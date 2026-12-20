@@ -1,7 +1,7 @@
 import { education, languages } from '../data/education'
 import { courses } from '../data/certifications'
 import BrandIcon from './BrandIcon'
-import { External } from './Links'
+import { ExternalLink, LabeledLinks } from './Links'
 
 export function Education() {
   return (
@@ -60,22 +60,19 @@ export function Education() {
               </p>
               <div className="credential-links">
                 {course.credentialUrl && (
-                  <External
+                  <ExternalLink
                     href={course.credentialUrl}
                     label={`View Certificate · ${course.title}`}
                   >
                     View Certificate
-                  </External>
+                  </ExternalLink>
                 )}
-                {course.credentialLinks?.map(({ url, label }) => (
-                  <External
-                    key={url}
-                    href={url}
-                    label={`${label} · ${course.title}`}
-                  >
-                    {label}
-                  </External>
-                ))}
+                {course.credentialLinks && (
+                  <LabeledLinks
+                    links={course.credentialLinks}
+                    context={course.title}
+                  />
+                )}
               </div>
             </div>
           ))}

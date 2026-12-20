@@ -1,5 +1,6 @@
 import { references } from '../data/references'
 import BrandIcon from './BrandIcon'
+import { ExternalLink } from './Links'
 
 const referenceLinkTypes = [
   { key: 'linkedin', label: 'LinkedIn', icon: 'LinkedIn Monochrome' },
@@ -97,14 +98,9 @@ function ReferenceLink({ name, type, href }) {
   const label =
     type.key === 'profile' ? 'Academic profile' : `${type.label} profile`
   return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label={`${label} of ${name}`}
-    >
+    <ExternalLink href={href} arrow={false} label={`${label} of ${name}`}>
       <BrandIcon name={type.icon} size={16} />
       {type.label}
-    </a>
+    </ExternalLink>
   )
 }

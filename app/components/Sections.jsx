@@ -6,7 +6,8 @@ import { stats, name, role, location, intro } from '../data/profile'
 import { skills } from '../data/skills'
 import { independent, eosensing } from '../data/projects'
 import { linkedin, github } from '../data/social'
-import { Social, External, Arrow } from './Links'
+import { Social, ExternalLink } from './Links'
+import InterfaceIcon from './InterfaceIcon'
 
 export function Hero() {
   return (
@@ -87,7 +88,7 @@ export function Experience() {
                 <h3>
                   {showLogo && <BrandIcon name={company} size={26} />}
                   {website ? (
-                    <External href={website}>{company}</External>
+                    <ExternalLink href={website}>{company}</ExternalLink>
                   ) : (
                     company
                   )}
@@ -122,12 +123,7 @@ export function Experience() {
 function ProjectCard({ name, domain, slug, description, technical }) {
   const image = images + 'projects/' + slug
   return (
-    <a
-      className="card"
-      href={'https://' + domain}
-      target="_blank"
-      rel="noopener noreferrer"
-    >
+    <ExternalLink className="card" href={'https://' + domain} arrow={false}>
       <img
         loading="lazy"
         decoding="async"
@@ -142,7 +138,7 @@ function ProjectCard({ name, domain, slug, description, technical }) {
         <h4>
           <BrandIcon name={name} size={26} />
           {name}
-          <Arrow />
+          <InterfaceIcon name="external" />
         </h4>
         <p>{description}</p>
         {technical && (
@@ -161,7 +157,7 @@ function ProjectCard({ name, domain, slug, description, technical }) {
           </div>
         )}
       </div>
-    </a>
+    </ExternalLink>
   )
 }
 function ProjectCollection({ title, items, period }) {

@@ -1,5 +1,6 @@
 'use client'
 import { branding } from '../assets'
+import InterfaceIcon from './InterfaceIcon'
 import { useEffect, useState } from 'react'
 
 function ThemeToggle() {
@@ -15,21 +16,7 @@ function ThemeToggle() {
   }
   return (
     <button aria-label="Toggle light and dark theme" onClick={toggle}>
-      <svg
-        width="20"
-        height="20"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-        strokeWidth="1.7"
-        fill="none"
-        aria-hidden="true"
-      >
-        <path className="moon" d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z" />
-        <g className="sun">
-          <circle cx="12" cy="12" r="4" />
-          <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2" />
-        </g>
-      </svg>
+      <InterfaceIcon name="theme" />
     </button>
   )
 }
@@ -102,18 +89,7 @@ export default function Header({ cv, children }) {
         <div className="header-profiles">{children}</div>
         <ThemeToggle />
         <a className="cv" href={cv} download aria-label="Download CV">
-          Download CV{' '}
-          <svg
-            width="16"
-            height="16"
-            viewBox="0 0 20 20"
-            stroke="currentColor"
-            fill="none"
-            strokeWidth="1.6"
-            aria-hidden="true"
-          >
-            <path d="M10 1V13M5 8L10 13L15 8M2 14V18H18V14" />
-          </svg>
+          Download CV <InterfaceIcon name="download" />
         </a>
       </div>
       <div
