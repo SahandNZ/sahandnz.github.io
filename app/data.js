@@ -306,12 +306,10 @@ const researchEntries = [
   },
 ]
 
-// Preserve source order for equal years, and keep datasets after repositories.
-export const research = [...researchEntries].sort((a, b) => {
-  const datasetOrder =
-    Number(a.category === 'Dataset') - Number(b.category === 'Dataset')
-  return datasetOrder || (b.startYear ?? 0) - (a.startYear ?? 0)
-})
+// Preserve source order for equal years across all resource types.
+export const research = [...researchEntries].sort(
+  (a, b) => (b.startYear ?? 0) - (a.startYear ?? 0),
+)
 
 export const education = {
   institution: 'Iran University of Science and Technology (IUST)',
