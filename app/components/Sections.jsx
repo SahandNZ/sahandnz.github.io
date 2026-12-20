@@ -93,15 +93,17 @@ export function Experience() {
               </ul>
             </div>
             <div>
-              <h3>
-                <BrandIcon name={company} size={26} />
-                {company === 'ChatYar' ? (
-                  <External href="https://chatyar.ir">{company}</External>
-                ) : (
-                  company
-                )}
-              </h3>
-              <p className="company-description">{companyDescription}</p>
+              <div className="company-header">
+                <h3>
+                  <BrandIcon name={company} size={26} />
+                  {company === 'ChatYar' ? (
+                    <External href="https://chatyar.ir">{company}</External>
+                  ) : (
+                    company
+                  )}
+                </h3>
+                <p className="company-description">{companyDescription}</p>
+              </div>
               <b>
                 {title}
                 {location && ` · ${location}`}
