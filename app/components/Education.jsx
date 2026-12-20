@@ -32,7 +32,7 @@ export function Education() {
               Languages
             </h3>
             <dl className="language-list">
-              {languages.map(([language, level]) => (
+              {languages.map(({ language, level }) => (
                 <div key={language}>
                   <dt>{language}</dt>
                   <dd>{level}</dd>

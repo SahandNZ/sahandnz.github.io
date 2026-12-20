@@ -1,4 +1,5 @@
 import BrandIcon from './BrandIcon'
+import TechnologyList from './TechnologyList'
 import { research } from '../data/research'
 import { External } from './Links'
 
@@ -45,21 +46,19 @@ export function ResearchCard({ entry }) {
           </p>
         )}
         {tags?.length > 0 && (
-          <ul aria-label="Topics" className="research-tags">
-            {tags.map((tag) => (
-              <li key={tag}>
-                <BrandIcon name={tag} size={16} />
-                {tag}
-              </li>
-            ))}
-          </ul>
+          <TechnologyList
+            items={tags}
+            className="research-tags"
+            label="Topics"
+            size={16}
+          />
         )}
       </div>
       {(details?.length > 0 || entry.upstream) && (
         <div className="research-metadata">
           {details?.length > 0 && (
             <dl>
-              {details.map(([label, value]) => (
+              {details.map(({ label, value }) => (
                 <div key={label}>
                   <dt>{label}</dt>
                   <dd>{value}</dd>
@@ -102,7 +101,7 @@ export function Research() {
       <p>Python packages, public datasets, and research software.</p>
       <div className="research-grid">
         {research.map((entry) => (
-          <ResearchCard key={entry.url} entry={entry} />
+          <ResearchCard key={entry.id} entry={entry} />
         ))}
       </div>
     </section>

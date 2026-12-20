@@ -1,5 +1,6 @@
 import { images, portrait } from '../assets'
 import BrandIcon from './BrandIcon'
+import TechnologyList from './TechnologyList'
 import { jobs } from '../data/experience'
 import { stats, name, role, location, intro } from '../data/profile'
 import { skills } from '../data/skills'
@@ -40,12 +41,12 @@ export function Hero() {
         </figure>
       </div>
       <dl className="stats">
-        {stats.map(([n, u, t]) => (
-          <div key={t}>
-            <dt>{t}</dt>
+        {stats.map(({ value, unit, label }) => (
+          <div key={label}>
+            <dt>{label}</dt>
             <dd>
-              {n}
-              <span>{u}</span>
+              {value}
+              <span>{unit}</span>
             </dd>
           </div>
         ))}
@@ -79,14 +80,7 @@ export function Experience() {
           <article key={company}>
             <div className="meta">
               <div className="date">{employmentPeriod(date)}</div>
-              <ul>
-                {stack.split(' · ').map((skill) => (
-                  <li key={skill}>
-                    <BrandIcon name={skill} />
-                    {skill}
-                  </li>
-                ))}
-              </ul>
+              <TechnologyList items={stack} />
             </div>
             <div>
               <div className="company-header">
@@ -158,14 +152,12 @@ function ProjectCard({ name, domain, slug, description, technical }) {
             )}
             <h5>My contributions</h5>
             <p>{technical.contribution}</p>
-            <ul className="project-tags" aria-label="Technologies">
-              {technical.tags.map((tag) => (
-                <li key={tag}>
-                  <BrandIcon name={tag} size={16} />
-                  {tag}
-                </li>
-              ))}
-            </ul>
+            <TechnologyList
+              items={technical.tags}
+              className="project-tags"
+              label="Technologies"
+              size={16}
+            />
           </div>
         )}
       </div>
@@ -183,11 +175,8 @@ function ProjectCollection({ title, items, period }) {
         {period && <div className="date">{employmentPeriod(period)}</div>}
       </div>
       <div className="cards">
-        {items.map(([name, domain, slug, description, technical]) => (
-          <ProjectCard
-            key={domain}
-            {...{ name, domain, slug, description, technical }}
-          />
+        {items.map((project) => (
+          <ProjectCard key={project.id} {...project} />
         ))}
       </div>
     </div>
@@ -207,7 +196,7 @@ export function Projects() {
       <ProjectCollection
         title="Eosensing"
         items={eosensing}
-        period={jobs[0].date}
+        period={jobs.find((job) => job.id === 'eosensing').date}
       />
     </section>
   )
@@ -219,24 +208,13 @@ export function Skills() {
       <a className="research-link" href="#education">
         Education &amp; Credentials ↓
       </a>
-      {skills.map(([label, value]) => (
+      {skills.map(({ label, items }) => (
         <article key={label}>
           <h3>
             <BrandIcon name={label} size={20} />
             {label}
           </h3>
-          <ul className="skill-list">
-            {value.split(', ').map((skill) => (
-              <li key={skill}>
-                <BrandIcon
-                  name={
-                    skill === 'Hugging Face' ? 'Hugging Face Monochrome' : skill
-                  }
-                />
-                {skill}
-              </li>
-            ))}
-          </ul>
+          <TechnologyList items={items} className="skill-list" />
         </article>
       ))}
     </section>

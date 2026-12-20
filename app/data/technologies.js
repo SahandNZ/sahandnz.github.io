@@ -1,0 +1,398 @@
+export const technologies = {
+  aerospike: {
+    name: 'Aerospike',
+    icon: 'aerospike',
+  },
+  'ai-agents': {
+    name: 'AI Agents',
+    icon: 'bot',
+  },
+  ansible: {
+    name: 'Ansible',
+    icon: 'ansible',
+  },
+  'applied-ai': {
+    name: 'Applied AI',
+    icon: 'brain-circuit',
+  },
+  'asynchronous-programming': {
+    name: 'Asynchronous Programming',
+    icon: 'workflow',
+  },
+  aws: {
+    name: 'AWS',
+    icon: 'amazonwebservices',
+  },
+  'background-processing': {
+    name: 'Background Processing',
+    icon: 'list-todo',
+  },
+  bash: {
+    name: 'Bash',
+    icon: 'gnubash',
+  },
+  'basics-of-reinforcement-learning': {
+    name: 'Basics of Reinforcement Learning',
+    icon: 'repeat',
+  },
+  binance: {
+    name: 'Binance',
+    icon: 'binance',
+  },
+  bitget: {
+    name: 'Bitget',
+    icon: 'bitget',
+  },
+  'canvas-api': {
+    name: 'Canvas API',
+    icon: 'chart-line',
+  },
+  cdn: {
+    name: 'CDN',
+    icon: 'network',
+  },
+  celery: {
+    name: 'Celery',
+    icon: 'celery',
+  },
+  chroma: {
+    name: 'Chroma',
+    icon: 'chroma',
+  },
+  'ci-cd': {
+    name: 'CI/CD',
+    icon: 'infinity',
+  },
+  'claude-and-chatgpt-plugins': {
+    name: 'Claude and ChatGPT plugins',
+    icon: 'plug',
+  },
+  'claude-api': {
+    name: 'Claude API',
+    icon: 'anthropic',
+  },
+  clickhouse: {
+    name: 'ClickHouse',
+    icon: 'clickhouse',
+  },
+  'cloud-infrastructure': {
+    name: 'Cloud Infrastructure',
+    icon: 'cloud',
+  },
+  cloudflare: {
+    name: 'Cloudflare',
+    icon: 'cloudflare',
+  },
+  'cloudflare-tunnel': {
+    name: 'Cloudflare Tunnel',
+    icon: 'cloudflare',
+  },
+  csv: {
+    name: 'CSV',
+    icon: 'file-code',
+  },
+  django: {
+    name: 'Django',
+    icon: 'django',
+  },
+  dns: {
+    name: 'DNS',
+    icon: 'globe',
+  },
+  docker: {
+    name: 'Docker',
+    icon: 'docker',
+  },
+  'docker-compose': {
+    name: 'Docker Compose',
+    icon: 'docker',
+  },
+  'document-ingestion': {
+    name: 'Document Ingestion',
+    icon: 'file-input',
+  },
+  elasticsearch: {
+    name: 'Elasticsearch',
+    icon: 'elasticsearch',
+  },
+  embeddings: {
+    name: 'Embeddings',
+    icon: 'binary',
+  },
+  'event-logs': {
+    name: 'Event logs',
+    icon: 'scroll-text',
+  },
+  fastapi: {
+    name: 'FastAPI',
+    icon: 'fastapi',
+  },
+  'financial-data': {
+    name: 'Financial Data',
+    icon: 'chart-candlestick',
+  },
+  'financial-data-processing': {
+    name: 'Financial Data Processing',
+    icon: 'chart-no-axes-combined',
+  },
+  firewalls: {
+    name: 'Firewalls',
+    icon: 'shield',
+  },
+  flannel: {
+    name: 'Flannel',
+    icon: 'flannel',
+  },
+  'fraud-detection': {
+    name: 'Fraud Detection',
+    icon: 'shield-check',
+  },
+  geojson: {
+    name: 'GeoJSON',
+    icon: 'map',
+  },
+  geothermal: {
+    name: 'Geothermal',
+    icon: 'thermometer',
+  },
+  geotiff: {
+    name: 'GeoTIFF',
+    icon: 'layers',
+  },
+  gis: {
+    name: 'GIS',
+    icon: 'map',
+  },
+  git: {
+    name: 'Git',
+    icon: 'git',
+  },
+  'github-actions': {
+    name: 'GitHub Actions',
+    icon: 'githubactions',
+  },
+  'gitlab-ci': {
+    name: 'GitLab CI',
+    icon: 'gitlab',
+  },
+  'gitlab-runner': {
+    name: 'GitLab Runner',
+    icon: 'gitlab',
+  },
+  'google-cloud-platform': {
+    name: 'Google Cloud Platform',
+    icon: 'googlecloud',
+  },
+  grpc: {
+    name: 'gRPC',
+    icon: 'network',
+  },
+  helm: {
+    name: 'Helm',
+    icon: 'helm',
+  },
+  hetzner: {
+    name: 'Hetzner',
+    icon: 'hetzner',
+  },
+  'hugging-face': {
+    name: 'Hugging Face',
+    icon: 'huggingface',
+    iconName: 'Hugging Face Monochrome',
+  },
+  'hybrid-infrastructure': {
+    name: 'Hybrid Infrastructure',
+    icon: 'layers',
+  },
+  influxdb: {
+    name: 'InfluxDB',
+    icon: 'influxdb',
+  },
+  'ipsec-vpn': {
+    name: 'IPsec VPN',
+    icon: 'shield-check',
+  },
+  kubernetes: {
+    name: 'Kubernetes',
+    icon: 'kubernetes',
+  },
+  linux: {
+    name: 'Linux',
+    icon: 'linux',
+  },
+  llms: {
+    name: 'LLMs',
+    icon: 'brain',
+  },
+  longhorn: {
+    name: 'Longhorn',
+    icon: 'longhorn',
+  },
+  'machine-learning': {
+    name: 'Machine Learning',
+    icon: 'brain-circuit',
+  },
+  'microsoft-azure': {
+    name: 'Microsoft Azure',
+    icon: 'azure',
+  },
+  minio: {
+    name: 'MinIO',
+    icon: 'minio',
+  },
+  'natural-language-processing': {
+    name: 'Natural Language Processing',
+    icon: 'messages-square',
+  },
+  networking: {
+    name: 'Networking',
+    icon: 'network',
+  },
+  nginx: {
+    name: 'Nginx',
+    icon: 'nginx',
+  },
+  numpy: {
+    name: 'NumPy',
+    icon: 'numpy',
+  },
+  'openai-api': {
+    name: 'OpenAI API',
+    icon: 'openai',
+  },
+  ovhcloud: {
+    name: 'OVHcloud',
+    icon: 'ovh',
+  },
+  pandas: {
+    name: 'Pandas',
+    icon: 'pandas',
+  },
+  pfsense: {
+    name: 'pfSense',
+    icon: 'pfsense',
+  },
+  postgis: {
+    name: 'PostGIS',
+    icon: 'map',
+  },
+  postgresql: {
+    name: 'PostgreSQL',
+    icon: 'postgresql',
+  },
+  'prompt-engineering': {
+    name: 'Prompt Engineering',
+    icon: 'terminal',
+  },
+  pytest: {
+    name: 'Pytest',
+    icon: 'pytest',
+  },
+  python: {
+    name: 'Python',
+    icon: 'python',
+  },
+  pytorch: {
+    name: 'PyTorch',
+    icon: 'pytorch',
+  },
+  'quantitative-finance': {
+    name: 'Quantitative Finance',
+    icon: 'chart-candlestick',
+  },
+  rag: {
+    name: 'RAG',
+    icon: 'file-search',
+  },
+  react: {
+    name: 'React',
+    icon: 'react',
+  },
+  redis: {
+    name: 'Redis',
+    icon: 'redis',
+  },
+  'rest-apis': {
+    name: 'REST APIs',
+    icon: 'plug',
+  },
+  routing: {
+    name: 'Routing',
+    icon: 'route',
+  },
+  seaweedfs: {
+    name: 'SeaweedFS',
+    icon: 'seaweedfs',
+  },
+  sentencepiece: {
+    name: 'SentencePiece',
+    icon: 'split',
+  },
+  simulation: {
+    name: 'Simulation',
+    icon: 'activity',
+  },
+  'ssl-tls': {
+    name: 'SSL/TLS',
+    icon: 'lock-keyhole',
+  },
+  terraform: {
+    name: 'Terraform',
+    icon: 'terraform',
+  },
+  'time-series-forecasting': {
+    name: 'Time-Series Forecasting',
+    icon: 'chart-no-axes-combined',
+  },
+  traefik: {
+    name: 'Traefik',
+    icon: 'traefik',
+  },
+  typescript: {
+    name: 'TypeScript',
+    icon: 'typescript',
+  },
+  valkey: {
+    name: 'Valkey',
+    icon: 'valkey',
+  },
+  'vector-retrieval': {
+    name: 'Vector Retrieval',
+    icon: 'scan-search',
+  },
+  'vectorized-backtesting': {
+    name: 'Vectorized Backtesting',
+    icon: 'chart-line',
+  },
+  'vmware-esxi': {
+    name: 'VMware ESXi',
+    icon: 'vmware',
+  },
+  'web-development': {
+    name: 'Web development',
+    icon: 'globe',
+  },
+  websocket: {
+    name: 'WebSocket',
+    icon: 'arrow-left-right',
+  },
+  word2vec: {
+    name: 'Word2Vec',
+    icon: 'network',
+  },
+}
+
+/** Resolve a canonical technology ID, optionally preserving context-specific wording. */
+export function resolveTechnology(item) {
+  const id = typeof item === 'string' ? item : item.id
+  const technology = Object.hasOwn(technologies, id) && technologies[id]
+  if (!technology) throw new Error(`Unknown technology: ${id}`)
+  return {
+    id,
+    name:
+      typeof item === 'string'
+        ? technology.name
+        : (item.label ?? technology.name),
+    icon: technology.icon,
+  }
+}

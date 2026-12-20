@@ -1,36 +1,114 @@
 export const skills = [
-  [
-    'Languages & Frameworks',
-    'Python, Bash, TypeScript, React, FastAPI, Django, Celery, REST APIs, Background Processing, Pytest',
-  ],
-  [
-    'AI & Machine Learning',
-    'PyTorch, NumPy, Pandas, Hugging Face, Machine Learning, Time-Series Forecasting, Basics of Reinforcement Learning',
-  ],
-  [
-    'NLP & Agentic Systems',
-    'Natural Language Processing, LLMs, OpenAI API, Claude API, Prompt Engineering, Embeddings, Word2Vec, SentencePiece, RAG, AI Agents, Document Ingestion, Vector Retrieval',
-  ],
-  [
-    'Containers & Orchestration',
-    'Kubernetes, Helm, Docker, Docker Compose, Flannel, Longhorn',
-  ],
-  [
-    'CI/CD & Automation',
-    'GitLab CI, GitLab Runner, GitHub Actions, Git, Terraform, Ansible',
-  ],
-  ['Platform & Infrastructure', 'Linux, VMware ESXi'],
-  [
-    'Networking & Security',
-    'Networking, Nginx, Traefik, pfSense, Firewalls, Routing, IPsec VPN, SSL/TLS, DNS, CDN',
-  ],
-  [
-    'Cloud Platforms',
-    'AWS, Google Cloud Platform, Microsoft Azure, Hetzner, OVHcloud, Cloudflare',
-  ],
-  [
-    'Databases & Data Infrastructure',
-    'PostgreSQL, Redis, Elasticsearch, PostGIS, InfluxDB, Chroma, ClickHouse',
-  ],
-  ['Object Storage', 'MinIO, SeaweedFS'],
+  {
+    label: 'Languages & Frameworks',
+    items: [
+      'python',
+      'bash',
+      'typescript',
+      'react',
+      'fastapi',
+      'django',
+      'celery',
+      'rest-apis',
+      'background-processing',
+      'pytest',
+    ],
+  },
+  {
+    label: 'AI & Machine Learning',
+    items: [
+      'pytorch',
+      'numpy',
+      'pandas',
+      'hugging-face',
+      'machine-learning',
+      'time-series-forecasting',
+      'basics-of-reinforcement-learning',
+    ],
+  },
+  {
+    label: 'NLP & Agentic Systems',
+    items: [
+      'natural-language-processing',
+      'llms',
+      'openai-api',
+      'claude-api',
+      'prompt-engineering',
+      'embeddings',
+      'word2vec',
+      'sentencepiece',
+      'rag',
+      'ai-agents',
+      'document-ingestion',
+      'vector-retrieval',
+    ],
+  },
+  {
+    label: 'Containers & Orchestration',
+    items: [
+      'kubernetes',
+      'helm',
+      'docker',
+      'docker-compose',
+      'flannel',
+      'longhorn',
+    ],
+  },
+  {
+    label: 'CI/CD & Automation',
+    items: [
+      'gitlab-ci',
+      'gitlab-runner',
+      'github-actions',
+      'git',
+      'terraform',
+      'ansible',
+    ],
+  },
+  {
+    label: 'Platform & Infrastructure',
+    items: ['linux', 'vmware-esxi'],
+  },
+  {
+    label: 'Networking & Security',
+    items: [
+      'networking',
+      'nginx',
+      'traefik',
+      'pfsense',
+      'firewalls',
+      'routing',
+      'ipsec-vpn',
+      'ssl-tls',
+      'dns',
+      'cdn',
+    ],
+  },
+  {
+    label: 'Cloud Platforms',
+    items: [
+      'aws',
+      'google-cloud-platform',
+      'microsoft-azure',
+      'hetzner',
+      'ovhcloud',
+      'cloudflare',
+    ],
+  },
+  {
+    label: 'Databases & Data Infrastructure',
+    items: [
+      'postgresql',
+      'redis',
+      'elasticsearch',
+      'postgis',
+      'influxdb',
+      'chroma',
+      'clickhouse',
+    ],
+  },
+  {
+    label: 'Object Storage',
+    items: ['minio', 'seaweedfs'],
+  },
 ]

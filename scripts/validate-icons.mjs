@@ -2,19 +2,37 @@ import assert from 'node:assert/strict'
 import { readFileSync, existsSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { icons } from '../app/iconRegistry.js'
+import { resolveTechnology, technologies } from '../app/data/technologies.js'
 import { skills } from '../app/data/skills.js'
 import { jobs } from '../app/data/experience.js'
 import { independent, eosensing } from '../app/data/projects.js'
 import { research } from '../app/data/research.js'
 import { courses } from '../app/data/certifications.js'
 
-const labels = new Set([
-  ...skills.flatMap(([category, values]) => [category, ...values.split(', ')]),
-  ...jobs.flatMap((job) => job.stack.split(' · ')),
+const technologyItems = [
+  ...skills.flatMap(({ items }) => items),
+  ...jobs.flatMap((job) => job.stack),
   ...[...independent, ...eosensing].flatMap(
-    (project) => project[4]?.tags ?? [],
+    (project) => project.technical?.tags ?? [],
   ),
-  ...research.flatMap((entry) => [entry.platform, ...entry.tags]),
+  ...research.flatMap((entry) => entry.tags),
+]
+for (const [id, technology] of Object.entries(technologies)) {
+  assert(id && technology.name && technology.icon)
+  assert.equal(icons[technology.iconName ?? technology.name], technology.icon)
+}
+assert.equal(
+  new Set(Object.values(technologies).map(({ name }) => name)).size,
+  Object.keys(technologies).length,
+)
+for (const item of technologyItems) {
+  const technology = resolveTechnology(item)
+  assert(technology.name && technology.icon)
+}
+const labels = new Set([
+  ...skills.map(({ label }) => label),
+  ...research.map((entry) => entry.platform),
+  ...technologyItems.map((item) => resolveTechnology(item).name),
   'Education',
   'Courses & Certifications',
   'Languages',

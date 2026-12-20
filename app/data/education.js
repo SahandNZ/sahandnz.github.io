@@ -7,6 +7,12 @@ export const education = {
 }
 
 export const languages = [
-  ['English', 'Professional working proficiency (B2–C1)'],
-  ['Norwegian', 'Beginner · Currently learning'],
+  {
+    language: 'English',
+    level: 'Professional working proficiency (B2–C1)',
+  },
+  {
+    language: 'Norwegian',
+    level: 'Beginner · Currently learning',
+  },
 ]

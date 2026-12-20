@@ -5,6 +5,10 @@ import { icons } from '../iconRegistry'
 
 export default function BrandIcon({ name, size = 17, label }) {
   const icon = Object.hasOwn(icons, name) && icons[name]
+  return <Icon asset={icon} size={size} label={label} />
+}
+
+export function Icon({ asset: icon, size = 17, label }) {
   if (!icon) return null
   const src =
     iconRoot + (icon.includes('/') ? icon : 'technologies/marks.svg#' + icon)

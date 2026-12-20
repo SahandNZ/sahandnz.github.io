@@ -11,7 +11,8 @@ const researchEntries = [
     cta: 'View Repository',
     description:
       'A Python framework for financial machine learning, market data processing, and quantitative strategy backtesting.',
-    tags: ['Python', 'PyTorch', 'NumPy', 'Pandas', 'Quantitative Finance'],
+    tags: ['python', 'pytorch', 'numpy', 'pandas', 'quantitative-finance'],
+    id: 'fintorch',
   },
   {
     title: 'PyCCX',
@@ -23,7 +24,17 @@ const researchEntries = [
     cta: 'View Repository',
     description:
       'A modular Python SDK for cryptocurrency exchange integration, real-time market data, and trading operations.',
-    tags: ['Python', 'REST API', 'WebSocket', 'Binance', 'Bitget'],
+    tags: [
+      'python',
+      {
+        id: 'rest-apis',
+        label: 'REST API',
+      },
+      'websocket',
+      'binance',
+      'bitget',
+    ],
+    id: 'pyccx',
   },
   {
     title: 'GeoMind',
@@ -35,7 +46,15 @@ const researchEntries = [
     cta: 'View Repository',
     description:
       'Python toolkit for geothermal design agents, with a Run API for recording, resuming and replaying workflows.',
-    tags: ['Python', 'AI agents', 'Event logs'],
+    tags: [
+      'python',
+      {
+        id: 'ai-agents',
+        label: 'AI agents',
+      },
+      'event-logs',
+    ],
+    id: 'geomind',
   },
   {
     title: 'GEMINI',
@@ -47,11 +66,17 @@ const researchEntries = [
     cta: 'View Repository',
     description:
       'Python engine for geothermal plant simulations, historical replay and live updates.',
-    tags: ['Python', 'Simulation', 'Geothermal'],
-    details: [['License', 'Apache-2.0']],
+    tags: ['python', 'simulation', 'geothermal'],
+    details: [
+      {
+        label: 'License',
+        value: 'Apache-2.0',
+      },
+    ],
     upstreamName: 'GEMINI Digital Twin',
     upstream:
       'https://github.com/GEMINI-Digital-Twin/gemini-geothermal-suite-open',
+    id: 'gemini',
   },
   {
     title: 'Crypto News & Price Momentum Dataset',
@@ -72,25 +97,40 @@ const researchEntries = [
     contribution:
       'Developed the news collection and price-momentum labelling pipeline, published the dataset on Hugging Face, and trained Word2Vec and SentencePiece models.',
     tags: [
-      'Python',
-      'NLP',
-      'Machine Learning',
-      'Word2Vec',
-      'SentencePiece',
-      'Quantitative Finance',
-      'Financial Data',
+      'python',
+      {
+        id: 'natural-language-processing',
+        label: 'NLP',
+      },
+      'machine-learning',
+      'word2vec',
+      'sentencepiece',
+      'quantitative-finance',
+      'financial-data',
     ],
     details: [
-      ['Data', '180,345 rows · CSV · 52.4 MB'],
-      ['Tasks', 'Text classification, sentiment analysis'],
-      ['License', 'OpenRAIL'],
-      ['First upload', '7 June 2023'],
+      {
+        label: 'Data',
+        value: '180,345 rows · CSV · 52.4 MB',
+      },
+      {
+        label: 'Tasks',
+        value: 'Text classification, sentiment analysis',
+      },
+      {
+        label: 'License',
+        value: 'OpenRAIL',
+      },
+      {
+        label: 'First upload',
+        value: '7 June 2023',
+      },
     ],
+    id: 'crypto-news-price-momentum-dataset',
   },
 ]
 
 // Preserve source order for equal years across all resource types.
-
 export const research = [...researchEntries].sort(
   (a, b) => (b.startYear ?? 0) - (a.startYear ?? 0),
 )

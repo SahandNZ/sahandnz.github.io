@@ -1,9 +1,21 @@
 import { base } from '../assets.js'
 
 export const stats = [
-  ['300', '+', 'Production services managed'],
-  ['<15', ' min', 'Deployment time at ChatYar'],
-  ['40', '%+', 'API throughput increase'],
+  {
+    value: '300',
+    unit: '+',
+    label: 'Production services managed',
+  },
+  {
+    value: '<15',
+    unit: ' min',
+    label: 'Deployment time at ChatYar',
+  },
+  {
+    value: '40',
+    unit: '%+',
+    label: 'API throughput increase',
+  },
 ]
 
 export const name = 'Sahand Nazarzadeh Dinar'
