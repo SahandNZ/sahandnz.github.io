@@ -22,7 +22,7 @@ export function Hero() {
           <small>Open to work</small>
           <h1 id="name">
             Sahand <br />
-            Nazarzadeh Dinar<span>.</span>
+            Nazarzadeh
           </h1>
           <h2>{role}</h2>
           <p>{intro}</p>

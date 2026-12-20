@@ -202,7 +202,7 @@ dd {
   letter-spacing: -0.045em;
 }
 h1 {
-  font-size: min(6.25vw, 78px);
+  font-size: min(7.6vw, 94px);
   letter-spacing: -0.05em;
   line-height: 1.01;
   margin: 20px 0 24px;
@@ -468,7 +468,7 @@ aside {
     margin-top: 4px;
   }
   h1 {
-    font-size: 10.1vw;
+    font-size: min(13.5vw, 76px);
     margin: 14px 0 18px;
   }
   .hero h2 {
@@ -605,6 +605,9 @@ aside {
   .hero {
     display: block;
     padding: 0;
+  }
+  h1::after {
+    content: ' Dinar';
   }
   h1 {
     font-size: 24pt;
