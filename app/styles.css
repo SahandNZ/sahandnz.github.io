@@ -349,7 +349,7 @@ ul {
 }
 .cards {
   display: grid;
-  align-items: start;
+  align-items: stretch;
   grid-auto-flow: column;
   grid-auto-columns: 1fr;
   gap: var(--gap);
