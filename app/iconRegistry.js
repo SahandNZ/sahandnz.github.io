@@ -38,7 +38,7 @@ const canonicalIcons = {
   gRPC: 'network',
   Valkey: 'valkey',
   'Canvas API': 'chart-line',
-  Bitget: 'chart-candlestick',
+  Bitget: 'bitget',
   'Event logs': 'scroll-text',
   Simulation: 'activity',
   Geothermal: 'thermometer',
