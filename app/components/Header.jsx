@@ -33,16 +33,11 @@ function ThemeToggle() {
     </button>
   )
 }
-const sections = ['experience', 'projects', 'skills', 'education']
+const sections = ['experience', 'projects', 'skills', 'education', 'references']
 export default function Header({ cv, children }) {
   const [active, setActive] = useState('intro')
   const [links, setLinks] = useState([])
-  const topSection =
-    active === 'research'
-      ? 'projects'
-      : active === 'references'
-        ? 'education'
-        : active
+  const topSection = active === 'research' ? 'projects' : active
   useEffect(() => {
     const targets = [...document.querySelectorAll('main > section[id]')]
     setLinks(

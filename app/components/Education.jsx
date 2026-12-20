@@ -7,7 +7,7 @@ export function Education() {
     <section id="education">
       <h2>Education &amp; Credentials</h2>
       <a className="research-link" href="#references">
-        Professional References ↓
+        References ↓
       </a>
       <div className="education-grid">
         <div>
