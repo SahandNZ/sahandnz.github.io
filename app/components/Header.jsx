@@ -35,25 +35,33 @@ function ThemeToggle() {
 }
 const sections = ['experience', 'projects', 'skills']
 export default function Header({ cv, children }) {
-  const [active, setActive] = useState()
+  const [active, setActive] = useState('intro')
+  const [links, setLinks] = useState([])
+  const topSection = active === 'research' ? 'projects' : active
   useEffect(() => {
-    const targets = sections.map((id) => document.getElementById(id))
+    const targets = [...document.querySelectorAll('main > section[id]')]
+    setLinks(
+      targets.map((el) => ({
+        id: el.id,
+        label: el.querySelector(':scope > h2')?.textContent ?? 'Overview',
+      })),
+    )
+    const header = document.querySelector('header')
+    let frame
     function update() {
-      const end =
-        scrollY + innerHeight >= document.documentElement.scrollHeight - 2
-      setActive(
-        end
-          ? 'skills'
-          : targets.findLast(
-              (el) =>
-                el.getBoundingClientRect().top <=
-                Math.max(150, innerHeight * 0.27),
-            )?.id,
+      const midpoint = (innerHeight + header.offsetHeight) / 2
+      const section = targets.findLast(
+        (el) => el.getBoundingClientRect().top <= midpoint,
       )
+      setActive(section?.id ?? 'intro')
+      frame = undefined
+    }
+    function schedule() {
+      frame ??= requestAnimationFrame(update)
     }
     update()
-    window.addEventListener('scroll', update, { passive: true })
-    window.addEventListener('resize', update)
+    window.addEventListener('scroll', schedule, { passive: true })
+    window.addEventListener('resize', schedule)
     const observer = new IntersectionObserver((entries) =>
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
@@ -63,11 +71,12 @@ export default function Header({ cv, children }) {
       }),
     )
     targets.forEach((el) => observer.observe(el))
-    observer.observe(document.getElementById('research'))
+
     return () => {
+      cancelAnimationFrame(frame)
       observer.disconnect()
-      window.removeEventListener('scroll', update)
-      window.removeEventListener('resize', update)
+      window.removeEventListener('scroll', schedule)
+      window.removeEventListener('resize', schedule)
     }
   }, [])
   return (
@@ -82,7 +91,7 @@ export default function Header({ cv, children }) {
             <a
               key={id}
               href={'#' + id}
-              aria-current={active === id ? 'location' : undefined}
+              aria-current={topSection === id ? 'location' : undefined}
             >
               {id[0].toUpperCase() + id.slice(1)}
             </a>
@@ -104,6 +113,22 @@ export default function Header({ cv, children }) {
             <path d="M10 1V13M5 8L10 13L15 8M2 14V18H18V14" />
           </svg>
         </a>
+      </div>
+      <div
+        role="navigation"
+        className="section-dots"
+        aria-label="Page sections"
+      >
+        {links.map(({ id, label }) => (
+          <a
+            key={id}
+            href={'#' + id}
+            aria-label={label}
+            aria-current={active === id ? 'location' : undefined}
+          >
+            <span aria-hidden="true">{label}</span>
+          </a>
+        ))}
       </div>
     </header>
   )
