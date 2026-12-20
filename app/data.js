@@ -392,6 +392,11 @@ export const references = [
     company: 'ChatYar',
     position: 'Chief Technology Officer (CTO)',
     organization: 'ChatYar',
+    location: 'Tehran, Iran',
+    companyDescription:
+      'ChatYar develops conversational AI and intelligent automation solutions for businesses.',
+    relationshipContext:
+      'Professional reference for my work in backend engineering, AI platforms, and cloud infrastructure at ChatYar.',
     companyWebsite: 'https://chatyar.ir/',
     linkedin: 'https://www.linkedin.com/in/mostafa-ahooei-1b82531a3/',
   },

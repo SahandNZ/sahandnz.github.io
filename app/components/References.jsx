@@ -14,7 +14,9 @@ export function References() {
               <p className="reference-relationship">{reference.relationship}</p>
               <p className="reference-row">
                 <BrandIcon name="Organization" />
-                {reference.position} · {reference.organization}
+                {reference.position}
+                {reference.organization !== reference.company &&
+                  ` · ${reference.organization}`}
               </p>
               {reference.academicPosition && (
                 <>
@@ -29,6 +31,16 @@ export function References() {
                 <p className="reference-row">
                   <BrandIcon name="Location" />
                   {reference.location}
+                </p>
+              )}
+              {reference.companyDescription && (
+                <p className="reference-context">
+                  {reference.companyDescription}
+                </p>
+              )}
+              {reference.relationshipContext && (
+                <p className="reference-context">
+                  {reference.relationshipContext}
                 </p>
               )}
             </div>

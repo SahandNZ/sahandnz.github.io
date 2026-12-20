@@ -1217,6 +1217,9 @@ li {
 .reference-details .reference-department {
   margin-left: 25px;
 }
+.reference-card .reference-context {
+  margin-top: 10px;
+}
 .reference-links {
   display: flex;
   flex-wrap: wrap;
