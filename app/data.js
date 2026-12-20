@@ -1,5 +1,5 @@
-export const base = process.env.BASE_PATH || ''
-export const brandAsset = (filename) => base + '/' + filename + '?v=2'
+import { base } from './assets'
+
 export const linkedin = 'https://www.linkedin.com/in/sahand-nazarzadeh/'
 export const github = 'https://github.com/SahandNZ'
 export const jobs = [
@@ -36,11 +36,13 @@ export const independent = [
   [
     'TickEra',
     'tickera.xyz',
+    'tickera',
     'Explore financial charts, test trading ideas on historical data and practise with simulated funds.',
   ],
   [
     'GeoMind',
     'geomind.team',
+    'geomind',
     'Design a geothermal heating and cooling plant with AI agents and evaluate it with a digital twin.',
   ],
 ]
@@ -48,16 +50,19 @@ export const eosensing = [
   [
     'WildfirePath',
     'wildfirepath.com',
+    'wildfirepath',
     'Simulate wildfire spread and retrieve burn probabilities and fire perimeters through an API.',
   ],
   [
     'EyeShine Alert',
     'eyeshinealert.com',
+    'eyeshine-alert',
     'Warn drivers about wildlife ahead using collision hotspots and reports from other drivers.',
   ],
   [
     'MapCanva',
     'mapcanva.com',
+    'mapcanva',
     'Find geographic data, analyse it and turn it into interactive maps.',
   ],
 ]

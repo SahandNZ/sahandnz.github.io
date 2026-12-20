@@ -1,5 +1,5 @@
 'use client'
-import { brandAsset } from '../data'
+import { branding } from '../assets'
 import { useEffect, useState } from 'react'
 
 function ThemeToggle() {
@@ -83,7 +83,7 @@ export default function Header({ cv, children }) {
     <header>
       <div className="bar">
         <a className="logo" href="#top" aria-label="Sahand Nazarzadeh, home">
-          <img src={brandAsset('favicon.svg')} width="44" height="44" alt="" />
+          <img src={branding('favicon.svg')} width="44" height="44" alt="" />
           Sahand Nazarzadeh
         </a>
         <nav aria-label="Main">

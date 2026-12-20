@@ -4,6 +4,7 @@
   "description": "",
   "scripts": {
     "build": "next build --webpack",
+    "postbuild": "node -e \"require('node:fs').copyFileSync('out/documents/sahand-nazarzadeh-cv.pdf', 'out/Sahand-CV.pdf')\"",
     "dev": "next dev"
   },
   "keywords": [],

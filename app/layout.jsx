@@ -1,5 +1,6 @@
 import localFont from 'next/font/local'
-import { brandAsset, site, name, role } from './data'
+import { base, branding, images as imageRoot } from './assets'
+import { site, name, role } from './data'
 import './styles.css'
 
 const inter = localFont({
@@ -20,7 +21,7 @@ const description =
   ' based in Trondheim, Norway. APIs, Kubernetes and continuous delivery.'
 const images = [
   {
-    url: new URL(brandAsset('social.jpg'), site).href,
+    url: new URL(imageRoot + 'social/og-image.jpg', site).href,
     width: 1200,
     height: 630,
     alt: title,
@@ -31,19 +32,19 @@ export const metadata = {
   icons: {
     icon: [
       {
-        url: brandAsset('favicon.ico'),
+        url: base + '/favicon.ico?v=2',
         sizes: '16x16 32x32',
         type: 'image/x-icon',
       },
       ...[16, 32, 192, 512].map((n) => ({
-        url: brandAsset('favicon-' + n + 'x' + n + '.png'),
+        url: branding('favicon-' + n + 'x' + n + '.png'),
         sizes: n + 'x' + n,
         type: 'image/png',
       })),
-      { url: brandAsset('favicon.svg'), sizes: 'any', type: 'image/svg+xml' },
+      { url: branding('favicon.svg'), sizes: 'any', type: 'image/svg+xml' },
     ],
     apple: {
-      url: brandAsset('apple-touch-icon.png'),
+      url: branding('apple-touch-icon.png'),
       sizes: '180x180',
       type: 'image/png',
     },

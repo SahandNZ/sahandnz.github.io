@@ -1,10 +1,10 @@
-import { base } from '../data'
+import { icons as iconRoot } from '../assets'
 
 // SVG symbols inherit the surrounding text color. Full-color assets use files.
 const icons = {
-  GitHub: 'github',
-  LinkedIn: 'linkedin',
-  'Hugging Face': 'huggingface.svg',
+  GitHub: 'social/marks.svg#github',
+  LinkedIn: 'social/marks.svg#linkedin',
+  'Hugging Face': 'social/huggingface.svg',
   Python: 'python',
   FastAPI: 'fastapi',
   Django: 'django',
@@ -44,28 +44,28 @@ const icons = {
   'Machine Learning': 'brain-circuit',
   'Quantitative Finance': 'chart-line',
   'Financial Data': 'chart-candlestick',
-  Eosensing: 'eosensing.svg',
-  ChatYar: 'chatyar.webp',
-  'Behsazan Mellat': 'behsazan.webp',
-  TickEra: 'tickera',
-  GeoMind: 'geomind.svg',
-  WildfirePath: 'wildfirepath.svg',
-  'EyeShine Alert': 'eyeshine.svg',
-  MapCanva: 'mapcanva.webp',
+  Eosensing: 'companies/eosensing.svg',
+  ChatYar: 'companies/chatyar.webp',
+  'Behsazan Mellat': 'companies/behsazan-mellat.webp',
+  TickEra: 'projects/marks.svg#tickera',
+  GeoMind: 'projects/geomind.svg',
+  WildfirePath: 'projects/wildfirepath.svg',
+  'EyeShine Alert': 'projects/eyeshine-alert.svg',
+  MapCanva: 'projects/mapcanva.webp',
 }
 
 export default function BrandIcon({ name, size = 17, label }) {
   const icon = Object.hasOwn(icons, name) && icons[name]
   if (!icon) return null
-  const path = base + '/icons/'
+  const src =
+    iconRoot + (icon.includes('/') ? icon : 'technologies/marks.svg#' + icon)
   const props = {
     width: size,
     height: size,
     className: 'brand-icon',
     'aria-hidden': label ? undefined : true,
   }
-  if (icon.includes('.'))
-    return <img {...props} src={path + icon} alt={label || ''} />
+  if (!src.includes('#')) return <img {...props} src={src} alt={label || ''} />
   return (
     <svg
       {...props}
@@ -73,7 +73,7 @@ export default function BrandIcon({ name, size = 17, label }) {
       aria-label={label}
       focusable="false"
     >
-      <use href={path + 'marks.svg#' + icon} />
+      <use href={src} />
     </svg>
   )
 }

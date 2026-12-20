@@ -1,6 +1,6 @@
+import { images, portrait } from '../assets'
 import BrandIcon from './BrandIcon'
 import {
-  base,
   jobs,
   stats,
   skills,
@@ -36,10 +36,8 @@ export function Hero() {
         </div>
         <figure>
           <img
-            src={base + '/headshot.webp'}
-            srcSet={
-              base + '/headshot-320.webp 320w, ' + base + '/headshot.webp 1254w'
-            }
+            src={portrait}
+            srcSet={`${images}profile/headshot-320.webp 320w, ${portrait} 1254w`}
             sizes="(max-width: 740px) 130px, (max-width: 1244px) 30vw, 370px"
             width="1254"
             height="1254"
@@ -103,7 +101,8 @@ export function Experience() {
   )
 }
 
-function ProjectCard({ name, domain, description }) {
+function ProjectCard({ name, domain, slug, description }) {
+  const image = images + 'projects/' + slug
   return (
     <a
       className="card"
@@ -116,17 +115,8 @@ function ProjectCard({ name, domain, description }) {
         decoding="async"
         width="1280"
         height="800"
-        src={base + '/shots/' + domain + '.jpg'}
-        srcSet={
-          base +
-          '/shots/' +
-          domain +
-          '.webp 800w, ' +
-          base +
-          '/shots/' +
-          domain +
-          '.jpg 1280w'
-        }
+        src={image + '.jpg'}
+        srcSet={`${image}.webp 800w, ${image}.jpg 1280w`}
         sizes="(max-width: 740px) 90vw, (max-width: 1244px) 44vw, 548px"
         alt={name + ' homepage'}
       />
@@ -152,8 +142,8 @@ function ProjectCollection({ title, items, period }) {
         {period && <div className="date">{employmentPeriod(period)}</div>}
       </div>
       <div className="cards">
-        {items.map(([name, domain, description]) => (
-          <ProjectCard key={domain} {...{ name, domain, description }} />
+        {items.map(([name, domain, slug, description]) => (
+          <ProjectCard key={domain} {...{ name, domain, slug, description }} />
         ))}
       </div>
     </div>

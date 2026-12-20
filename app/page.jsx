@@ -1,8 +1,9 @@
+import { portrait, resume } from './assets'
 import { Research } from './components/Research'
 import Header from './components/Header'
 import { Footer, Social } from './components/Links'
 import { Hero, Experience, Projects, Skills } from './components/Sections'
-import { site, name, role, linkedin, github, huggingFace, base } from './data'
+import { site, name, role, linkedin, github, huggingFace } from './data'
 
 export default function Home() {
   const person = {
@@ -11,7 +12,7 @@ export default function Home() {
     name,
     jobTitle: role,
     url: site,
-    image: site + 'headshot.webp',
+    image: new URL(portrait, site).href,
     sameAs: [linkedin, github, huggingFace],
   }
   return (
@@ -23,7 +24,7 @@ export default function Home() {
       <a className="skip" href="#main">
         Skip to content
       </a>
-      <Header cv={base + '/Sahand-CV.pdf'}>
+      <Header cv={resume}>
         <Social compact />
       </Header>
       <main id="main">
