@@ -13,7 +13,6 @@ export function ResearchCard({ entry }) {
     tags,
     details,
   } = entry
-  const technologyIcons = ['Python', 'PyTorch', 'NumPy', 'Pandas', 'Binance']
   const action = entry.cta ?? 'View Dataset'
   return (
     <article
@@ -49,9 +48,7 @@ export function ResearchCard({ entry }) {
           <ul aria-label="Topics" className="research-tags">
             {tags.map((tag) => (
               <li key={tag}>
-                {technologyIcons.includes(tag) && (
-                  <BrandIcon name={tag} size={14} />
-                )}
+                <BrandIcon name={tag} size={16} />
                 {tag}
               </li>
             ))}

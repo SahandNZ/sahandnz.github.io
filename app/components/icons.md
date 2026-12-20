@@ -10,3 +10,8 @@
 - Project marks come from the official favicons of [TickEra](https://tickera.xyz/favicon.svg), [GeoMind](https://geomind.team/favicon.svg), [WildfirePath](https://wildfirepath.com/icons/favicon.svg), [EyeShine Alert](https://eyeshinealert.com/icons/favicon.svg) and [MapCanva](https://mapcanva.com/). TickEra uses the same paths in the sprite so the mark follows the selected theme.
 
 Keep SVG view boxes intact. For raster-only sources, use a small lossless WebP with the original proportions.
+
+- Azure uses the monochrome [Devicon](https://github.com/devicons/devicon/blob/master/icons/azure/azure-plain.svg) mark (MIT license). Longhorn uses the official [CNCF Artwork](https://github.com/cncf/artwork/tree/main/projects/longhorn/icon) monochrome mark; the trademark guidance is stored with the asset licenses.
+- Coursera uses Simple Icons. Google Cloud reuses the technology symbol. IUST and UC San Diego use Lucide university pictograms because a suitable compact institution mark was not selected.
+- Flannel, PostGIS, Chroma, Bitget, Word2Vec and SentencePiece use conceptual network, map, retrieval, market chart, network and text symbols respectively. These pictograms are not organization logos.
+- `npm run test:icons` checks every displayed skill, technology tag, and mapped asset.
