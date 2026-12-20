@@ -9,7 +9,6 @@
   --line: 1px solid light-dark(#dcdcd5, #40413c);
   --radius: 16px;
   --gap: clamp(16px, 2vw, 28px);
-  --space: clamp(48px, 6vw, 88px);
   --shadow: 0 8px 24px #1112;
   --control: 44px;
   --offset: 73px;

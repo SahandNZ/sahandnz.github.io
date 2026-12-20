@@ -116,3 +116,13 @@ export const eosensing = [
     },
   },
 ]
+
+export const projectCollections = [
+  { id: 'independent', title: 'Independent & Open Source', items: independent },
+  {
+    id: 'eosensing',
+    title: 'Eosensing',
+    items: eosensing,
+    employmentId: 'eosensing',
+  },
+]

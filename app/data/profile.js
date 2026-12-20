@@ -18,7 +18,10 @@ export const stats = [
   },
 ]
 
-export const name = 'Sahand Nazarzadeh Dinar'
+export const givenName = 'Sahand'
+export const familyName = 'Nazarzadeh Dinar'
+export const name = givenName + ' ' + familyName
+export const shortName = 'Sahand Nazarzadeh'
 
 export const role = 'Backend & Platform Engineer'
 

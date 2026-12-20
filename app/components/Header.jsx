@@ -1,35 +1,20 @@
 'use client'
 import { branding } from '../assets'
 import InterfaceIcon from './InterfaceIcon'
+import ThemeToggle from './ThemeToggle'
+import { shortName } from '../data/profile'
 import useActiveSection from '../hooks/useActiveSection'
 import { headerSections, sectionsById } from '../data/navigation'
 
-function ThemeToggle() {
-  function toggle() {
-    const root = document.documentElement
-    const current =
-      root.dataset.theme ||
-      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
-    root.dataset.theme = current === 'dark' ? 'light' : 'dark'
-    try {
-      localStorage.setItem('theme', root.dataset.theme)
-    } catch {}
-  }
-  return (
-    <button aria-label="Toggle light and dark theme" onClick={toggle}>
-      <InterfaceIcon name="theme" />
-    </button>
-  )
-}
 export default function Header({ cv, children }) {
   const { active, links } = useActiveSection()
   const topSection = sectionsById[active]?.parent ?? active
   return (
     <header>
       <div className="bar">
-        <a className="logo" href="#top" aria-label="Sahand Nazarzadeh, home">
+        <a className="logo" href="#top" aria-label={shortName + ', home'}>
           <img src={branding('favicon.svg')} width="44" height="44" alt="" />
-          Sahand Nazarzadeh
+          {shortName}
         </a>
         <nav aria-label="Main">
           {headerSections.map(({ id, navigationLabel }) => (
