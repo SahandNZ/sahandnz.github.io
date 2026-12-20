@@ -1,7 +1,7 @@
 import Header from './components/Header'
 import { Footer } from './components/Links'
 import { Hero, Experience, Projects, Skills } from './components/Sections'
-import { site, name, role, linkedin, github, base } from './data'
+import { site, name, role, linkedin, github, huggingFace, base } from './data'
 
 export default function Home() {
   const person = {
@@ -11,7 +11,7 @@ export default function Home() {
     jobTitle: role,
     url: site,
     image: site + 'headshot.webp',
-    sameAs: [linkedin, github],
+    sameAs: [linkedin, github, huggingFace],
   }
   return (
     <>

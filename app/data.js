@@ -83,3 +83,5 @@ export const location = 'Trondheim, Norway'
 export const site = 'https://sahandnz.github.io' + base + '/'
 export const intro =
   'I build APIs, run Kubernetes clusters and automate deployments. I’m also building TickEra, an AI tool for financial research.'
+
+export const huggingFace = 'https://huggingface.co/SahandNZ'

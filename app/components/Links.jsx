@@ -1,4 +1,4 @@
-import { linkedin, github } from '../data'
+import { linkedin, github, huggingFace, base } from '../data'
 export function Arrow() {
   return (
     <svg
@@ -28,6 +28,14 @@ export function Social() {
     <>
       <External href={linkedin}>LinkedIn</External>
       <External href={github}>GitHub</External>
+      <External href={huggingFace}>
+        <span
+          className="hf"
+          aria-hidden="true"
+          style={{ maskImage: 'url(' + base + '/huggingface.svg)' }}
+        />
+        Hugging Face
+      </External>
     </>
   )
 }
