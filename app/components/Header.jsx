@@ -1,7 +1,8 @@
 'use client'
 import { branding } from '../assets'
 import InterfaceIcon from './InterfaceIcon'
-import { useEffect, useState } from 'react'
+import useActiveSection from '../hooks/useActiveSection'
+import { headerSections, sectionsById } from '../data/navigation'
 
 function ThemeToggle() {
   function toggle() {
@@ -20,54 +21,9 @@ function ThemeToggle() {
     </button>
   )
 }
-const sections = ['experience', 'projects', 'skills', 'education', 'references']
 export default function Header({ cv, children }) {
-  const [active, setActive] = useState('intro')
-  const [links, setLinks] = useState([])
-  const topSection = active === 'research' ? 'projects' : active
-  useEffect(() => {
-    const targets = [...document.querySelectorAll('main > section[id]')]
-    setLinks(
-      targets.map((el) => ({
-        id: el.id,
-        label: el.querySelector(':scope > h2')?.textContent ?? 'Overview',
-      })),
-    )
-    const header = document.querySelector('header')
-    let frame
-    function update() {
-      const midpoint = (innerHeight + header.offsetHeight) / 2
-      const section = targets.findLast(
-        (el) => el.getBoundingClientRect().top <= midpoint,
-      )
-      const atEnd =
-        scrollY + innerHeight >= document.documentElement.scrollHeight - 2
-      setActive(atEnd ? targets.at(-1)?.id : (section?.id ?? 'intro'))
-      frame = undefined
-    }
-    function schedule() {
-      frame ??= requestAnimationFrame(update)
-    }
-    update()
-    window.addEventListener('scroll', schedule, { passive: true })
-    window.addEventListener('resize', schedule)
-    const observer = new IntersectionObserver((entries) =>
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('entered')
-          observer.unobserve(entry.target)
-        }
-      }),
-    )
-    targets.forEach((el) => observer.observe(el))
-
-    return () => {
-      cancelAnimationFrame(frame)
-      observer.disconnect()
-      window.removeEventListener('scroll', schedule)
-      window.removeEventListener('resize', schedule)
-    }
-  }, [])
+  const { active, links } = useActiveSection()
+  const topSection = sectionsById[active]?.parent ?? active
   return (
     <header>
       <div className="bar">
@@ -76,13 +32,13 @@ export default function Header({ cv, children }) {
           Sahand Nazarzadeh
         </a>
         <nav aria-label="Main">
-          {sections.map((id) => (
+          {headerSections.map(({ id, navigationLabel }) => (
             <a
               key={id}
               href={'#' + id}
               aria-current={topSection === id ? 'location' : undefined}
             >
-              {id[0].toUpperCase() + id.slice(1)}
+              {navigationLabel}
             </a>
           ))}
         </nav>

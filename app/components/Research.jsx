@@ -1,3 +1,4 @@
+import Section from './Section'
 import BrandIcon from './BrandIcon'
 import TechnologyList from './TechnologyList'
 import Card from './Card'
@@ -81,14 +82,13 @@ export function ResearchCard({ entry }) {
 
 export function Research() {
   return (
-    <section id="research" aria-labelledby="research-title">
-      <h2 id="research-title">Software &amp; Research</h2>
+    <Section id="research">
       <p>Python packages, public datasets, and research software.</p>
       <div className="research-grid">
         {research.map((entry) => (
           <ResearchCard key={entry.id} entry={entry} />
         ))}
       </div>
-    </section>
+    </Section>
   )
 }

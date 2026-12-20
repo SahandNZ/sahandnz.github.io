@@ -1,3 +1,4 @@
+import Section from './Section'
 import { references } from '../data/references'
 import BrandIcon from './BrandIcon'
 import Card from './Card'
@@ -12,14 +13,13 @@ const referenceLinkTypes = [
 
 export function References() {
   return (
-    <section id="references">
-      <h2>References</h2>
+    <Section id="references">
       <div className="references-grid">
         {references.map((reference) => (
           <ReferenceCard key={reference.id} reference={reference} />
         ))}
       </div>
-    </section>
+    </Section>
   )
 }
 

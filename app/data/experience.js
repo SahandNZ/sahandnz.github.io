@@ -44,13 +44,75 @@ export const jobs = [
       'Worked on chatbot, agentic AI and retrieval-augmented generation (RAG) systems covering document ingestion, embeddings, retrieval and LLM-generated responses.',
       'Built FastAPI services, AI and reply workers, document ingestion services and an OpenAI-compatible proxy.',
       'Conducted prompt engineering and question-answering experiments for the conversational assistant.',
-      'Operated **300+ production services**, established Kubernetes infrastructure and migrated data to a PostgreSQL cluster under business-critical deadlines.',
-      'Built a **six-node Kubernetes cluster** with replicated services, **at least doubling throughput**, and deployed and scaled AI workloads on it.',
-      'Replaced manual releases taking one to two days with CI/CD pipelines deploying in **under 15 minutes**.',
+      [
+        {
+          text: 'Operated ',
+        },
+        {
+          text: '300+ production services',
+          emphasis: true,
+        },
+        {
+          text: ', established Kubernetes infrastructure and migrated data to a PostgreSQL cluster under business-critical deadlines.',
+        },
+      ],
+      [
+        {
+          text: 'Built a ',
+        },
+        {
+          text: 'six-node Kubernetes cluster',
+          emphasis: true,
+        },
+        {
+          text: ' with replicated services, ',
+        },
+        {
+          text: 'at least doubling throughput',
+          emphasis: true,
+        },
+        {
+          text: ', and deployed and scaled AI workloads on it.',
+        },
+      ],
+      [
+        {
+          text: 'Replaced manual releases taking one to two days with CI/CD pipelines deploying in ',
+        },
+        {
+          text: 'under 15 minutes',
+          emphasis: true,
+        },
+        {
+          text: '.',
+        },
+      ],
       'Automated Kubernetes provisioning with Terraform and Ansible and packaged services with Helm charts.',
-      'Brought virtualization in-house with VMware ESXi and consolidated servers, reducing infrastructure costs by **more than 50%**.',
+      [
+        {
+          text: 'Brought virtualization in-house with VMware ESXi and consolidated servers, reducing infrastructure costs by ',
+        },
+        {
+          text: 'more than 50%',
+          emphasis: true,
+        },
+        {
+          text: '.',
+        },
+      ],
       'Secured infrastructure with pfSense, firewall rules, routing and IPsec VPNs.',
-      'Moved content delivery to a CDN and reworked routing with Traefik, reducing page-load times by **approximately 50%**.',
+      [
+        {
+          text: 'Moved content delivery to a CDN and reworked routing with Traefik, reducing page-load times by ',
+        },
+        {
+          text: 'approximately 50%',
+          emphasis: true,
+        },
+        {
+          text: '.',
+        },
+      ],
     ],
     stack: [
       'python',
@@ -85,10 +147,50 @@ export const jobs = [
     achievements: [
       'Designed and implemented machine learning models for fraud detection using financial transaction data.',
       'Developed Python and FastAPI backend services for banking transaction processing.',
-      'Built CI/CD pipelines with automated health checks and rollbacks, reducing deployment downtime to **near zero**.',
+      [
+        {
+          text: 'Built CI/CD pipelines with automated health checks and rollbacks, reducing deployment downtime to ',
+        },
+        {
+          text: 'near zero',
+          emphasis: true,
+        },
+        {
+          text: '.',
+        },
+      ],
       'Operated production services and Business Intelligence team servers, automating delivery with Docker, GitLab CI and GitLab Runner.',
-      'Optimized Dockerfiles and container builds, reducing image sizes by **approximately 50%**.',
-      'Converted **nearly 100 critical financial API endpoints** to asynchronous execution, increasing throughput by **at least 40%** on the same hardware.',
+      [
+        {
+          text: 'Optimized Dockerfiles and container builds, reducing image sizes by ',
+        },
+        {
+          text: 'approximately 50%',
+          emphasis: true,
+        },
+        {
+          text: '.',
+        },
+      ],
+      [
+        {
+          text: 'Converted ',
+        },
+        {
+          text: 'nearly 100 critical financial API endpoints',
+          emphasis: true,
+        },
+        {
+          text: ' to asynchronous execution, increasing throughput by ',
+        },
+        {
+          text: 'at least 40%',
+          emphasis: true,
+        },
+        {
+          text: ' on the same hardware.',
+        },
+      ],
     ],
     stack: [
       'python',
@@ -120,8 +222,30 @@ export const jobs = [
       'Developed a futures market simulator for exploring the basics of reinforcement learning, including an order matching engine and order book.',
       'Replaced manual deployment workflows with automated CI/CD pipelines.',
       'Consolidated local compute and cloud resources in a private network, reducing infrastructure costs.',
-      'Improved connectivity to external services by **approximately 30%** with Layer 3 tunnels and maintained production services and infrastructure.',
-      'Redesigned data pipelines using Aerospike native partitioning, reducing ingestion and read latency to **approximately one-third** of previous levels.',
+      [
+        {
+          text: 'Improved connectivity to external services by ',
+        },
+        {
+          text: 'approximately 30%',
+          emphasis: true,
+        },
+        {
+          text: ' with Layer 3 tunnels and maintained production services and infrastructure.',
+        },
+      ],
+      [
+        {
+          text: 'Redesigned data pipelines using Aerospike native partitioning, reducing ingestion and read latency to ',
+        },
+        {
+          text: 'approximately one-third',
+          emphasis: true,
+        },
+        {
+          text: ' of previous levels.',
+        },
+      ],
     ],
     stack: [
       'python',

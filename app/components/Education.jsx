@@ -1,3 +1,4 @@
+import Section from './Section'
 import { education, languages } from '../data/education'
 import { courses } from '../data/certifications'
 import BrandIcon from './BrandIcon'
@@ -6,11 +7,7 @@ import { ExternalLink, LabeledLinks } from './Links'
 
 export function Education() {
   return (
-    <section id="education">
-      <h2>Education &amp; Credentials</h2>
-      <a className="research-link" href="#references">
-        References ↓
-      </a>
+    <Section id="education">
       <div className="education-grid">
         <div>
           <div className="education-group">
@@ -77,6 +74,6 @@ export function Education() {
           ))}
         </div>
       </div>
-    </section>
+    </Section>
   )
 }
