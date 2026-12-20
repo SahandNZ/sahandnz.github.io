@@ -6,6 +6,7 @@ export const jobs = [
   {
     date: 'Sep 2026 – 1 Dec 2026',
     company: 'Eosensing',
+    showLogo: false,
     website: 'https://eosensing.com/',
     companyDescription: 'Geospatial and environmental technology company.',
     title: 'Lead Software Engineer',

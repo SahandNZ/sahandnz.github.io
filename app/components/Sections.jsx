@@ -75,6 +75,7 @@ export function Experience() {
           date,
           company,
           companyDescription,
+          showLogo = true,
           website,
           title,
           location,
@@ -98,7 +99,7 @@ export function Experience() {
             <div>
               <div className="company-header">
                 <h3>
-                  <BrandIcon name={company} size={26} />
+                  {showLogo && <BrandIcon name={company} size={26} />}
                   {website ? (
                     <External href={website}>{company}</External>
                   ) : (
