@@ -41,7 +41,9 @@ export function ResearchCard({ entry }) {
         </div>
         <p className="research-description">{description}</p>
         {entry.contribution && (
-          <p className="research-description"><strong>Research contributions:</strong> {entry.contribution}</p>
+          <p className="research-description">
+            <strong>Research contributions:</strong> {entry.contribution}
+          </p>
         )}
         {tags?.length > 0 && (
           <ul aria-label="Topics" className="research-tags">

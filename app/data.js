@@ -174,8 +174,14 @@ export const skills = [
     'Languages & Frameworks',
     'Python, Bash, TypeScript, React, FastAPI, Django, Celery, REST APIs, Background Processing, Pytest',
   ],
-  ['AI & Machine Learning', 'PyTorch, NumPy, Pandas, Hugging Face, Machine Learning, Time-Series Forecasting, Reinforcement Learning'],
-  ['NLP & Agentic Systems', 'Natural Language Processing, LLMs, OpenAI API, Claude API, Prompt Engineering, Embeddings, Word2Vec, SentencePiece, RAG, AI Agents, Document Ingestion, Vector Retrieval'],
+  [
+    'AI & Machine Learning',
+    'PyTorch, NumPy, Pandas, Hugging Face, Machine Learning, Time-Series Forecasting, Reinforcement Learning',
+  ],
+  [
+    'NLP & Agentic Systems',
+    'Natural Language Processing, LLMs, OpenAI API, Claude API, Prompt Engineering, Embeddings, Word2Vec, SentencePiece, RAG, AI Agents, Document Ingestion, Vector Retrieval',
+  ],
   [
     'Containers & Orchestration',
     'Kubernetes, Helm, Docker, Docker Compose, Flannel, Longhorn',
@@ -278,8 +284,17 @@ export const research = [
     url: 'https://huggingface.co/datasets/SahandNZ/cryptonews-articles-with-price-momentum-labels',
     description:
       'An academic NLP project at IUST combining cryptocurrency news from Cryptonews with Binance market prices to create a labelled dataset for financial machine learning.',
-    contribution: 'Developed the news collection and price-momentum labelling pipeline, published the dataset on Hugging Face, and trained Word2Vec and SentencePiece models.',
-    tags: ['Python', 'NLP', 'Machine Learning', 'Word2Vec', 'SentencePiece', 'Quantitative Finance', 'Financial Data'],
+    contribution:
+      'Developed the news collection and price-momentum labelling pipeline, published the dataset on Hugging Face, and trained Word2Vec and SentencePiece models.',
+    tags: [
+      'Python',
+      'NLP',
+      'Machine Learning',
+      'Word2Vec',
+      'SentencePiece',
+      'Quantitative Finance',
+      'Financial Data',
+    ],
     details: [
       ['Data', '180,345 rows · CSV · 52.4 MB'],
       ['Tasks', 'Text classification, sentiment analysis'],

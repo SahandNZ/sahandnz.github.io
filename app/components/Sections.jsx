@@ -235,7 +235,11 @@ export function Skills() {
           <ul className="skill-list">
             {value.split(', ').map((skill) => (
               <li key={skill}>
-                <BrandIcon name={skill} />
+                <BrandIcon
+                  name={
+                    skill === 'Hugging Face' ? 'Hugging Face Monochrome' : skill
+                  }
+                />
                 {skill}
               </li>
             ))}
