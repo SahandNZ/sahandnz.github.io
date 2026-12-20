@@ -169,7 +169,7 @@ function ProjectCard({ name, domain, slug, description, technical }) {
             <ul className="project-tags" aria-label="Technologies">
               {technical.tags.map((tag) => (
                 <li key={tag}>
-                  <BrandIcon name={tag} size={14} />
+                  <BrandIcon name={tag} size={16} />
                   {tag}
                 </li>
               ))}

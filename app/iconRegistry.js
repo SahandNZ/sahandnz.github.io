@@ -1,4 +1,4 @@
-export const icons = {
+const canonicalIcons = {
   GitHub: 'social/marks.svg#github',
   LinkedIn: 'social/marks.svg#linkedin',
   'Hugging Face': 'social/huggingface.svg',
@@ -34,25 +34,17 @@ export const icons = {
   'Vectorized Backtesting': 'chart-line',
   'Hybrid Infrastructure': 'layers',
   'Cloud Infrastructure': 'cloud',
-  'REST API': 'plug',
   WebSocket: 'arrow-left-right',
   gRPC: 'network',
   Valkey: 'valkey',
   'Canvas API': 'chart-line',
   Bitget: 'chart-candlestick',
-  'AI agents': 'bot',
   'Event logs': 'scroll-text',
   Simulation: 'activity',
   Geothermal: 'thermometer',
   'Courses & Certifications': 'award',
   Languages: 'languages',
   University: 'university',
-  GCP: 'googlecloud',
-  Azure: 'azure',
-  Postgres: 'postgresql',
-  pandas: 'pandas',
-  'Retrieval-Augmented Generation': 'file-search',
-  LLM: 'brain',
   'Microsoft Azure': 'azure',
   Longhorn: 'longhorn',
   Coursera: 'coursera',
@@ -115,7 +107,6 @@ export const icons = {
   GeoJSON: 'map',
   GeoTIFF: 'layers',
   CSV: 'file-code',
-  'Web APIs': 'plug',
   Backend: 'code-xml',
   'Cloud & DevOps': 'cloud',
   'Platform & Infrastructure': 'server',
@@ -128,7 +119,6 @@ export const icons = {
   Model: 'box',
   Research: 'flask-conical',
   Code: 'code-xml',
-  NLP: 'messages-square',
   'Machine Learning': 'brain-circuit',
   'Quantitative Finance': 'chart-candlestick',
   'Financial Data': 'chart-candlestick',
@@ -140,4 +130,32 @@ export const icons = {
   WildfirePath: 'projects/wildfirepath.svg',
   'EyeShine Alert': 'projects/eyeshine-alert.svg',
   MapCanva: 'projects/mapcanva.webp',
+}
+
+const aliases = {
+  GCP: 'Google Cloud Platform',
+  'Google Cloud': 'Google Cloud Platform',
+  Azure: 'Microsoft Azure',
+  Postgres: 'PostgreSQL',
+  pandas: 'Pandas',
+  'REST API': 'REST APIs',
+  'Web APIs': 'REST APIs',
+  'Retrieval-Augmented Generation': 'RAG',
+  LLM: 'LLMs',
+  'Large Language Models': 'LLMs',
+  NLP: 'Natural Language Processing',
+  'AI agents': 'AI Agents',
+  K8s: 'Kubernetes',
+  'CI CD': 'CI/CD',
+  'Continuous Integration and Continuous Delivery': 'CI/CD',
+}
+
+export const icons = {
+  ...canonicalIcons,
+  ...Object.fromEntries(
+    Object.entries(aliases).map(([alias, canonical]) => [
+      alias,
+      canonicalIcons[canonical],
+    ]),
+  ),
 }

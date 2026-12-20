@@ -42,6 +42,13 @@ for (const [label, icon] of Object.entries(icons)) {
 }
 for (const [alias, canonical] of [
   ['GCP', 'Google Cloud Platform'],
+  ['Google Cloud', 'Google Cloud Platform'],
+  ['K8s', 'Kubernetes'],
+  ['CI CD', 'CI/CD'],
+  ['Continuous Integration and Continuous Delivery', 'CI/CD'],
+  ['NLP', 'Natural Language Processing'],
+  ['Large Language Models', 'LLMs'],
+  ['AI agents', 'AI Agents'],
   ['Azure', 'Microsoft Azure'],
   ['Postgres', 'PostgreSQL'],
   ['pandas', 'Pandas'],
@@ -70,6 +77,18 @@ assert.equal(
     (course) => course.credentialUrl || course.credentialLinks?.length,
   ).length,
   2,
+)
+const sprite = readFileSync(
+  resolve('public/assets/icons/technologies/marks.svg'),
+  'utf8',
+)
+const ids = [...sprite.matchAll(/<symbol id="([^"]+)"/g)].map(
+  (match) => match[1],
+)
+assert.equal(new Set(ids).size, ids.length, 'Duplicate technology symbols')
+assert.match(
+  sprite,
+  /<symbol id="infinity"[^>]*fill="none"[^>]*stroke="currentColor"[^>]*stroke-width="1.75"/,
 )
 console.log(
   `Validated ${labels.size} displayed icon labels, ${Object.keys(icons).length} registry entries and credential URL formats.`,
