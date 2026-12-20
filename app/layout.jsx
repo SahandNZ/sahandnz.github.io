@@ -37,6 +37,8 @@ export const metadata = {
   description: 'Backend engineering, Kubernetes and continuous delivery. Based in Trondheim, Norway.'
 }
 
+const initTheme =
+  "try{const t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}"
 export default function Layout({ children }) {
   return (
     <html
@@ -45,6 +47,9 @@ export default function Layout({ children }) {
       suppressHydrationWarning
       className={inter.variable + ' ' + manrope.variable}
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: initTheme }} />
+      </head>
       <body>{children}</body>
     </html>
   )
