@@ -5,6 +5,7 @@
   "scripts": {
     "build": "next build --webpack",
     "postbuild": "node -e \"require('node:fs').copyFileSync('out/documents/sahand-nazarzadeh-cv.pdf', 'out/Sahand-CV.pdf')\"",
+    "test:icons": "node --experimental-default-type=module scripts/validate-icons.mjs",
     "dev": "next dev"
   },
   "keywords": [],

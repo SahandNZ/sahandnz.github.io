@@ -1,0 +1,76 @@
+import assert from 'node:assert/strict'
+import { readFileSync, existsSync } from 'node:fs'
+import { resolve } from 'node:path'
+import { icons } from '../app/iconRegistry.js'
+import {
+  skills,
+  jobs,
+  independent,
+  eosensing,
+  research,
+  courses,
+} from '../app/data.js'
+
+const labels = new Set([
+  ...skills.flatMap(([category, values]) => [category, ...values.split(', ')]),
+  ...jobs.flatMap((job) => job.stack.split(' · ')),
+  ...[...independent, ...eosensing].flatMap(
+    (project) => project[4]?.tags ?? [],
+  ),
+  ...research.flatMap((entry) => [entry.platform, ...entry.tags]),
+  'Education',
+  'Courses & Certifications',
+  'Languages',
+  'University',
+  ...courses.flatMap((course) => course.providerIcons ?? []),
+])
+const missing = [...labels].filter((label) => !Object.hasOwn(icons, label))
+assert.deepEqual(missing, [], 'Missing displayed icon mappings')
+
+for (const [label, icon] of Object.entries(icons)) {
+  const reference = icon.includes('/') ? icon : `technologies/marks.svg#${icon}`
+  const [file, symbol] = reference.split('#')
+  const path = resolve('public/assets/icons', file)
+  assert(existsSync(path), `Missing asset for ${label}: ${file}`)
+  if (symbol) {
+    const svg = readFileSync(path, 'utf8')
+    assert(
+      svg.includes(`id="${symbol}"`),
+      `Missing symbol for ${label}: ${symbol}`,
+    )
+  }
+}
+for (const [alias, canonical] of [
+  ['GCP', 'Google Cloud Platform'],
+  ['Azure', 'Microsoft Azure'],
+  ['Postgres', 'PostgreSQL'],
+  ['pandas', 'Pandas'],
+  ['REST API', 'REST APIs'],
+  ['Retrieval-Augmented Generation', 'RAG'],
+  ['LLM', 'LLMs'],
+]) {
+  assert.equal(icons[alias], icons[canonical], `Inconsistent alias: ${alias}`)
+}
+for (const course of courses) {
+  const links = [
+    course.credentialUrl,
+    ...(course.credentialLinks ?? []).map((link) => link.url),
+  ].filter(Boolean)
+  for (const link of links) {
+    const url = new URL(link)
+    assert.equal(url.protocol, 'https:')
+    assert(
+      url.pathname.startsWith('/account/accomplishments/'),
+      `Expected personal credential path: ${link}`,
+    )
+  }
+}
+assert.equal(
+  courses.filter(
+    (course) => course.credentialUrl || course.credentialLinks?.length,
+  ).length,
+  2,
+)
+console.log(
+  `Validated ${labels.size} displayed icon labels, ${Object.keys(icons).length} registry entries and credential URL formats.`,
+)
