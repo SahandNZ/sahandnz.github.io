@@ -34,7 +34,7 @@ function ThemeToggle() {
   )
 }
 const sections = ['experience', 'projects', 'skills']
-export default function Header({ cv }) {
+export default function Header({ cv, children }) {
   const [active, setActive] = useState()
   useEffect(() => {
     const targets = sections.map((id) => document.getElementById(id))
@@ -88,6 +88,7 @@ export default function Header({ cv }) {
             </a>
           ))}
         </nav>
+        <div className="header-profiles">{children}</div>
         <ThemeToggle />
         <a className="cv" href={cv} download aria-label="Download CV">
           Download CV{' '}

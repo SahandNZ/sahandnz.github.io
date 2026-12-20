@@ -1,13 +1,6 @@
+import BrandIcon from './BrandIcon'
 import { research } from '../data'
 import { External } from './Links'
-
-const icons = {
-  Dataset:
-    'M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0',
-  Model: 'M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10',
-  Research: 'M8 3h8M10 3v7l-6 10h16l-6-10V3M8 14h8',
-  Code: 'M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18',
-}
 
 export function ResearchCard({ entry }) {
   const { title, category, platform, url, description, tags, details } = entry
@@ -15,18 +8,7 @@ export function ResearchCard({ entry }) {
     <article className="research-card">
       <div>
         <div className="kind">
-          <svg
-            width="18"
-            height="18"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.8"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d={icons[category] ?? icons.Code} />
-          </svg>
+          <BrandIcon name={category} size={18} />
           {category}
         </div>
         <h3>{title}</h3>
@@ -34,7 +16,10 @@ export function ResearchCard({ entry }) {
         {tags?.length > 0 && (
           <ul aria-label="Topics">
             {tags.map((tag) => (
-              <li key={tag}>{tag}</li>
+              <li key={tag}>
+                <BrandIcon name={tag} size={16} />
+                {tag}
+              </li>
             ))}
           </ul>
         )}
@@ -51,6 +36,7 @@ export function ResearchCard({ entry }) {
           </dl>
         )}
         <External href={url} label={'View on ' + platform + ' — ' + title}>
+          <BrandIcon name={platform} size={20} />
           View on {platform}
         </External>
       </div>

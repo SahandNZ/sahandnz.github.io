@@ -1,7 +1,7 @@
 export const base = process.env.BASE_PATH || ''
 export const brandAsset = (filename) => base + '/' + filename + '?v=2'
 export const linkedin = 'https://www.linkedin.com/in/sahand-nazarzadeh/'
-export const github = 'https://github.com/sahandnz'
+export const github = 'https://github.com/SahandNZ'
 export const jobs = [
   [
     'Sep 2026 – 1 Dec 2026',
