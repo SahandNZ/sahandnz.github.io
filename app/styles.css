@@ -15,7 +15,7 @@
   --space: clamp(48px, 6vw, 88px);
   --shadow: 0 8px 24px #1112;
   --control: 44px;
-  --offset: 74px;
+  --offset: 73px;
   scroll-padding-top: var(--offset);
 }
 :root[data-theme='light'] {
@@ -169,6 +169,7 @@ button:hover,
   padding: clamp(42px, 5vw, 70px) 0;
 }
 small,
+figcaption,
 .date {
   font:
     600 12px/1.5 'Courier New',
@@ -271,8 +272,21 @@ dd {
   font-size: clamp(34px, 4vw, 48px);
   margin-bottom: 6px;
 }
-section[id] {
-  padding-top: var(--space);
+@media screen {
+  main > section {
+    min-height: calc(100vh - var(--offset));
+    min-height: calc(100dvh - var(--offset));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: clamp(32px, 6dvh, 80px);
+  }
+  #intro {
+    padding-top: 0;
+  }
+  .research-link {
+    align-self: flex-start;
+  }
 }
 section[id] > h2 {
   font-size: clamp(32px, 4vw, 44px);
@@ -368,7 +382,6 @@ h4 {
 }
 footer {
   padding: 28px 0;
-  margin-top: var(--space);
   flex-wrap: wrap;
 }
 footer a:last-child {
@@ -393,7 +406,7 @@ aside {
 }
 @media screen and (max-width: 900px) {
   :root {
-    --offset: 110px;
+    --offset: 97px;
   }
   .bar {
     height: auto;

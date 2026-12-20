@@ -17,8 +17,8 @@ import { Social, External, Arrow } from './Links'
 
 export function Hero() {
   return (
-    <>
-      <section className="hero" aria-labelledby="name">
+    <section id="intro" aria-labelledby="name">
+      <div className="hero">
         <div>
           <small>Open to work</small>
           <h1 id="name">
@@ -48,7 +48,7 @@ export function Hero() {
           />
           <figcaption>{location}</figcaption>
         </figure>
-      </section>
+      </div>
       <dl className="stats">
         {stats.map(([n, u, t]) => (
           <div key={t}>
@@ -60,7 +60,7 @@ export function Hero() {
           </div>
         ))}
       </dl>
-    </>
+    </section>
   )
 }
 
