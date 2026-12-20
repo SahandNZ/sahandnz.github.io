@@ -196,6 +196,10 @@ export const technologies = {
     name: 'Hybrid Infrastructure',
     icon: 'layers',
   },
+  'ibm-db2': {
+    name: 'IBM Db2',
+    icon: 'database',
+  },
   influxdb: {
     name: 'InfluxDB',
     icon: 'influxdb',
@@ -251,6 +255,10 @@ export const technologies = {
   'openai-api': {
     name: 'OpenAI API',
     icon: 'openai',
+  },
+  'oracle-database': {
+    name: 'Oracle Database',
+    icon: 'oracle',
   },
   ovhcloud: {
     name: 'OVHcloud',

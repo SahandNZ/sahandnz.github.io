@@ -21,3 +21,5 @@ Keep SVG view boxes intact. For raster-only sources, use a small lossless WebP w
 - Bitget uses the exchange mark from [Web3 Icons](https://github.com/0xa3k5/web3icons/blob/main/raw-svgs/exchanges/mono/bitget.svg), with currentColor and the original 24 × 24 geometry. The collection’s MIT license is included.
 
 - Python persistence modules use Lucide conceptual marks: binary for pickle serialization and archive for shelve storage.
+
+- Oracle Database uses the monochrome Simple Icons Oracle mark. IBM Db2 uses the existing neutral Lucide database pictogram.

@@ -98,6 +98,8 @@ export const skills = [
       'influxdb',
       'chroma',
       'clickhouse',
+      'ibm-db2',
+      'oracle-database',
     ],
   },
   {
