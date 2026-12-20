@@ -4,7 +4,15 @@ import { Research } from './components/Research'
 import Header from './components/Header'
 import { Footer, Social } from './components/Links'
 import { Hero, Experience, Projects, Skills } from './components/Sections'
-import { site, name, role, linkedin, github, huggingFace } from './data'
+import {
+  site,
+  name,
+  role,
+  linkedin,
+  github,
+  huggingFace,
+  education,
+} from './data'
 
 export default function Home() {
   const person = {
@@ -14,6 +22,15 @@ export default function Home() {
     jobTitle: role,
     url: site,
     image: new URL(portrait, site).href,
+    alumniOf: { '@type': 'CollegeOrUniversity', name: education.institution },
+    knowsAbout: [
+      'Backend engineering',
+      'Platform engineering',
+      'Kubernetes',
+      'Infrastructure automation',
+      'Distributed systems',
+      'Applied AI',
+    ],
     sameAs: [linkedin, github, huggingFace],
   }
   return (
