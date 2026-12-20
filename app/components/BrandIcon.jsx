@@ -11,7 +11,7 @@ const icons = {
   'Networking & Security': 'network',
   'CI/CD & Automation': 'git-fork',
   'Containers & Orchestration': 'box',
-  'Backend & Scripting': 'code-xml',
+  'Languages & Frameworks': 'code-xml',
   'GitLab Runner': 'gitlab',
   'Docker Compose': 'docker',
   Aerospike: 'aerospike',

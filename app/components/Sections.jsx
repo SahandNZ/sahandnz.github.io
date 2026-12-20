@@ -75,6 +75,7 @@ export function Experience() {
           date,
           company,
           companyDescription,
+          website,
           title,
           location,
           employmentType,
@@ -98,8 +99,8 @@ export function Experience() {
               <div className="company-header">
                 <h3>
                   <BrandIcon name={company} size={26} />
-                  {company === 'ChatYar' ? (
-                    <External href="https://chatyar.ir">{company}</External>
+                  {website ? (
+                    <External href={website}>{company}</External>
                   ) : (
                     company
                   )}

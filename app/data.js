@@ -6,6 +6,7 @@ export const jobs = [
   {
     date: 'Sep 2026 – 1 Dec 2026',
     company: 'Eosensing',
+    website: 'https://eosensing.com/',
     companyDescription: 'Geospatial and environmental technology company.',
     title: 'Software Developer',
     location: 'Trondheim, Norway',
@@ -21,6 +22,7 @@ export const jobs = [
   {
     date: 'Mar 2024 – Aug 2026',
     company: 'ChatYar',
+    website: 'https://chatyar.ir',
     companyDescription:
       'Enterprise conversational AI and intelligent automation platform.',
     title: 'DevOps & Platform Engineer',
@@ -157,7 +159,10 @@ export const stats = [
   ['40', '%+', 'API throughput increase'],
 ]
 export const skills = [
-  ['Backend & Scripting', 'Python, Bash, FastAPI, Django, Celery, REST APIs'],
+  [
+    'Languages & Frameworks',
+    'Python, Bash, TypeScript, React, FastAPI, Django, Celery, REST APIs',
+  ],
   [
     'Containers & Orchestration',
     'Kubernetes, Helm, Docker, Docker Compose, Flannel, Longhorn',
