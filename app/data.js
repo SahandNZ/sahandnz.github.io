@@ -95,11 +95,11 @@ export const independent = [
     'GeoMind',
     'geomind.team',
     'geomind',
-    'Design a geothermal heating and cooling plant with AI agents and evaluate it with a digital twin.',
+    'An AI-agent platform for geothermal heating and cooling plant design and sizing, with simulation-based validation through the GEMINI digital twin.',
     {
       context: 'SPE GeoHackathon 2026',
       contribution:
-        'Built the backend and background processing, deployed the complete stack behind a reverse proxy and tunnel, and integrated relational, time-series, vector, cache and object storage.',
+        'Built the FastAPI backend and Celery background processing, deployed the complete stack behind a reverse proxy and tunnel, and integrated relational, time-series, vector, cache and object storage.',
       tags: [
         'Python',
         'FastAPI',
@@ -147,12 +147,13 @@ export const eosensing = [
     'MapCanva',
     'mapcanva.com',
     'mapcanva',
-    'An AI-powered mapping platform for discovering data, performing GIS analysis and designing maps through conversation.',
+    'An AI-powered mapping platform for discovering geospatial data, performing GIS analysis and designing maps through conversational interactions.',
     {
       contribution:
-        'Developed a substantial portion of the application, including the backend, dashboard, interactive map editor, admin panel, Claude and ChatGPT integrations, and deployment.',
+        'Developed a substantial portion of the application, including FastAPI backend services, a React and TypeScript dashboard, interactive map editor, admin panel, Claude and ChatGPT plugins, and deployment.',
       tags: [
         'Python',
+        'FastAPI',
         'React',
         'TypeScript',
         'Docker Compose',
