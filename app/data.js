@@ -392,11 +392,8 @@ export const references = [
     company: 'ChatYar',
     position: 'Chief Technology Officer (CTO)',
     organization: 'ChatYar',
+    education: "Master's Degree in Computer Engineering",
     location: 'Tehran, Iran',
-    companyDescription:
-      'ChatYar develops conversational AI and intelligent automation solutions for businesses.',
-    relationshipContext:
-      'Professional reference for my work in backend engineering, AI platforms, and cloud infrastructure at ChatYar.',
     companyWebsite: 'https://chatyar.ir/',
     linkedin: 'https://www.linkedin.com/in/mostafa-ahooei-1b82531a3/',
   },
@@ -406,11 +403,9 @@ export const references = [
     company: 'Behsazan Mellat',
     position: 'Business Intelligence Team Lead',
     organization: 'Behsazan Mellat',
+    education: "Master's Degree in Artificial Intelligence",
     relationshipRole: 'Former Direct Manager',
     location: 'Tehran, Iran',
-    companyDescription: 'Core banking technology provider for Bank Mellat.',
-    relationshipContext:
-      'Former direct manager during my work in backend engineering, financial systems, and business intelligence at Behsazan Mellat.',
   },
   {
     name: 'Reza Entezari-Maleki, PhD',
@@ -421,12 +416,9 @@ export const references = [
     academicPosition: 'Assistant Professor',
     department: 'School of Computer Engineering',
     university: 'Iran University of Science and Technology (IUST)',
-    companyDescription:
-      'Financial technology and quantitative trading systems.',
-    relationshipContext:
-      'Professional reference for my work in quantitative engineering, financial machine learning, backend development, and trading infrastructure at Finbright.',
+    location: 'Tehran, Iran',
     linkedin: 'https://ir.linkedin.com/in/reza-entezari-maleki-b4030b14a',
-    academicWebsite: 'http://webpages.iust.ac.ir/entezari/',
+    academicWebsite: 'https://webpages.iust.ac.ir/entezari/',
     researchGate: 'https://www.researchgate.net/profile/Reza-Entezari-Maleki',
     orcid: 'https://orcid.org/0000-0003-3356-661X',
   },

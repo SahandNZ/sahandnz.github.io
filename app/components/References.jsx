@@ -42,17 +42,17 @@ function ReferenceCard({ reference }) {
             <p className="reference-department">{reference.department}</p>
           </>
         )}
+        {reference.education && (
+          <p className="reference-row">
+            <BrandIcon name="Education" />
+            {reference.education}
+          </p>
+        )}
         {reference.location && (
           <p className="reference-row">
             <BrandIcon name="Location" />
             {reference.location}
           </p>
-        )}
-        {reference.companyDescription && (
-          <p className="reference-context">{reference.companyDescription}</p>
-        )}
-        {reference.relationshipContext && (
-          <p className="reference-context">{reference.relationshipContext}</p>
         )}
       </div>
       <div className="reference-footer">
