@@ -172,8 +172,10 @@ export const stats = [
 export const skills = [
   [
     'Languages & Frameworks',
-    'Python, Bash, TypeScript, React, FastAPI, Django, Celery, REST APIs',
+    'Python, Bash, TypeScript, React, FastAPI, Django, Celery, REST APIs, Background Processing, Pytest',
   ],
+  ['AI & Machine Learning', 'PyTorch, NumPy, Pandas, Hugging Face, Machine Learning, Time-Series Forecasting, Reinforcement Learning'],
+  ['NLP & Agentic Systems', 'Natural Language Processing, LLMs, OpenAI API, Claude API, Prompt Engineering, Embeddings, Word2Vec, SentencePiece, RAG, AI Agents, Document Ingestion, Vector Retrieval'],
   [
     'Containers & Orchestration',
     'Kubernetes, Helm, Docker, Docker Compose, Flannel, Longhorn',
