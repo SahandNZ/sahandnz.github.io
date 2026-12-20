@@ -275,8 +275,9 @@ export const research = [
     ],
     url: 'https://huggingface.co/datasets/SahandNZ/cryptonews-articles-with-price-momentum-labels',
     description:
-      'Cryptocurrency news articles with price momentum labels for financial machine learning research.',
-    tags: ['NLP', 'Machine Learning', 'Quantitative Finance', 'Financial Data'],
+      'An academic NLP project at IUST combining cryptocurrency news from Cryptonews with Binance market prices to create a labelled dataset for financial machine learning.',
+    contribution: 'Developed the news collection and price-momentum labelling pipeline, published the dataset on Hugging Face, and trained Word2Vec and SentencePiece models.',
+    tags: ['Python', 'NLP', 'Machine Learning', 'Word2Vec', 'SentencePiece', 'Quantitative Finance', 'Financial Data'],
     details: [
       ['Data', '180,345 rows · CSV · 52.4 MB'],
       ['Tasks', 'Text classification, sentiment analysis'],

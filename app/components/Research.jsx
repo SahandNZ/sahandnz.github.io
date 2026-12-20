@@ -40,6 +40,9 @@ export function ResearchCard({ entry }) {
           {publisher && <p className="research-publisher">{publisher}</p>}
         </div>
         <p className="research-description">{description}</p>
+        {entry.contribution && (
+          <p className="research-description"><strong>Research contributions:</strong> {entry.contribution}</p>
+        )}
         {tags?.length > 0 && (
           <ul aria-label="Topics" className="research-tags">
             {tags.map((tag) => (
