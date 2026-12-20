@@ -3,55 +3,75 @@ import { research } from '../data'
 import { External } from './Links'
 
 export function ResearchCard({ entry }) {
-  const { title, category, platform, url, description, tags, details } = entry
-  const action = entry.cta ?? `View on ${platform}`
+  const {
+    title,
+    category,
+    platform,
+    publisher,
+    url,
+    description,
+    tags,
+    details,
+  } = entry
+  const action = entry.cta ?? 'View Dataset'
   return (
     <article className="research-card">
-      <div>
-        <div className="kind">
-          <BrandIcon name={category} size={18} />
-          {category}
-        </div>
-        <h3>{title}</h3>
-        <p>{description}</p>
-        {tags?.length > 0 && (
-          <ul aria-label="Topics">
-            {tags.map((tag) => (
-              <li key={tag}>
-                <BrandIcon name={tag} size={16} />
-                {tag}
-              </li>
-            ))}
-          </ul>
-        )}
+      <div className="kind">
+        <BrandIcon name={platform} size={18} />
+        <span>
+          {platform} · {category}
+        </span>
       </div>
-      <div>
-        {details?.length > 0 && (
-          <dl>
-            {details.map(([label, value]) => (
-              <div key={label}>
-                <dt>{label}</dt>
-                <dd>{value}</dd>
-              </div>
-            ))}
-          </dl>
-        )}
-        {entry.upstream && (
-          <p className="upstream">
-            Forked from{' '}
-            <External href={entry.upstream}>
-              {entry.upstream.split('/').slice(-2).join('/')}
-            </External>
-          </p>
-        )}
+      <div className="research-heading">
+        <h3>{title}</h3>
+        {publisher && <p className="research-publisher">{publisher}</p>}
+      </div>
+      <p className="research-description">{description}</p>
+      {tags?.length > 0 && (
+        <ul aria-label="Topics" className="research-tags">
+          {tags.map((tag) => (
+            <li key={tag}>
+              {tag === 'Python' && <BrandIcon name={tag} size={14} />}
+              {tag}
+            </li>
+          ))}
+        </ul>
+      )}
+      {(details?.length > 0 || entry.upstream) && (
+        <div className="research-metadata">
+          {details?.length > 0 && (
+            <dl>
+              {details.map(([label, value]) => (
+                <div key={label}>
+                  <dt>{label}</dt>
+                  <dd>{value}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
+          {entry.upstream && (
+            <p className="upstream">
+              Forked from{' '}
+              <a
+                href={entry.upstream}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {entry.upstreamName}
+              </a>
+            </p>
+          )}
+        </div>
+      )}
+      <div className="research-action">
         <External href={url} label={action + ' — ' + title}>
-          <BrandIcon name={platform} size={20} />
           {action}
         </External>
       </div>
     </article>
   )
 }
+
 export function Research() {
   return (
     <section id="research" aria-labelledby="research-title">

@@ -102,6 +102,7 @@ export const research = [
     title: 'Crypto News & Price Momentum Dataset',
     category: 'Dataset',
     platform: 'Hugging Face',
+    publisher: 'SahandNZ',
     url: 'https://huggingface.co/datasets/SahandNZ/cryptonews-articles-with-price-momentum-labels',
     description:
       'Cryptocurrency news articles with price momentum labels for financial machine learning research.',
@@ -115,28 +116,27 @@ export const research = [
   },
   {
     title: 'GeoMind',
-    category: 'Public GitHub Repository',
+    category: 'Repository',
+    publisher: 'geomind-team/geomind',
     platform: 'GitHub',
     url: 'https://github.com/geomind-team/geomind',
     cta: 'View Repository',
     description:
-      'A Python toolkit for coordinating geothermal design agents. Its Run API records events so applications can resume or replay a workflow.',
+      'Python toolkit for geothermal design agents, with a Run API for recording, resuming and replaying workflows.',
     tags: ['Python', 'AI agents', 'Event logs'],
-    details: [['Organization', 'geomind-team']],
   },
   {
     title: 'GEMINI',
-    category: 'Open Source Fork',
+    category: 'Fork',
+    publisher: 'geomind-team/gemini',
     platform: 'GitHub',
     url: 'https://github.com/geomind-team/gemini',
     cta: 'View Repository',
     description:
-      'A fork of the GEMINI geothermal suite. Its Python engine runs plant simulations, replays historical data and processes live updates.',
+      'Python engine for geothermal plant simulations, historical replay and live updates.',
     tags: ['Python', 'Simulation', 'Geothermal'],
-    details: [
-      ['Organization', 'geomind-team'],
-      ['License', 'Apache-2.0'],
-    ],
+    details: [['License', 'Apache-2.0']],
+    upstreamName: 'GEMINI Digital Twin',
     upstream:
       'https://github.com/GEMINI-Digital-Twin/gemini-geothermal-suite-open',
   },
