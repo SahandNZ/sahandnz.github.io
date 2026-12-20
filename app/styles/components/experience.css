@@ -1,3 +1,7 @@
+#experience .company-profile-link {
+  min-width: 32px;
+  min-height: 32px;
+}
 #experience .employment-context {
   margin: 5px 0 12px;
   font-size: 13px;

@@ -22,6 +22,7 @@ function ExperienceEntry({ job }) {
     companyDescription,
     showLogo = true,
     website,
+    linkedin,
     title,
     location,
     employmentType,
@@ -43,6 +44,16 @@ function ExperienceEntry({ job }) {
               <ExternalLink href={website}>{company}</ExternalLink>
             ) : (
               company
+            )}
+            {linkedin && (
+              <ExternalLink
+                href={linkedin}
+                label={`${company} on LinkedIn`}
+                arrow={false}
+                className="company-profile-link"
+              >
+                <BrandIcon name="LinkedIn Monochrome" size={20} />
+              </ExternalLink>
             )}
           </h3>
           <p className="company-description">{companyDescription}</p>

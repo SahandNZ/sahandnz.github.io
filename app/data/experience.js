@@ -1,9 +1,10 @@
 export const jobs = [
   {
-    date: 'Sep 2026 – 1 Dec 2026',
+    date: 'Sep 2026 – Dec 2026',
     company: 'EOSensing',
     showLogo: false,
     website: 'https://eosensing.com/',
+    linkedin: 'https://www.linkedin.com/company/eosensing/',
     companyDescription: 'Geospatial and environmental technology company.',
     title: 'Lead Software Engineer',
     location: 'Trondheim, Norway',
@@ -11,7 +12,7 @@ export const jobs = [
     arrangement: 'Remote',
     achievements: [
       "Led end-to-end software engineering across the company's products, including system architecture, backend services, frontend applications, AI integrations, databases, infrastructure, deployment, and production operations.",
-      'Developed three web applications: WildfirePath, EyeShine Alert and MapCanva.',
+      'Developed three web applications: WildfirePath, EyeShine Alert and MapCanva. Implemented the complete WildfirePath application, integrating the separately developed wildfire simulation engine.',
       'Developed conversational GIS and map-design workflows and plugins connecting MapCanva to Claude and ChatGPT.',
       'Built FastAPI backends and web application components for MapCanva and EyeShine Alert, deploying and operating both products with Docker Compose.',
       'Established shared engineering conventions for FastAPI services, source control and technical documentation.',
