@@ -1,4 +1,4 @@
-import { references } from '../data'
+import { references } from '../data/references'
 import BrandIcon from './BrandIcon'
 
 const referenceLinkTypes = [

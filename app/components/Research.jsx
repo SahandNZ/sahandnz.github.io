@@ -1,5 +1,5 @@
 import BrandIcon from './BrandIcon'
-import { research } from '../data'
+import { research } from '../data/research'
 import { External } from './Links'
 
 export function ResearchCard({ entry }) {

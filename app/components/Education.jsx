@@ -1,4 +1,5 @@
-import { education, courses, languages } from '../data'
+import { education, languages } from '../data/education'
+import { courses } from '../data/certifications'
 import BrandIcon from './BrandIcon'
 import { External } from './Links'
 

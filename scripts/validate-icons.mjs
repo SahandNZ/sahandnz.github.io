@@ -2,14 +2,11 @@ import assert from 'node:assert/strict'
 import { readFileSync, existsSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { icons } from '../app/iconRegistry.js'
-import {
-  skills,
-  jobs,
-  independent,
-  eosensing,
-  research,
-  courses,
-} from '../app/data.js'
+import { skills } from '../app/data/skills.js'
+import { jobs } from '../app/data/experience.js'
+import { independent, eosensing } from '../app/data/projects.js'
+import { research } from '../app/data/research.js'
+import { courses } from '../app/data/certifications.js'
 
 const labels = new Set([
   ...skills.flatMap(([category, values]) => [category, ...values.split(', ')]),

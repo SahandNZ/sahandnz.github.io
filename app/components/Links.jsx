@@ -1,5 +1,5 @@
 import BrandIcon from './BrandIcon'
-import { linkedin, github, huggingFace } from '../data'
+import { linkedin, github, huggingFace } from '../data/social'
 export function Arrow() {
   return (
     <svg

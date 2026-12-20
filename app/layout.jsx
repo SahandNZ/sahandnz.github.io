@@ -1,6 +1,6 @@
 import localFont from 'next/font/local'
 import { base, branding, images as imageRoot } from './assets'
-import { site, name, role } from './data'
+import { site, name, role } from './data/profile'
 import './styles.css'
 
 const inter = localFont({

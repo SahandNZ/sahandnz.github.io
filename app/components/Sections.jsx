@@ -1,18 +1,10 @@
 import { images, portrait } from '../assets'
 import BrandIcon from './BrandIcon'
-import {
-  jobs,
-  stats,
-  skills,
-  independent,
-  eosensing,
-  name,
-  role,
-  location,
-  intro,
-  linkedin,
-  github,
-} from '../data'
+import { jobs } from '../data/experience'
+import { stats, name, role, location, intro } from '../data/profile'
+import { skills } from '../data/skills'
+import { independent, eosensing } from '../data/projects'
+import { linkedin, github } from '../data/social'
 import { Social, External, Arrow } from './Links'
 
 export function Hero() {
