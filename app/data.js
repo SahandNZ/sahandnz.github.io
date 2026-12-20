@@ -147,6 +147,11 @@ export const eosensing = [
     'wildfirepath.com',
     'wildfirepath',
     'Simulate wildfire spread and retrieve burn probabilities and fire perimeters through an API.',
+    {
+      contribution:
+        'Led the end-to-end software engineering of the platform, including system architecture, frontend and backend development, integration of the simulation engine, infrastructure and deployment. The underlying scientific wildfire simulation engine was developed separately.',
+      tags: ['React', 'REST APIs', 'GIS', 'GeoJSON', 'GeoTIFF', 'CSV'],
+    },
   ],
   [
     'EyeShine Alert',
