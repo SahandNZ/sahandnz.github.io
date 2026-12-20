@@ -374,6 +374,7 @@ export const references = [
   {
     name: 'Dr. Masoud Mahdianpari, PhD',
     relationship: 'Professional Reference — EOSensing',
+    company: 'EOSensing',
     companyWebsite: 'https://eosensing.com/',
     position: 'Remote Sensing Technical Lead',
     organization: 'C-CORE',
@@ -384,5 +385,14 @@ export const references = [
     profile:
       'https://www.mun.ca/engineering/about/our-people/masoud-mahdianpari/',
     website: 'https://mahdianpari.ca/',
+  },
+  {
+    name: 'Mostafa Ahooei',
+    relationship: 'Professional Reference — ChatYar',
+    company: 'ChatYar',
+    position: 'Chief Technology Officer (CTO)',
+    organization: 'ChatYar',
+    companyWebsite: 'https://chatyar.ir/',
+    linkedin: 'https://www.linkedin.com/in/mostafa-ahooei-1b82531a3/',
   },
 ]

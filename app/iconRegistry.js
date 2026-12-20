@@ -1,6 +1,8 @@
 const canonicalIcons = {
   GitHub: 'social/marks.svg#github',
   LinkedIn: 'social/marks.svg#linkedin',
+  'LinkedIn Monochrome': 'linkedin-monochrome',
+  Email: 'mail',
   'Hugging Face': 'social/huggingface.svg',
   Python: 'python',
   'Background Processing': 'list-todo',
