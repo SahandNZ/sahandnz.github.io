@@ -1,9 +1,9 @@
-import { jobs } from '../data/experience'
-import BrandIcon from './BrandIcon'
-import TechnologyList from './TechnologyList'
-import { DateRange } from './Metadata'
-import { ExternalLink } from './Links'
-import Section from './Section'
+import { jobs } from '../../data/experience'
+import BrandIcon from '../ui/BrandIcon'
+import TechnologyList from '../shared/TechnologyList'
+import { DateRange } from '../ui/Metadata'
+import { ExternalLink } from '../ui/Links'
+import Section from '../layout/Section'
 
 export function Experience() {
   return (

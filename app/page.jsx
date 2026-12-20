@@ -1,14 +1,15 @@
 import { resume } from './assets'
 import { personJsonLd } from './lib/metadata'
-import { References } from './components/References'
-import { Education } from './components/Education'
-import { Research } from './components/Research'
-import Header from './components/Header'
-import { Footer, Social } from './components/Links'
-import { Hero } from './components/Hero'
-import { Experience } from './components/Experience'
-import { Projects } from './components/Projects'
-import { Skills } from './components/Skills'
+import { References } from './components/sections/References'
+import { Education } from './components/sections/Education'
+import { Research } from './components/sections/Research'
+import Header from './components/layout/Header'
+import { Footer } from './components/layout/Footer'
+import SocialLinks from './components/shared/SocialLinks'
+import { Hero } from './components/sections/Hero'
+import { Experience } from './components/sections/Experience'
+import { Projects } from './components/sections/Projects'
+import { Skills } from './components/sections/Skills'
 
 export default function Home() {
   return (
@@ -21,7 +22,7 @@ export default function Home() {
         Skip to content
       </a>
       <Header cv={resume}>
-        <Social compact />
+        <SocialLinks compact />
       </Header>
       <main id="main">
         <Hero />

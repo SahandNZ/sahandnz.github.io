@@ -1,7 +1,7 @@
-import { icons as iconRoot } from '../assets'
+import { icons as iconRoot } from '../../assets'
 
 // SVG symbols inherit the surrounding text color. Full-color assets use files.
-import { icons } from '../iconRegistry'
+import { icons } from '../../iconRegistry'
 
 export default function BrandIcon({ name, size = 17, label }) {
   const icon = Object.hasOwn(icons, name) && icons[name]

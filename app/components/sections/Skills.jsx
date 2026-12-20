@@ -1,7 +1,7 @@
-import { skills } from '../data/skills'
-import BrandIcon from './BrandIcon'
-import TechnologyList from './TechnologyList'
-import Section from './Section'
+import { skills } from '../../data/skills'
+import BrandIcon from '../ui/BrandIcon'
+import TechnologyList from '../shared/TechnologyList'
+import Section from '../layout/Section'
 
 export function Skills() {
   return (

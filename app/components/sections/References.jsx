@@ -1,9 +1,9 @@
-import Section from './Section'
-import { references } from '../data/references'
-import BrandIcon from './BrandIcon'
-import Card from './Card'
-import { IconText } from './Metadata'
-import { ExternalLink } from './Links'
+import Section from '../layout/Section'
+import { references } from '../../data/references'
+import BrandIcon from '../ui/BrandIcon'
+import Card from '../ui/Card'
+import { IconText } from '../ui/Metadata'
+import { ExternalLink } from '../ui/Links'
 
 const referenceLinkTypes = [
   { key: 'linkedin', label: 'LinkedIn', icon: 'LinkedIn Monochrome' },

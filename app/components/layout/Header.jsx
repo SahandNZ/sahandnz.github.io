@@ -1,10 +1,11 @@
 'use client'
-import { branding } from '../assets'
-import InterfaceIcon from './InterfaceIcon'
+import { branding } from '../../assets'
+import InterfaceIcon from '../ui/InterfaceIcon'
 import ThemeToggle from './ThemeToggle'
-import { shortName } from '../data/profile'
-import useActiveSection from '../hooks/useActiveSection'
-import { headerSections, sectionsById } from '../data/navigation'
+import SectionNavigation from './SectionNavigation'
+import { shortName } from '../../data/profile'
+import useActiveSection from '../../hooks/useActiveSection'
+import { headerSections, sectionsById } from '../../data/navigation'
 
 export default function Header({ cv, children }) {
   const { active, links } = useActiveSection()
@@ -33,22 +34,7 @@ export default function Header({ cv, children }) {
           Download CV <InterfaceIcon name="download" />
         </a>
       </div>
-      <div
-        role="navigation"
-        className="section-dots"
-        aria-label="Page sections"
-      >
-        {links.map(({ id, label }) => (
-          <a
-            key={id}
-            href={'#' + id}
-            aria-label={label}
-            aria-current={active === id ? 'location' : undefined}
-          >
-            <span aria-hidden="true">{label}</span>
-          </a>
-        ))}
-      </div>
+      <SectionNavigation links={links} active={active} />
     </header>
   )
 }

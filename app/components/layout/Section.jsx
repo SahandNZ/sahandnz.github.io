@@ -1,4 +1,4 @@
-import { sectionsById } from '../data/navigation'
+import { sectionsById } from '../../data/navigation'
 
 export default function Section({ id, children }) {
   const { title, headingId, next } = sectionsById[id]

@@ -1,5 +1,5 @@
-import InterfaceIcon from './InterfaceIcon'
-import { toggleTheme } from '../lib/theme'
+import InterfaceIcon from '../ui/InterfaceIcon'
+import { toggleTheme } from '../../lib/theme'
 
 export default function ThemeToggle() {
   return (

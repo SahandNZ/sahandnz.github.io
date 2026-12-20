@@ -1,5 +1,5 @@
-import { resolveTechnology } from '../data/technologies'
-import { Icon } from './BrandIcon'
+import { resolveTechnology } from '../../data/technologies'
+import { Icon } from '../ui/BrandIcon'
 
 export default function TechnologyList({ items, className, label, size = 17 }) {
   return (

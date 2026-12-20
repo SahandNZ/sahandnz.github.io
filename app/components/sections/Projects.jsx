@@ -1,12 +1,12 @@
-import { projectImage } from '../assets'
-import { jobs } from '../data/experience'
-import { projectCollections } from '../data/projects'
-import BrandIcon from './BrandIcon'
-import TechnologyList from './TechnologyList'
-import Card from './Card'
-import { DateRange } from './Metadata'
-import InterfaceIcon from './InterfaceIcon'
-import Section from './Section'
+import { projectImage } from '../../assets'
+import { jobs } from '../../data/experience'
+import { projectCollections } from '../../data/projects'
+import BrandIcon from '../ui/BrandIcon'
+import TechnologyList from '../shared/TechnologyList'
+import Card from '../ui/Card'
+import { DateRange } from '../ui/Metadata'
+import InterfaceIcon from '../ui/InterfaceIcon'
+import Section from '../layout/Section'
 
 function ProjectCard({ name, domain, slug, description, technical }) {
   return (

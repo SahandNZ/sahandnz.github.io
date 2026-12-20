@@ -1,10 +1,10 @@
-import Section from './Section'
-import BrandIcon from './BrandIcon'
-import TechnologyList from './TechnologyList'
-import Card from './Card'
-import { MetadataList } from './Metadata'
-import { research } from '../data/research'
-import { ExternalLink, LabeledLinks } from './Links'
+import Section from '../layout/Section'
+import BrandIcon from '../ui/BrandIcon'
+import TechnologyList from '../shared/TechnologyList'
+import Card from '../ui/Card'
+import { MetadataList } from '../ui/Metadata'
+import { research } from '../../data/research'
+import { ExternalLink, LabeledLinks } from '../ui/Links'
 
 export function ResearchCard({ entry }) {
   const {
@@ -58,17 +58,7 @@ export function ResearchCard({ entry }) {
         )}
       </div>
       {(details?.length > 0 || entry.upstream) && (
-        <div className="research-metadata">
-          {details?.length > 0 && <MetadataList items={details} />}
-          {entry.upstream && (
-            <p className="upstream">
-              Forked from{' '}
-              <ExternalLink href={entry.upstream} arrow={false}>
-                {entry.upstreamName}
-              </ExternalLink>
-            </p>
-          )}
-        </div>
+        <ResearchMetadata details={details} entry={entry} />
       )}
       <div className="research-action">
         <ExternalLink href={url} label={action + ' · ' + title}>
@@ -90,5 +80,21 @@ export function Research() {
         ))}
       </div>
     </Section>
+  )
+}
+
+function ResearchMetadata({ details, entry }) {
+  return (
+    <div className="research-metadata">
+      {details?.length > 0 && <MetadataList items={details} />}
+      {entry.upstream && (
+        <p className="upstream">
+          Forked from{' '}
+          <ExternalLink href={entry.upstream} arrow={false}>
+            {entry.upstreamName}
+          </ExternalLink>
+        </p>
+      )}
+    </div>
   )
 }

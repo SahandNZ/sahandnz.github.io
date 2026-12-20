@@ -1,6 +1,4 @@
-import BrandIcon from './BrandIcon'
 import InterfaceIcon from './InterfaceIcon'
-import { socialProfiles } from '../data/social'
 
 export function ExternalLink({
   href,
@@ -30,27 +28,4 @@ export function LabeledLinks({ links, context }) {
       {label}
     </ExternalLink>
   ))
-}
-
-export function Social({ compact = false }) {
-  return socialProfiles.map(({ name, href }) => (
-    <ExternalLink
-      key={name}
-      href={href}
-      arrow={false}
-      label={compact ? name : undefined}
-    >
-      <BrandIcon name={name} size={20} />
-      {!compact && name}
-    </ExternalLink>
-  ))
-}
-
-export function Footer() {
-  return (
-    <footer>
-      <Social />
-      <a href="#top">Back to top ↑</a>
-    </footer>
-  )
 }

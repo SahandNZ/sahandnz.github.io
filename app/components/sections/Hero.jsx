@@ -1,4 +1,4 @@
-import { portraitSmall, portrait } from '../assets'
+import { portraitSmall, portrait } from '../../assets'
 import {
   stats,
   name,
@@ -7,9 +7,9 @@ import {
   role,
   location,
   intro,
-} from '../data/profile'
-import { linkedin, github } from '../data/social'
-import { Social } from './Links'
+} from '../../data/profile'
+import { linkedin, github } from '../../data/social'
+import SocialLinks from '../shared/SocialLinks'
 
 export function Hero() {
   return (
@@ -25,7 +25,7 @@ export function Hero() {
           <h2>{role}</h2>
           <p>{intro}</p>
           <div className="social">
-            <Social />
+            <SocialLinks />
           </div>
           <aside>
             {location} · {github.slice(8)} · {linkedin.slice(12)}
