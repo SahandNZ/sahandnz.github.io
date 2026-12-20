@@ -9,7 +9,7 @@ export default function BrandIcon({ name, size = 17, label }) {
   const src =
     iconRoot + (icon.includes('/') ? icon : 'technologies/marks.svg#' + icon)
   const props = {
-    width: size,
+    width: icon === 'vmware' ? Math.round(size * 1.35) : size,
     height: size,
     className: 'brand-icon',
     'aria-hidden': label ? undefined : true,
