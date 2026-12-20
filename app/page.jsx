@@ -1,11 +1,24 @@
 import Header from './components/Header'
 import { Footer } from './components/Links'
 import { Hero, Experience, Projects, Skills } from './components/Sections'
-import { base } from './data'
+import { site, name, role, linkedin, github, base } from './data'
 
 export default function Home() {
+  const person = {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name,
+    jobTitle: role,
+    url: site,
+    image: site + 'headshot.webp',
+    sameAs: [linkedin, github],
+  }
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }}
+      />
       <a className="skip" href="#main">
         Skip to content
       </a>
