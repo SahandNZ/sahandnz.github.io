@@ -681,7 +681,7 @@ aside {
 }
 .research-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 430px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
   gap: var(--gap);
   margin-top: 24px;
 }
@@ -729,7 +729,7 @@ aside {
 }
 .research-card dl > div {
   display: grid;
-  grid-template-columns: 6em 1fr;
+  grid-template-columns: 6.8em minmax(0, 1fr);
   gap: 8px;
   margin-bottom: 6px;
 }
@@ -740,6 +740,30 @@ aside {
 }
 .research-card a {
   color: var(--active);
+}
+.research-card .upstream {
+  font-size: 14px;
+  margin: 4px 0;
+}
+.upstream a {
+  text-align: left;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.upstream svg {
+  flex: none;
+}
+@media screen and (min-width: 741px) and (max-width: 1100px) {
+  .research-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .research-card:first-child:nth-last-child(3) {
+    grid-column: 1 / -1;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.research-card a .brand-icon {
+  color: var(--ink);
 }
 .research-card a:hover {
   text-decoration: underline;

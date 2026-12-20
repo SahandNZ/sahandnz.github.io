@@ -35,6 +35,8 @@ const icons = {
   'Object Storage': 'hard-drive',
   Education: 'graduation-cap',
   Dataset: 'database',
+  'Public GitHub Repository': 'code-xml',
+  'Open Source Fork': 'git-fork',
   Model: 'box',
   Research: 'flask-conical',
   Code: 'code-xml',

@@ -4,6 +4,7 @@ import { External } from './Links'
 
 export function ResearchCard({ entry }) {
   const { title, category, platform, url, description, tags, details } = entry
+  const action = entry.cta ?? `View on ${platform}`
   return (
     <article className="research-card">
       <div>
@@ -35,9 +36,17 @@ export function ResearchCard({ entry }) {
             ))}
           </dl>
         )}
-        <External href={url} label={'View on ' + platform + ' — ' + title}>
+        {entry.upstream && (
+          <p className="upstream">
+            Forked from{' '}
+            <External href={entry.upstream}>
+              {entry.upstream.split('/').slice(-2).join('/')}
+            </External>
+          </p>
+        )}
+        <External href={url} label={action + ' — ' + title}>
           <BrandIcon name={platform} size={20} />
-          View on {platform}
+          {action}
         </External>
       </div>
     </article>

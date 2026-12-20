@@ -102,4 +102,31 @@ export const research = [
       ['First upload', '7 June 2023'],
     ],
   },
+  {
+    title: 'GeoMind',
+    category: 'Public GitHub Repository',
+    platform: 'GitHub',
+    url: 'https://github.com/geomind-team/geomind',
+    cta: 'View Repository',
+    description:
+      'A Python toolkit for coordinating geothermal design agents. Its Run API records events so applications can resume or replay a workflow.',
+    tags: ['Python', 'AI agents', 'Event logs'],
+    details: [['Organization', 'geomind-team']],
+  },
+  {
+    title: 'GEMINI',
+    category: 'Open Source Fork',
+    platform: 'GitHub',
+    url: 'https://github.com/geomind-team/gemini',
+    cta: 'View Repository',
+    description:
+      'A fork of the GEMINI geothermal suite. Its Python engine runs plant simulations, replays historical data and processes live updates.',
+    tags: ['Python', 'Simulation', 'Geothermal'],
+    details: [
+      ['Organization', 'geomind-team'],
+      ['License', 'Apache-2.0'],
+    ],
+    upstream:
+      'https://github.com/GEMINI-Digital-Twin/gemini-geothermal-suite-open',
+  },
 ]
