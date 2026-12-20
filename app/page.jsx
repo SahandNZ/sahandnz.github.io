@@ -30,6 +30,11 @@ export default function Home() {
       'Infrastructure automation',
       'Distributed systems',
       'Applied AI',
+      'Machine learning',
+      'Retrieval-augmented generation',
+      'AI agents',
+      'Quantitative engineering',
+      'Financial data systems',
     ],
     sameAs: [linkedin, github, huggingFace],
   }

@@ -18,7 +18,7 @@ const description =
   name +
   ' — ' +
   role +
-  ' based in Trondheim, Norway. APIs, Kubernetes and continuous delivery.'
+  ' based in Trondheim, Norway. Backend systems, Kubernetes, applied AI, machine learning and quantitative engineering.'
 const images = [
   {
     url: new URL(imageRoot + 'social/og-image.jpg', site).href,

@@ -210,7 +210,7 @@ export const role = 'Backend & Platform Engineer'
 export const location = 'Trondheim, Norway'
 export const site = 'https://sahandnz.github.io' + base + '/'
 export const intro =
-  'I build APIs, run Kubernetes clusters and automate deployments. I’m also building TickEra, an AI tool for financial research.'
+  'I build backend systems, cloud-native infrastructure and AI-powered applications, with experience in distributed systems, machine learning and quantitative engineering. I’m also building TickEra, an AI tool for financial research.'
 
 export const huggingFace = 'https://huggingface.co/SahandNZ'
 export const research = [
