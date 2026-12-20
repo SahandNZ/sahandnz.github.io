@@ -215,12 +215,12 @@ export const intro =
   'I build backend systems, cloud-native infrastructure and AI-powered applications, with experience in distributed systems, machine learning and quantitative engineering. I’m also building TickEra, an AI tool for financial research.'
 
 export const huggingFace = 'https://huggingface.co/SahandNZ'
-export const research = [
+const researchEntries = [
   // FinTorch retains Finbright attribution. Obtain explicit publication approval
   // after ownership and redistribution permissions have been resolved.
   {
     title: 'FinTorch',
-    startYear: 2023,
+    startYear: 2022,
     category: 'Python Package',
     platform: 'GitHub',
     publisher: 'SahandNZ/fintorch',
@@ -232,7 +232,7 @@ export const research = [
   },
   {
     title: 'PyCCX',
-    startYear: 2023,
+    startYear: 2022,
     category: 'Python Package',
     platform: 'GitHub',
     publisher: 'SahandNZ/pyccx',
@@ -305,6 +305,13 @@ export const research = [
     ],
   },
 ]
+
+// Preserve source order for equal years, and keep datasets after repositories.
+export const research = [...researchEntries].sort((a, b) => {
+  const datasetOrder =
+    Number(a.category === 'Dataset') - Number(b.category === 'Dataset')
+  return datasetOrder || (b.startYear ?? 0) - (a.startYear ?? 0)
+})
 
 export const education = {
   institution: 'Iran University of Science and Technology (IUST)',
