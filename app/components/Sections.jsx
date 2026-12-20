@@ -36,8 +36,13 @@ export function Hero() {
         <figure>
           <img
             src={base + '/headshot.webp'}
+            srcSet={
+              base + '/headshot-320.webp 320w, ' + base + '/headshot.webp 1254w'
+            }
+            sizes="(max-width: 740px) 130px, (max-width: 1244px) 30vw, 370px"
             width="1254"
             height="1254"
+            fetchPriority="high"
             alt={name}
           />
           <figcaption>
@@ -100,9 +105,22 @@ function ProjectCard({ name, domain, description }) {
       rel="noopener noreferrer"
     >
       <img
+        loading="lazy"
+        decoding="async"
         width="1280"
         height="800"
         src={base + '/shots/' + domain + '.jpg'}
+        srcSet={
+          base +
+          '/shots/' +
+          domain +
+          '.webp 800w, ' +
+          base +
+          '/shots/' +
+          domain +
+          '.jpg 1280w'
+        }
+        sizes="(max-width: 740px) 90vw, (max-width: 1244px) 44vw, 548px"
         alt={name + ' homepage'}
       />
       <div>

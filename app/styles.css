@@ -2,8 +2,6 @@
   box-sizing: border-box;
 }
 :root {
-  --display: 'Manrope Variable';
-  --body: 'Inter Variable';
   color-scheme: light;
   --bg: light-dark(#faf9f6, #191a18);
   --surface: light-dark(white, #232421);
