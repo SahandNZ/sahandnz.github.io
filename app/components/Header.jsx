@@ -1,10 +1,12 @@
+import { base } from '../data'
 const sections = ['experience', 'projects', 'skills']
 export default function Header({ cv }) {
   return (
     <header>
       <div className="bar">
         <a className="logo" href="#top" aria-label="Sahand Nazarzadeh, home">
-          SN<span>.</span>
+          <img src={base + '/favicon.svg'} width="44" height="44" alt="" />
+          Sahand Nazarzadeh
         </a>
         <nav aria-label="Main">
           {sections.map((id) => (

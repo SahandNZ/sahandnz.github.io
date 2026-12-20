@@ -1,4 +1,5 @@
 import localFont from 'next/font/local'
+import { base } from './data'
 import './styles.css'
 
 const inter = localFont({
@@ -12,7 +13,27 @@ const manrope = localFont({
   weight: '200 800',
 })
 export const metadata = {
-  title: 'Sahand Nazarzadeh Dinar — Backend & Platform Engineer',
+  title: { default: 'Sahand Nazarzadeh', template: '%s · Sahand Nazarzadeh' },
+  icons: {
+    icon: [
+      {
+        url: base + '/favicon.ico',
+        sizes: '16x16 32x32',
+        type: 'image/x-icon',
+      },
+      ...[16, 32, 192, 512].map((n) => ({
+        url: base + '/favicon-' + n + 'x' + n + '.png',
+        sizes: n + 'x' + n,
+        type: 'image/png',
+      })),
+      { url: base + '/favicon.svg', sizes: 'any', type: 'image/svg+xml' },
+    ],
+    apple: {
+      url: base + '/apple-touch-icon.png',
+      sizes: '180x180',
+      type: 'image/png',
+    },
+  },
   description: 'Backend engineering, Kubernetes and continuous delivery. Based in Trondheim, Norway.'
 }
 
