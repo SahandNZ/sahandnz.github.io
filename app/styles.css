@@ -1219,24 +1219,19 @@ li {
 .reference-details .reference-department {
   margin-left: 25px;
 }
-.reference-card .reference-context {
-  margin-top: 10px;
-}
 .reference-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 14px;
-  margin-top: 8px;
-}
-.reference-company {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 14px;
+  gap: 4px 14px;
+  margin-top: 6px;
 }
 .reference-links a {
   color: var(--active);
   font-size: 14px;
+  padding-block: 6px;
+}
+.reference-links .brand-icon {
+  color: var(--muted);
 }
 .reference-links a:hover {
   text-decoration: underline;

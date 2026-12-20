@@ -22,14 +22,14 @@ function ReferenceCard({ reference }) {
         <h3>{reference.name}</h3>
         <p className="reference-relationship">{reference.relationship}</p>
         <p className="reference-row">
-          <BrandIcon name="Organization" />
+          <BrandIcon name="Professional Role" />
           {reference.position}
           {reference.organization !== reference.company &&
             ` · ${reference.organization}`}
         </p>
         {reference.relationshipRole && (
           <p className="reference-row">
-            <BrandIcon name="Organization" />
+            <BrandIcon name="Professional Relationship" />
             {reference.relationshipRole}
           </p>
         )}
@@ -61,19 +61,14 @@ function ReferenceCard({ reference }) {
           Contact details available upon request.
         </p>
         <div className="reference-links">
-          {reference.companyWebsite ? (
+          {reference.companyWebsite && (
             <External
               href={reference.companyWebsite}
               label={`${reference.company} · ${reference.name}`}
             >
               <BrandIcon name="Organization" size={16} />
-              {reference.company}
+              Company website
             </External>
-          ) : (
-            <span className="reference-company">
-              <BrandIcon name="Organization" size={16} />
-              {reference.company}
-            </span>
           )}
           {reference.profile && (
             <External

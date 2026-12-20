@@ -48,6 +48,8 @@ const canonicalIcons = {
   Languages: 'languages',
   University: 'university',
   Organization: 'building-2',
+  'Professional Role': 'briefcase',
+  'Professional Relationship': 'network',
   Website: 'globe',
   ResearchGate: 'file-search',
   ORCID: 'graduation-cap',
