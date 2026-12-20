@@ -3,34 +3,40 @@ import { base } from './assets'
 export const linkedin = 'https://www.linkedin.com/in/sahand-nazarzadeh/'
 export const github = 'https://github.com/SahandNZ'
 export const jobs = [
-  [
-    'Sep 2026 – 1 Dec 2026',
-    'Eosensing',
-    'Software Developer · Remote',
-    'I developed three web applications for Eosensing: WildfirePath, EyeShine Alert and MapCanva.',
-    'Web development · GIS · Web APIs',
-  ],
-  [
-    'Mar 2024 – Aug 2026',
-    'ChatYar',
-    'DevOps & Platform Engineer',
-    'I managed over 300 services and built a six-node Kubernetes cluster. I automated releases that used to take one to two days, bringing deployment time below 15 minutes.',
-    'Kubernetes · Helm · PostgreSQL · Traefik',
-  ],
-  [
-    'Sep 2023 – Mar 2024',
-    'Behsazan Mellat',
-    'DevOps & Backend Engineer',
-    'I converted nearly 100 financial API endpoints to asynchronous processing. The same hardware handled at least 40% more requests. I also added health checks and automatic rollbacks to deployments.',
-    'GitLab CI · Docker · REST APIs · PostgreSQL',
-  ],
-  [
-    'Jan 2021 – Sep 2023',
-    'Finbright',
-    'DevOps & Backend Engineer',
-    'I rebuilt the data pipelines around partitions. Ingestion and read latency fell to about a third of their previous levels.',
-    'Linux · Docker · Kubernetes',
-  ],
+  {
+    date: 'Sep 2026 – 1 Dec 2026',
+    company: 'Eosensing',
+    companyDescription: 'Geospatial and environmental technology company.',
+    title: 'Software Developer',
+    location: 'Remote',
+    text: 'I developed three web applications for Eosensing: WildfirePath, EyeShine Alert and MapCanva.',
+    stack: 'Web development · GIS · Web APIs',
+  },
+  {
+    date: 'Mar 2024 – Aug 2026',
+    company: 'ChatYar',
+    companyDescription:
+      'Enterprise conversational AI and intelligent automation platform.',
+    title: 'DevOps & Platform Engineer',
+    text: 'I managed over 300 services and built a six-node Kubernetes cluster. I automated releases that used to take one to two days, bringing deployment time below 15 minutes.',
+    stack: 'Kubernetes · Helm · PostgreSQL · Traefik',
+  },
+  {
+    date: 'Sep 2023 – Mar 2024',
+    company: 'Behsazan Mellat',
+    companyDescription: 'Core banking technology provider for Bank Mellat.',
+    title: 'DevOps & Backend Engineer',
+    text: 'I converted nearly 100 financial API endpoints to asynchronous processing. The same hardware handled at least 40% more requests. I also added health checks and automatic rollbacks to deployments.',
+    stack: 'GitLab CI · Docker · REST APIs · PostgreSQL',
+  },
+  {
+    date: 'Jan 2021 – Sep 2023',
+    company: 'Finbright',
+    companyDescription: 'Financial technology and market data analytics.',
+    title: 'DevOps & Backend Engineer',
+    text: 'I rebuilt the data pipelines around partitions. Ingestion and read latency fell to about a third of their previous levels.',
+    stack: 'Linux · Docker · Kubernetes',
+  },
 ]
 export const independent = [
   [

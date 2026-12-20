@@ -70,33 +70,47 @@ export function Experience() {
   return (
     <section id="experience">
       <h2>Experience</h2>
-      {jobs.map(([date, company, title, text, stack]) => (
-        <article key={company}>
-          <div className="meta">
-            <div className="date">{employmentPeriod(date)}</div>
-            <ul>
-              {stack.split(' · ').map((skill) => (
-                <li key={skill}>
-                  <BrandIcon name={skill} />
-                  {skill}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h3>
-              <BrandIcon name={company} size={26} />
-              {company === 'ChatYar' ? (
-                <External href="https://chatyar.ir">{company}</External>
-              ) : (
-                company
-              )}
-            </h3>
-            <b>{title}</b>
-            <p>{text}</p>
-          </div>
-        </article>
-      ))}
+      {jobs.map(
+        ({
+          date,
+          company,
+          companyDescription,
+          title,
+          location,
+          text,
+          stack,
+        }) => (
+          <article key={company}>
+            <div className="meta">
+              <div className="date">{employmentPeriod(date)}</div>
+              <ul>
+                {stack.split(' · ').map((skill) => (
+                  <li key={skill}>
+                    <BrandIcon name={skill} />
+                    {skill}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3>
+                <BrandIcon name={company} size={26} />
+                {company === 'ChatYar' ? (
+                  <External href="https://chatyar.ir">{company}</External>
+                ) : (
+                  company
+                )}
+              </h3>
+              <p className="company-description">{companyDescription}</p>
+              <b>
+                {title}
+                {location && ` · ${location}`}
+              </b>
+              <p>{text}</p>
+            </div>
+          </article>
+        ),
+      )}
     </section>
   )
 }
@@ -163,7 +177,7 @@ export function Projects() {
       <ProjectCollection
         title="Eosensing"
         items={eosensing}
-        period={jobs[0][0]}
+        period={jobs[0].date}
       />
     </section>
   )

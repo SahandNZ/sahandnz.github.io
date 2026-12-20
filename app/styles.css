@@ -311,6 +311,12 @@ h3 a {
 h3 a {
   min-height: auto;
 }
+.company-description {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 4px 0 12px;
+}
 b {
   display: block;
   font-weight: 600;
@@ -616,6 +622,9 @@ aside {
   section[id] > h2 {
     font-size: 14pt;
     margin-bottom: 8px;
+  }
+  .company-description {
+    display: none;
   }
   .hero p,
   p {
