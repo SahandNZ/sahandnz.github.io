@@ -27,8 +27,8 @@ export const jobs = [
     'Jan 2021 – Sep 2023',
     'Finbright',
     'DevOps & Backend Engineer',
-    'I rebuilt the data pipelines around Aerospike partitions. Ingestion and read latency fell to about a third of their previous levels.',
-    'Aerospike · Linux · Docker · Kubernetes',
+    'I rebuilt the data pipelines around partitions. Ingestion and read latency fell to about a third of their previous levels.',
+    'Linux · Docker · Kubernetes',
   ],
 ]
 export const independent = [
@@ -68,8 +68,10 @@ export const stats = [
 ]
 export const skills = [
   ['Backend', 'Python, FastAPI, Django, Celery, REST APIs'],
-  ['Cloud & DevOps', 'Kubernetes, Docker, Helm, Argo CD, GitLab CI, Linux'],
-  ['Data', 'PostgreSQL, Redis, Aerospike, Elasticsearch'],
+  ['Cloud & DevOps', 'Kubernetes, Docker, Helm, GitLab CI, Linux'],
+  ['Platform & Infrastructure', 'VMware ESXi, pfSense, Networking'],
+  ['Databases', 'PostgreSQL, Redis, ClickHouse, Elasticsearch'],
+  ['Object Storage', 'MinIO, SeaweedFS'],
   [
     'Education',
     'BSc in Computer Engineering, Iran University of Science and Technology (2018–2023)',

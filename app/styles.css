@@ -367,6 +367,10 @@ h4 {
 #skills article {
   padding: 20px 0;
 }
+#skills h3 svg {
+  flex: none;
+  color: var(--active);
+}
 #skills h3 {
   display: flex;
   align-items: center;
@@ -591,6 +595,7 @@ aside {
   small,
   a svg,
   .skip,
+  #skills h3 svg,
   h1 br,
   .category .date,
   .card img,
