@@ -61,7 +61,7 @@ export function Education() {
                 {course.credentialUrl && (
                   <External
                     href={course.credentialUrl}
-                    label={`View Certificate — ${course.title}`}
+                    label={`View Certificate · ${course.title}`}
                   >
                     View Certificate
                   </External>
@@ -70,7 +70,7 @@ export function Education() {
                   <External
                     key={url}
                     href={url}
-                    label={`${label} — ${course.title}`}
+                    label={`${label} · ${course.title}`}
                   >
                     {label}
                   </External>

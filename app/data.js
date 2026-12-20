@@ -372,8 +372,8 @@ export const languages = [
 
 export const references = [
   {
-    name: 'Dr. Masoud Mahdianpari, PhD',
-    relationship: 'Professional Reference — EOSensing',
+    name: 'Masoud Mahdianpari, PhD',
+    relationship: 'Professional Reference · EOSensing',
     company: 'EOSensing',
     companyWebsite: 'https://eosensing.com/',
     position: 'Remote Sensing Technical Lead',
@@ -388,7 +388,7 @@ export const references = [
   },
   {
     name: 'Mostafa Ahooei',
-    relationship: 'Professional Reference — ChatYar',
+    relationship: 'Professional Reference · ChatYar',
     company: 'ChatYar',
     position: 'Chief Technology Officer (CTO)',
     organization: 'ChatYar',

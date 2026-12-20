@@ -13,10 +13,10 @@ const manrope = localFont({
   variable: '--display',
   weight: '200 800',
 })
-const title = name + ' — ' + role
+const title = name + ' · ' + role
 const description =
   name +
-  ' — ' +
+  ' · ' +
   role +
   ' based in Trondheim, Norway. Backend systems, Kubernetes, applied AI, machine learning and quantitative engineering.'
 const images = [

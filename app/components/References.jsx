@@ -40,7 +40,7 @@ export function References() {
               <div className="reference-links">
                 <External
                   href={reference.companyWebsite}
-                  label={`${reference.company} — ${reference.name}`}
+                  label={`${reference.company} · ${reference.name}`}
                 >
                   <BrandIcon name="Organization" size={16} />
                   {reference.company}
@@ -48,7 +48,7 @@ export function References() {
                 {reference.profile && (
                   <External
                     href={reference.profile}
-                    label={`Official profile — ${reference.name}`}
+                    label={`Official profile · ${reference.name}`}
                   >
                     Official profile
                   </External>
@@ -56,7 +56,7 @@ export function References() {
                 {reference.website && (
                   <External
                     href={reference.website}
-                    label={`Personal website — ${reference.name}`}
+                    label={`Personal website · ${reference.name}`}
                   >
                     Personal website
                   </External>
@@ -64,7 +64,7 @@ export function References() {
                 {reference.linkedin && (
                   <External
                     href={reference.linkedin}
-                    label={`LinkedIn — ${reference.name}`}
+                    label={`LinkedIn · ${reference.name}`}
                   >
                     <BrandIcon name="LinkedIn Monochrome" size={16} />
                     LinkedIn

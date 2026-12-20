@@ -82,11 +82,11 @@ export function ResearchCard({ entry }) {
         </div>
       )}
       <div className="research-action">
-        <External href={url} label={action + ' — ' + title}>
+        <External href={url} label={action + ' · ' + title}>
           {action}
         </External>
         {entry.links?.map(({ label, url }) => (
-          <External key={url} href={url} label={label + ' — ' + title}>
+          <External key={url} href={url} label={label + ' · ' + title}>
             {label}
           </External>
         ))}
