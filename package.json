@@ -11,7 +11,7 @@
     "test:data": "node --experimental-default-type=module scripts/validate-data.mjs",
     "test:interaction": "node scripts/interactions.mjs",
     "test": "npm run test:icons && npm run test:data",
-    "check:format": "prettier --single-quote --no-semi --check app scripts README.md"
+    "check:format": "prettier --single-quote --no-semi --check app scripts README.md docs"
   },
   "keywords": [],
   "author": "",

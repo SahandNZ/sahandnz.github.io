@@ -1,6 +1,6 @@
 # Local icon sources
 
-`BrandIcon.jsx` maps visible names to files under `public/assets/icons` or to symbol IDs in each category’s `marks.svg`. Bare IDs resolve to the technology sprite. Use the adjacent text as the accessible name. For a standalone link, label the link itself.
+`ui/BrandIcon.jsx` maps visible names to files under `public/assets/icons` or to symbol IDs in each category’s `marks.svg`. Bare IDs resolve to the technology sprite. Canonical technology definitions live in `app/data/technologies.js`, and the shared list renders their local assets. Use the adjacent text as the accessible name. For a standalone link, label the link itself.
 
 - [Simple Icons 13.21.0](https://github.com/simple-icons/simple-icons/tree/13.21.0/icons) supplies the monochrome technology and GitHub paths and the LinkedIn mark.
 - [Lucide](https://lucide.dev/icons/) supplies the line icons for concepts and categories. See `public/assets/licenses/LICENSE-lucide.txt`.
