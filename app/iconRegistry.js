@@ -42,7 +42,7 @@ const canonicalIcons = {
   Model: 'box',
   Research: 'flask-conical',
   Code: 'code-xml',
-  Eosensing: 'companies/eosensing.svg',
+  EOSensing: 'companies/eosensing.svg',
   ChatYar: 'companies/chatyar.webp',
   'Behsazan Mellat': 'companies/behsazan-mellat.webp',
   TickEra: 'projects/marks.svg#tickera',

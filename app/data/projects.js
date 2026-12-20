@@ -121,7 +121,7 @@ export const projectCollections = [
   { id: 'independent', title: 'Independent & Open Source', items: independent },
   {
     id: 'eosensing',
-    title: 'Eosensing',
+    title: 'EOSensing',
     items: eosensing,
     employmentId: 'eosensing',
   },

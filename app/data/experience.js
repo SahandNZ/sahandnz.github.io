@@ -1,13 +1,13 @@
 export const jobs = [
   {
     date: 'Sep 2026 – 1 Dec 2026',
-    company: 'Eosensing',
+    company: 'EOSensing',
     showLogo: false,
     website: 'https://eosensing.com/',
     companyDescription: 'Geospatial and environmental technology company.',
     title: 'Lead Software Engineer',
     location: 'Trondheim, Norway',
-    employmentType: 'Freelance',
+    employmentType: 'Part-time',
     arrangement: 'Remote',
     achievements: [
       "Led end-to-end software engineering across the company's products, including system architecture, backend services, frontend applications, AI integrations, databases, infrastructure, deployment, and production operations.",
