@@ -19,6 +19,9 @@ export function References() {
           <ReferenceCard key={reference.id} reference={reference} />
         ))}
       </div>
+      <p className="reference-contact">
+        Contact details available upon request.
+      </p>
     </Section>
   )
 }
@@ -29,36 +32,20 @@ function ReferenceCard({ reference }) {
       <div className="reference-header">
         <h3>{reference.name}</h3>
         <p className="reference-relationship">
-          Professional Reference · {reference.company}
+          {reference.relationship} · {reference.company}
         </p>
       </div>
       <div className="reference-details">
         <ReferenceDetail icon="Professional Role">
           {reference.professionalRole}
         </ReferenceDetail>
-        {reference.academic && (
-          <ReferenceDetail
-            icon={reference.academic.description ? 'University' : 'Education'}
-          >
+        {reference.academic?.kind === 'affiliation' && (
+          <ReferenceDetail icon="University">
             {reference.academic.title}
-            {reference.academic.description && (
-              <div className="reference-academic-description">
-                {reference.academic.description}
-              </div>
-            )}
-          </ReferenceDetail>
-        )}
-        {reference.relationship && (
-          <ReferenceDetail icon="Professional Relationship">
-            {reference.relationship}
-          </ReferenceDetail>
-        )}
-        {reference.location && (
-          <ReferenceDetail icon="Location">
-            {reference.location}
           </ReferenceDetail>
         )}
       </div>
+      <ReferenceDetail icon="Location">{reference.location}</ReferenceDetail>
       <ReferenceFooter name={reference.name} links={reference.links} />
     </Card>
   )
@@ -76,23 +63,17 @@ function ReferenceDetail({ icon, children }) {
 
 function ReferenceFooter({ name, links = {} }) {
   const availableLinks = referenceLinkTypes.filter(({ key }) => links[key])
+  if (availableLinks.length === 0) return null
   return (
-    <div className="reference-footer">
-      <ReferenceDetail icon="Email">
-        Contact details available upon request.
-      </ReferenceDetail>
-      {availableLinks.length > 0 && (
-        <div className="reference-links">
-          {availableLinks.map((type) => (
-            <ReferenceLink
-              key={type.key}
-              name={name}
-              type={type}
-              href={links[type.key]}
-            />
-          ))}
-        </div>
-      )}
+    <div className="reference-footer reference-links">
+      {availableLinks.map((type) => (
+        <ReferenceLink
+          key={type.key}
+          name={name}
+          type={type}
+          href={links[type.key]}
+        />
+      ))}
     </div>
   )
 }

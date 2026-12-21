@@ -3,12 +3,14 @@ export const references = [
     id: 'masoud-mahdianpari',
     name: 'Masoud Mahdianpari, PhD',
     company: 'EOSensing',
+    relationship: 'Direct supervisor',
     professionalRole: 'Remote Sensing Technical Lead · C-CORE',
     academic: {
+      kind: 'affiliation',
       title: 'Cross-Appointed Professor · Memorial University of Newfoundland',
       description: 'Electrical and Computer Engineering',
     },
-    location: "St. John's, Canada",
+    location: 'St. John’s, Canada',
     links: {
       linkedin:
         'https://ca.linkedin.com/in/masoud-mahdianpari-phd-peng-096142112',
@@ -21,8 +23,10 @@ export const references = [
     id: 'reza-entezari-maleki',
     name: 'Reza Entezari-Maleki, PhD',
     company: 'FinBright',
+    relationship: 'Direct supervisor',
     professionalRole: 'Founder',
     academic: {
+      kind: 'affiliation',
       title:
         'Assistant Professor · Iran University of Science and Technology (IUST)',
       description: 'School of Computer Engineering',
@@ -37,8 +41,10 @@ export const references = [
     id: 'mostafa-ahooei',
     name: 'Mostafa Ahooei',
     company: 'ChatYar',
-    professionalRole: 'Chief Technology Officer (CTO)',
+    relationship: 'Direct supervisor',
+    professionalRole: 'CTO',
     academic: {
+      kind: 'degree',
       title: "Master's Degree in Computer Engineering",
     },
     location: 'Tehran, Iran',
@@ -50,11 +56,12 @@ export const references = [
     id: 'siavash-azizi',
     name: 'Siavash Azizi',
     company: 'Behsazan Mellat',
+    relationship: 'Direct supervisor',
     professionalRole: 'Business Intelligence Team Lead',
     academic: {
+      kind: 'degree',
       title: "Master's Degree in Artificial Intelligence",
     },
-    relationship: 'Former Direct Manager',
     location: 'Tehran, Iran',
     links: {},
   },

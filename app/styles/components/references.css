@@ -42,17 +42,10 @@
   margin-top: 3px;
   color: var(--muted);
 }
-.reference-academic-description {
-  display: block;
+.reference-contact {
   color: var(--muted);
-  font-size: inherit;
-}
-.reference-footer {
-  display: grid;
-  grid-row: span 2;
-  grid-template-rows: subgrid;
-  row-gap: 10px;
-  color: var(--muted);
+  font-size: var(--font-size-secondary);
+  margin: 16px 0 0;
 }
 .reference-links {
   display: flex;
@@ -83,10 +76,6 @@
     grid-row: auto;
     grid-template-rows: auto;
     padding: 16px;
-  }
-  .reference-footer {
-    grid-row: auto;
-    grid-template-rows: auto;
   }
   .reference-links a {
     min-height: var(--control);
