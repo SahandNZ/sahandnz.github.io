@@ -11,14 +11,30 @@ export const jobs = [
     location: 'Trondheim, Norway',
     employmentType: 'Part-time',
     arrangement: 'Remote',
-    summary:
-      'Worked with a research team to turn geospatial prototypes into deployed web applications, leading software implementation across Python and FastAPI backends, interactive interfaces and infrastructure.',
-    achievements: [
-      'Refactored the MapCanva GIS editor and integrated the OpenAI and Anthropic Claude APIs directly for conversational workflows. Exposed GIS tools through a Model Context Protocol (MCP) server for structured tool calling by compatible agents.',
-      'Integrated the research team’s wildfire simulation engine into asynchronous Python web services using FastAPI and Celery.',
-      'Developed geospatial backend services, interactive dashboards and administrative interfaces using PostgreSQL and PostGIS.',
-      'Implemented real-time communication using WebSockets and Server-Sent Events.',
-      'Deployed and managed three applications on dedicated OVH infrastructure using Docker Compose and Traefik.',
+    introduction:
+      'I led software development for three geospatial research applications, from FastAPI services and real-time interfaces using WebSockets and Server-Sent Events to deployment and operations on dedicated OVH servers with Docker Compose and Traefik.',
+    sections: [
+      {
+        title: 'MapCanva',
+        bullets: [
+          'Refactored the GIS editor and integrated the OpenAI and Anthropic Claude APIs directly for conversational map editing.',
+          'Built Node.js GIS tooling and exposed it through a Model Context Protocol (MCP) server so compatible agents could manage layers, run spatial queries and edit maps.',
+        ],
+      },
+      {
+        title: 'WildfirePath',
+        bullets: [
+          'Integrated the research team’s wildfire simulation engine into asynchronous Python web services using FastAPI and Celery.',
+          'Built interactive dashboards and animated fire spread visualizations with Next.js and React.',
+        ],
+      },
+      {
+        title: 'EyeShine Alert',
+        bullets: [
+          'Developed geospatial services using PostgreSQL and PostGIS for a wildlife collision warning application.',
+          'Built interactive risk maps and administrative dashboards and integrated Firebase notifications.',
+        ],
+      },
     ],
     stack: [
       'python',
@@ -48,10 +64,12 @@ export const jobs = [
     title: 'DevOps Engineer',
     location: 'Tehran, Iran',
     employmentType: 'Full-time',
-    achievementGroups: [
+    introduction:
+      'I managed infrastructure and release automation for ChatYar’s customer support platform and developed enterprise email search services.',
+    sections: [
       {
-        title: 'Platform & Infrastructure',
-        items: [
+        title: 'Platform Engineering',
+        bullets: [
           'Cut infrastructure spending by about 50% by moving workloads from rented VPS instances to two dedicated VMware ESXi servers.',
           'Built a highly available six-node Kubernetes cluster with kubeadm, Flannel and Longhorn, and routed traffic with HAProxy and Traefik.',
           'Replaced manual releases with GitLab CI/CD, Helm and Argo CD across isolated development, staging and production environments. Simplified Dockerfiles and enabled caching so builds with a warm cache could finish in 1 to 2 minutes.',
@@ -60,8 +78,8 @@ export const jobs = [
         ],
       },
       {
-        title: 'Enterprise Email Search',
-        items: [
+        title: 'Enterprise NLP & Search',
+        bullets: [
           'Built and operated Python and FastAPI services for email search and personalized suggestions for recipients, CC and forwarding.',
           'Combined Elasticsearch keyword and vector search with Sentence Transformers and cross-encoder reranking. Contributed to model fine-tuning and used GPUs for training and inference.',
         ],
@@ -95,13 +113,25 @@ export const jobs = [
     title: 'Data Scientist',
     location: 'Tehran, Iran',
     employmentType: 'Full-time',
-    achievements: [
-      'Developed and maintained my team’s Python web services within Behsazan Mellat’s Business Intelligence department, focusing on transaction tracing and high-volume financial reporting.',
-      'Implemented graph-based transaction tracing with breadth-first search and transaction matching rules supplied by the bank.',
-      'Designed asynchronous, queue-based reporting with paginated data processing, delivery tracking and completion notifications. Refactored synchronous Python web services and introduced database connection pooling.',
-      'Proposed statistical analysis and K-means clustering to identify and rerank suspicious account activity in anti-money laundering investigations. A teammate implemented the experimental models.',
-      'Introduced Git-based version control and containerized Python services with Docker.',
-      'Worked with dedicated ETL teams and external service stakeholders to stabilize financial data integrations.',
+    introduction:
+      'I developed and maintained my team’s Python web services within Behsazan Mellat’s Business Intelligence department, focusing on transaction tracing and high-volume financial reporting.',
+    sections: [
+      {
+        title: 'Banking Services',
+        bullets: [
+          'Designed asynchronous, queue-based reporting with paginated data processing, delivery tracking and completion notifications.',
+          'Refactored synchronous Python web services and introduced database connection pooling.',
+          'Introduced Git-based version control and containerized Python services with Docker.',
+          'Worked with dedicated ETL teams and external service stakeholders to stabilize financial data integrations.',
+        ],
+      },
+      {
+        title: 'Transaction Analytics',
+        bullets: [
+          'Implemented graph-based transaction tracing with breadth-first search and transaction matching rules supplied by the bank.',
+          'Proposed statistical analysis and K-means clustering to identify and rerank suspicious account activity in anti-money laundering investigations. A teammate implemented the experimental models.',
+        ],
+      },
     ],
     stack: [
       'python',
@@ -131,12 +161,24 @@ export const jobs = [
     title: 'Machine Learning Engineer, Quantitative Finance',
     location: 'Tehran, Iran',
     employmentType: 'Part-time',
-    achievements: [
-      'Designed and developed FinTorch, a modular Python framework for financial machine learning and quantitative research, with interchangeable feature sets, labels, models, trading strategies and evaluation methods.',
-      'Developed PyTorch models using recurrent neural networks, LSTMs and Transformers for financial time-series forecasting.',
-      'Implemented vectorized backtesting and trading simulation. Evaluated predictions using precision, recall, F1 and ROC-AUC, and strategies using Sharpe ratio, Sortino ratio, profit factor and maximum drawdown.',
-      'Contributed backend functionality to an internal research platform for comparing predictions and trading strategies.',
-      'Supported distributed research workloads across four cloud servers and two local systems.',
+    introduction:
+      'I designed and developed FinTorch, a modular Python framework for financial machine learning and quantitative research, with interchangeable feature sets, labels, models, trading strategies and evaluation methods.',
+    sections: [
+      {
+        title: 'Machine Learning',
+        bullets: [
+          'Developed PyTorch models using recurrent neural networks, LSTMs and Transformers for financial time-series forecasting.',
+          'Evaluated predictions using precision, recall, F1 and ROC-AUC.',
+          'Supported distributed research workloads across four cloud servers and two local systems.',
+        ],
+      },
+      {
+        title: 'Quantitative Finance',
+        bullets: [
+          'Implemented vectorized backtesting and trading simulation. Evaluated strategies using the Sharpe ratio, Sortino ratio, profit factor and maximum drawdown.',
+          'Contributed backend functionality to an internal research platform for comparing predictions and trading strategies.',
+        ],
+      },
     ],
     stack: [
       'python',

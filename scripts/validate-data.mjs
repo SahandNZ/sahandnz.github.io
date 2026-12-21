@@ -118,11 +118,18 @@ for (const job of jobs) {
       job.title &&
       job.date &&
       job.location &&
-      (job.achievements?.length ||
-        (job.achievementGroups?.every(
-          ({ title, items }) => title && items.length,
-        ) &&
-          job.achievementGroups.length)) &&
+      job.introduction?.trim() &&
+      job.sections?.length >= 2 &&
+      job.sections.every(
+        ({ title, bullets }) =>
+          title.trim() &&
+          bullets.length &&
+          bullets.every((bullet) =>
+            typeof bullet === 'string'
+              ? bullet.trim()
+              : bullet.some(({ text }) => text.trim()),
+          ),
+      ) &&
       job.stack.length,
   )
   if (job.website) assertUrl(job.website)

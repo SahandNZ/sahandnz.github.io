@@ -67,23 +67,22 @@ function ExperienceEntry({ job }) {
   )
 }
 
-function ExperienceContent({ job: { summary, achievements, achievementGroups } }) {
+function ExperienceContent({ job: { introduction, sections } }) {
   return (
     <>
-      {summary && <p className="employment-summary">{summary}</p>}
-      {achievements && <AchievementList items={achievements} />}
-      {achievementGroups?.map((group) => (
+      <p className="employment-summary">{introduction}</p>
+      {sections.map((group) => (
         <ExperienceSubsection key={group.title} section={group} />
       ))}
     </>
   )
 }
 
-function ExperienceSubsection({ section: { title, items } }) {
+function ExperienceSubsection({ section: { title, bullets } }) {
   return (
     <div className="achievement-group">
       <h4>{title}</h4>
-      <AchievementList items={items} />
+      <AchievementList items={bullets} />
     </div>
   )
 }
