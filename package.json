@@ -10,8 +10,9 @@
     "test:regression": "node scripts/regression.mjs",
     "test:data": "node --experimental-default-type=module scripts/validate-data.mjs",
     "test:interaction": "node scripts/interactions.mjs",
-    "test": "npm run test:icons && npm run test:data",
-    "check:format": "prettier --single-quote --no-semi --check app scripts README.md docs"
+    "test": "npm run test:icons && npm run test:data && npm run test:content",
+    "check:format": "prettier --single-quote --no-semi --check app scripts README.md docs",
+    "test:content": "node scripts/validate-content.mjs"
   },
   "keywords": [],
   "author": "",
