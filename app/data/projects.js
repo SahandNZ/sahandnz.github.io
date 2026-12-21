@@ -69,8 +69,8 @@ export const eosensing = [
       'Transformed an existing wildfire simulation engine into an asynchronous web service with API key management, interactive dashboards and animated fire spread visualization.',
     technical: {
       contribution:
-        'Built the application platform using Python, Flask and Celery for background jobs, and Next.js and React for the visualization. The research team developed the scientific simulation engine.',
-      tags: ['python', 'flask', 'celery', 'nextdotjs', 'react'],
+        'Built the Python and FastAPI backend with Celery for background jobs, and used Next.js and React for visualization. The research team developed the scientific simulation engine.',
+      tags: ['python', 'fastapi', 'celery', 'nextdotjs', 'react', 'nodedotjs'],
     },
   },
   {
@@ -83,9 +83,10 @@ export const eosensing = [
       'Built the backend and web interfaces for a Canadian wildlife collision warning application, including geospatial risk maps, administrative dashboards and Firebase notifications.',
     technical: {
       contribution:
-        'Used Flask and Celery for backend workflows, PostgreSQL, PostGIS and Redis for data services, and OpenStreetMap for the web maps.',
+        'Used Python and FastAPI for the backend, Celery for background workflows, PostgreSQL, PostGIS and Redis for data services, and OpenStreetMap for the web maps.',
       tags: [
-        'flask',
+        'python',
+        'fastapi',
         'celery',
         'postgresql',
         'postgis',
@@ -95,6 +96,7 @@ export const eosensing = [
         'nextdotjs',
         'react',
         'vite',
+        'nodedotjs',
       ],
     },
   },
@@ -108,8 +110,8 @@ export const eosensing = [
       'Refactored an interactive GIS editor and developed MCP-based tools that allow AI agents to manage map layers, perform spatial queries and display changes in real time.',
     technical: {
       contribution:
-        'Built Node.js GIS tools for agent function calling, connected them to the client-side map editor with real-time updates and persisted conversations in PostgreSQL.',
-      tags: ['mcp', 'nodedotjs', 'gis', 'postgresql'],
+        'Built the Python and FastAPI backend and developed Node.js GIS tools for agent function calling, connected them to the client-side map editor with real-time updates and persisted conversations in PostgreSQL.',
+      tags: ['python', 'fastapi', 'mcp', 'nodedotjs', 'gis', 'postgresql'],
     },
   },
 ]

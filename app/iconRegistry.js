@@ -23,6 +23,8 @@ const canonicalIcons = {
   Location: 'map-pin',
   Coursera: 'coursera',
   'AI & Machine Learning': 'brain-circuit',
+  'AI Engineering': 'brain-circuit',
+  'JavaScript Runtime & Tooling': 'terminal',
   'NLP & Agentic Systems': 'messages-square',
   'Databases & Data Infrastructure': 'database',
   'Cloud Platforms': 'cloud',
@@ -54,6 +56,7 @@ const canonicalIcons = {
 }
 
 const aliases = {
+  'Anthropic Claude API': 'Claude API',
   'GitLab CI/CD': 'GitLab CI',
   'C# (earlier experience)': 'C#',
   'Time Series Forecasting': 'Time-Series Forecasting',

@@ -16,6 +16,10 @@ export const skills = [
     ],
   },
   {
+    label: 'JavaScript Runtime & Tooling',
+    items: ['nodedotjs'],
+  },
+  {
     label: 'AI & Machine Learning',
     items: [
       'pytorch',
@@ -28,12 +32,14 @@ export const skills = [
     ],
   },
   {
+    label: 'AI Engineering',
+    items: ['openai-api', { id: 'claude-api', label: 'Anthropic Claude API' }],
+  },
+  {
     label: 'NLP & Agentic Systems',
     items: [
       'natural-language-processing',
       'llms',
-      'openai-api',
-      'claude-api',
       'prompt-engineering',
       'embeddings',
       'word2vec',
