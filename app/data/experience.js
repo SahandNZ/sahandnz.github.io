@@ -123,7 +123,7 @@ export const jobs = [
     location: 'Tehran, Iran',
     employmentType: 'Full-time',
     achievements: [
-      'Took responsibility for Python services in the Business Intelligence department, supporting high-volume banking operations.',
+      'Developed and maintained my team’s Python web services within Behsazan Mellat’s Business Intelligence department, focusing on transaction tracing and high-volume financial reporting.',
       'Implemented graph-based transaction tracing with breadth-first search and transaction matching rules supplied by the bank.',
       'Designed asynchronous, queue-based reporting with paginated data processing, delivery tracking and completion notifications. Refactored synchronous Python web services and introduced database connection pooling.',
       'Proposed statistical analysis and K-means clustering to identify and rerank suspicious account activity in anti-money laundering investigations. A teammate implemented the experimental models.',
