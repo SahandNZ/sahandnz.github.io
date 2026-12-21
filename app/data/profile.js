@@ -2,14 +2,14 @@ import { base } from '../assets.js'
 
 export const stats = [
   {
-    value: '300',
-    unit: '+',
-    label: 'Production services managed',
+    value: '6',
+    unit: '',
+    label: 'Kubernetes nodes at ChatYar',
   },
   {
-    value: '<15',
+    value: '1–2',
     unit: ' min',
-    label: 'Deployment time at ChatYar',
+    label: 'Cached build time at ChatYar',
   },
   {
     value: '40',
