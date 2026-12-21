@@ -110,10 +110,6 @@ export const technologies = {
     name: 'CI/CD',
     icon: 'infinity',
   },
-  'claude-and-chatgpt-plugins': {
-    name: 'Claude and ChatGPT plugins',
-    icon: 'plug',
-  },
   'claude-api': {
     name: 'Claude API',
     icon: 'anthropic',

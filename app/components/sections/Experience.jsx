@@ -27,6 +27,7 @@ function ExperienceEntry({ job }) {
     location,
     employmentType,
     arrangement,
+    summary,
     achievements,
     achievementGroups,
     stack,
@@ -63,6 +64,7 @@ function ExperienceEntry({ job }) {
         <p className="employment-context">
           {[employmentType, arrangement, location].filter(Boolean).join(' · ')}
         </p>
+        {summary && <p className="employment-summary">{summary}</p>}
         {achievements && <AchievementList items={achievements} />}
         {achievementGroups?.map((group) => (
           <div className="achievement-group" key={group.title}>

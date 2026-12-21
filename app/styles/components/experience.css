@@ -7,12 +7,15 @@
   font-size: 13px;
   color: var(--muted);
 }
+#experience .employment-summary,
 #experience .achievements {
   margin: 0;
-  padding-left: 18px;
-  list-style: disc;
   font-size: 15px;
   line-height: 1.65;
+}
+#experience .achievements {
+  padding-left: 18px;
+  list-style: disc;
 }
 #experience .achievements li {
   display: list-item;
@@ -33,6 +36,7 @@
   #experience .achievement-group h4 {
     font-size: 9pt;
   }
+  #experience .employment-summary,
   #experience .achievements {
     font-size: 9pt;
     line-height: 1.4;
