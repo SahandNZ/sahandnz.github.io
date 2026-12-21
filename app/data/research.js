@@ -10,8 +10,19 @@ const researchEntries = [
     url: 'https://github.com/SahandNZ/fintorch',
     cta: 'View Repository',
     description:
-      'FinTorch began in 2020 as an algorithmic trading system written in C#. Development expanded to Python later that year and evolved into a modular Python package in 2023 for quantitative research, financial machine learning, backtesting and market simulation.',
-    tags: ['python', 'pytorch', 'numpy', 'pandas', 'quantitative-finance'],
+      'FinTorch began as a C# algorithmic trading system in 2020 and evolved into a modular Python package in 2023. It connects financial time-series forecasting, configurable feature and labeling pipelines, trading strategies and vectorized backtesting within a unified research framework.',
+    contribution:
+      'Building on independently developed tools, the framework was used during FinBright for configurable ML and deep learning models, prediction-driven market simulation and separate evaluations of predictive and financial strategy performance.',
+    tags: [
+      'python',
+      'pytorch',
+      'numpy',
+      { id: 'pandas', label: 'pandas' },
+      'deep-learning',
+      { id: 'time-series-forecasting', label: 'Time Series Forecasting' },
+      'quantitative-finance',
+      'vectorized-backtesting',
+    ],
     id: 'fintorch',
   },
   {
