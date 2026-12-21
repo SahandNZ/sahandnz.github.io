@@ -87,6 +87,10 @@ export const technologies = {
     name: 'CSV',
     icon: 'file-code',
   },
+  'deep-learning': {
+    name: 'Deep Learning',
+    icon: 'network',
+  },
   django: {
     name: 'Django',
     icon: 'django',
@@ -228,9 +232,17 @@ export const technologies = {
     name: 'Longhorn',
     icon: 'longhorn',
   },
+  lstm: {
+    name: 'LSTM',
+    icon: 'brain',
+  },
   'machine-learning': {
     name: 'Machine Learning',
     icon: 'brain-circuit',
+  },
+  'market-simulation': {
+    name: 'Market Simulation',
+    icon: 'activity',
   },
   'microsoft-azure': {
     name: 'Microsoft Azure',
@@ -316,6 +328,10 @@ export const technologies = {
     name: 'React',
     icon: 'react',
   },
+  'recurrent-neural-networks': {
+    name: 'Recurrent Neural Networks',
+    icon: 'repeat',
+  },
   redis: {
     name: 'Redis',
     icon: 'redis',
@@ -355,6 +371,10 @@ export const technologies = {
   traefik: {
     name: 'Traefik',
     icon: 'traefik',
+  },
+  transformers: {
+    name: 'Transformers',
+    icon: 'layers',
   },
   typescript: {
     name: 'TypeScript',

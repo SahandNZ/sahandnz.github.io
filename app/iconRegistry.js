@@ -55,6 +55,7 @@ const canonicalIcons = {
 
 const aliases = {
   'C# (earlier experience)': 'C#',
+  'Time Series Forecasting': 'Time-Series Forecasting',
   GCP: 'Google Cloud Platform',
   'Google Cloud': 'Google Cloud Platform',
   Azure: 'Microsoft Azure',
