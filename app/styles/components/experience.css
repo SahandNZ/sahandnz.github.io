@@ -11,7 +11,7 @@
 #experience .achievements {
   margin: 0;
   font-size: 15px;
-  line-height: 1.65;
+  line-height: 1.6;
 }
 #experience .achievements {
   padding-left: 18px;
@@ -19,18 +19,33 @@
 }
 #experience .achievements li {
   display: list-item;
-  margin: 7px 0;
+  margin: 0;
   color: var(--muted);
+}
+#experience .achievements li + li {
+  margin-top: 3px;
 }
 #experience .achievements strong {
   font-weight: 650;
   color: var(--ink);
 }
-#experience .achievement-group + .achievement-group {
-  margin-top: 14px;
+#experience .achievement-group {
+  margin-top: 18px;
 }
 #experience .achievement-group h4 {
-  font-size: inherit;
+  margin: 0 0 5px;
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.4;
+  color: var(--ink);
+}
+@media screen and (max-width: 768px) {
+  #experience .achievement-group {
+    margin-top: 16px;
+  }
+  #experience .achievement-group h4 {
+    margin-bottom: 4px;
+  }
 }
 @media print {
   #experience .achievement-group h4 {
