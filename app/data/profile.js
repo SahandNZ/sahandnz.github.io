@@ -7,7 +7,7 @@ export const stats = [
     label: 'Kubernetes nodes at ChatYar',
   },
   {
-    value: '1–2',
+    value: '1 to 2',
     unit: ' min',
     label: 'Cached build time at ChatYar',
   },

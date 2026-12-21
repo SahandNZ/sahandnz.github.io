@@ -1,6 +1,6 @@
 export const jobs = [
   {
-    date: 'Sep 2026 – Dec 2026',
+    date: 'Sep 2026 to Dec 2026',
     company: 'EOSensing',
     showLogo: false,
     website: 'https://eosensing.com/',
@@ -40,7 +40,7 @@ export const jobs = [
     id: 'eosensing',
   },
   {
-    date: 'Mar 2024 – Aug 2026',
+    date: 'Mar 2024 to Aug 2026',
     company: 'ChatYar',
     website: 'https://chatyar.ir',
     companyDescription:
@@ -54,7 +54,7 @@ export const jobs = [
         items: [
           'Cut infrastructure spending by about 50% by moving workloads from rented VPS instances to two dedicated VMware ESXi servers.',
           'Built a highly available six-node Kubernetes cluster with kubeadm, Flannel and Longhorn, and routed traffic with HAProxy and Traefik.',
-          'Replaced manual releases with GitLab CI/CD, Helm and Argo CD across isolated development, staging and production environments. Simplified Dockerfiles and enabled caching so builds with a warm cache could finish in 1–2 minutes.',
+          'Replaced manual releases with GitLab CI/CD, Helm and Argo CD across isolated development, staging and production environments. Simplified Dockerfiles and enabled caching so builds with a warm cache could finish in 1 to 2 minutes.',
           'Managed PostgreSQL high availability with Pgpool, daily off-cluster backups and disaster recovery.',
           'Designed the initial service architecture for ChatYar’s RAG-based customer support platform and advised the backend team as it evolved.',
         ],
@@ -89,7 +89,7 @@ export const jobs = [
     id: 'chatyar',
   },
   {
-    date: 'Sep 2023 – Mar 2024',
+    date: 'Sep 2023 to Mar 2024',
     company: 'Behsazan Mellat',
     companyDescription: 'Banking technology provider for Bank Mellat',
     title: 'Data Scientist',
@@ -124,7 +124,7 @@ export const jobs = [
     id: 'behsazan-mellat',
   },
   {
-    date: 'Jan 2021 – Sep 2023',
+    date: 'Jan 2021 to Sep 2023',
     company: 'FinBright',
     companyDescription:
       'Fintech startup developing quantitative trading systems.',
