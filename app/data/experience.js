@@ -118,71 +118,35 @@ export const jobs = [
   {
     date: 'Sep 2023 – Mar 2024',
     company: 'Behsazan Mellat',
-    companyDescription: 'Core banking technology provider for Bank Mellat.',
-    title: 'DevOps & Backend Engineer',
+    companyDescription: 'Banking technology provider for Bank Mellat',
+    title: 'Data Scientist',
     location: 'Tehran, Iran',
     employmentType: 'Full-time',
     achievements: [
-      'Designed and implemented machine learning models for fraud detection using financial transaction data.',
-      'Developed Python and FastAPI backend services for banking transaction processing.',
-      [
-        {
-          text: 'Built CI/CD pipelines with automated health checks and rollbacks, reducing deployment downtime to ',
-        },
-        {
-          text: 'near zero',
-          emphasis: true,
-        },
-        {
-          text: '.',
-        },
-      ],
-      'Operated production services and Business Intelligence team servers, automating delivery with Docker, GitLab CI and GitLab Runner.',
-      [
-        {
-          text: 'Optimized Dockerfiles and container builds, reducing image sizes by ',
-        },
-        {
-          text: 'approximately 50%',
-          emphasis: true,
-        },
-        {
-          text: '.',
-        },
-      ],
-      [
-        {
-          text: 'Converted ',
-        },
-        {
-          text: 'nearly 100 critical financial API endpoints',
-          emphasis: true,
-        },
-        {
-          text: ' to asynchronous execution, increasing throughput by ',
-        },
-        {
-          text: 'at least 40%',
-          emphasis: true,
-        },
-        {
-          text: ' on the same hardware.',
-        },
-      ],
+      'Took responsibility for Python services in the Business Intelligence department, supporting high-volume banking operations.',
+      'Implemented graph-based transaction tracing with breadth-first search and transaction matching rules supplied by the bank.',
+      'Designed asynchronous, queue-based reporting with paginated data processing, delivery tracking and completion notifications. Refactored synchronous Python web services and introduced database connection pooling.',
+      'Proposed statistical analysis and K-means clustering to identify and rerank suspicious account activity in anti-money laundering investigations. A teammate implemented the experimental models.',
+      'Introduced Git-based version control and containerized Python services with Docker.',
+      'Worked with dedicated ETL teams and external service stakeholders to stabilize financial data integrations.',
     ],
     stack: [
       'python',
-      'fastapi',
-      'machine-learning',
-      'fraud-detection',
-      'financial-data-processing',
       'asynchronous-programming',
       'rest-apis',
-      'postgresql',
-      'gitlab-ci',
-      'gitlab-runner',
+      'graph-algorithms',
+      'bfs',
+      'transaction-tracing',
+      'anomaly-detection',
+      'k-means',
+      'statistical-analysis',
+      'anti-money-laundering',
+      'data-warehousing',
+      'sql',
+      'database-connection-pooling',
       'docker',
-      'ci-cd',
+      'git',
+      'linux',
     ],
     id: 'behsazan-mellat',
   },

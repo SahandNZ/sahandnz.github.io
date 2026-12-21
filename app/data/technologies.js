@@ -1,4 +1,44 @@
 export const technologies = {
+  'database-connection-pooling': {
+    name: 'Database Connection Pooling',
+    icon: 'layers',
+  },
+  sql: {
+    name: 'SQL',
+    icon: 'file-code',
+  },
+  'data-warehousing': {
+    name: 'Data Warehousing',
+    icon: 'database',
+  },
+  'anti-money-laundering': {
+    name: 'Anti-Money Laundering',
+    icon: 'shield-check',
+  },
+  'statistical-analysis': {
+    name: 'Statistical Analysis',
+    icon: 'chart-no-axes-combined',
+  },
+  'k-means': {
+    name: 'K-Means',
+    icon: 'network',
+  },
+  'anomaly-detection': {
+    name: 'Anomaly Detection',
+    icon: 'scan-search',
+  },
+  'transaction-tracing': {
+    name: 'Transaction Tracing',
+    icon: 'route',
+  },
+  bfs: {
+    name: 'BFS',
+    icon: 'list-todo',
+  },
+  'graph-algorithms': {
+    name: 'Graph Algorithms',
+    icon: 'network',
+  },
   'ai-agents': {
     name: 'AI Agents',
     icon: 'bot',
