@@ -14,7 +14,7 @@ export const jobs = [
     summary:
       'Worked with a research team to turn geospatial prototypes into deployed web applications, leading software implementation across Python and FastAPI backends, interactive interfaces and infrastructure.',
     achievements: [
-      'Refactored an existing GIS editor and exposed geospatial operations to AI agents through an MCP server.',
+      'Refactored the MapCanva GIS editor and integrated the OpenAI and Anthropic Claude APIs directly for conversational workflows. Exposed GIS tools through a Model Context Protocol (MCP) server for structured tool calling by compatible agents.',
       'Integrated the research team’s wildfire simulation engine into asynchronous Python web services using FastAPI and Celery.',
       'Developed geospatial backend services, interactive dashboards and administrative interfaces using PostgreSQL and PostGIS.',
       'Implemented real-time communication using WebSockets and Server-Sent Events.',
@@ -26,7 +26,10 @@ export const jobs = [
       'celery',
       'postgresql',
       'postgis',
+      'openai-api',
+      { id: 'claude-api', label: 'Anthropic Claude API' },
       'mcp',
+      'tool-calling',
       'react',
       'websocket',
       'docker-compose',

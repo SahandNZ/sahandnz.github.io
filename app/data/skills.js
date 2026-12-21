@@ -33,7 +33,12 @@ export const skills = [
   },
   {
     label: 'AI Engineering',
-    items: ['openai-api', { id: 'claude-api', label: 'Anthropic Claude API' }],
+    items: [
+      'openai-api',
+      { id: 'claude-api', label: 'Anthropic Claude API' },
+      'mcp',
+      'tool-calling',
+    ],
   },
   {
     label: 'NLP & Agentic Systems',

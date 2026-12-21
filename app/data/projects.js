@@ -107,11 +107,21 @@ export const eosensing = [
     slug: 'mapcanva',
     subtitle: 'AI-Powered GIS Editor',
     description:
-      'Refactored an interactive GIS editor and developed MCP-based tools that allow AI agents to manage map layers, perform spatial queries and display changes in real time.',
+      'Developed conversational GIS workflows using OpenAI and Anthropic Claude APIs, with an MCP server exposing geospatial tools for layer management, spatial queries, and real-time map editing.',
     technical: {
       contribution:
-        'Built the Python and FastAPI backend and developed Node.js GIS tools for agent function calling, connected them to the client-side map editor with real-time updates and persisted conversations in PostgreSQL.',
-      tags: ['python', 'fastapi', 'mcp', 'nodedotjs', 'gis', 'postgresql'],
+        'Built the Python and FastAPI backend for direct model API calls and persisted conversations in PostgreSQL. Developed Node.js GIS tooling for structured tool calling through MCP and linked it to the refactored map editor.',
+      tags: [
+        'python',
+        'fastapi',
+        'openai-api',
+        { id: 'claude-api', label: 'Anthropic Claude API' },
+        'mcp',
+        'tool-calling',
+        'nodedotjs',
+        'gis',
+        'postgresql',
+      ],
     },
   },
 ]
