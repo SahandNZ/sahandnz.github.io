@@ -83,8 +83,8 @@ relativeOrder(research, [
   'geomind',
   'gemini',
   'crypto-news-price-momentum-dataset',
-  'fintorch',
   'pyccx',
+  'fintorch',
 ])
 relativeOrder(references, [
   'masoud-mahdianpari',

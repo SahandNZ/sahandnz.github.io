@@ -3,14 +3,14 @@ const researchEntries = [
   // after ownership and redistribution permissions have been resolved.
   {
     title: 'FinTorch',
-    startYear: 2022,
+    startYear: 2020,
     category: 'Python Package',
     platform: 'GitHub',
     publisher: 'SahandNZ/fintorch',
     url: 'https://github.com/SahandNZ/fintorch',
     cta: 'View Repository',
     description:
-      'A Python framework for financial machine learning, market data processing, and quantitative strategy backtesting.',
+      'FinTorch began in 2020 as an algorithmic trading system written in C#. Development expanded to Python later that year and evolved into a modular Python package in 2023 for quantitative research, financial machine learning, backtesting and market simulation.',
     tags: ['python', 'pytorch', 'numpy', 'pandas', 'quantitative-finance'],
     id: 'fintorch',
   },
