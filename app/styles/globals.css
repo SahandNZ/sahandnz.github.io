@@ -41,7 +41,7 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: var(--icon-gap);
   color: inherit;
   text-decoration: none;
   font: var(--font-weight-semibold) var(--font-size-secondary) var(--body);
@@ -85,7 +85,7 @@ h4 {
 }
 .bar {
   height: var(--header-height);
-  gap: 16px;
+  gap: var(--space-4);
 }
 .logo {
   font: 750 17px var(--display);
