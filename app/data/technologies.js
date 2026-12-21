@@ -1,5 +1,6 @@
 export const technologies = {
-  mcp: { name: 'MCP', icon: 'plug' },
+  mcp: { name: 'Model Context Protocol (MCP)', icon: 'plug' },
+  'tool-calling': { name: 'Tool Calling', icon: 'workflow' },
   openstreetmap: { name: 'OpenStreetMap', icon: 'openstreetmap' },
   vite: { name: 'Vite', icon: 'vite' },
   firebase: { name: 'Firebase', icon: 'firebase' },
