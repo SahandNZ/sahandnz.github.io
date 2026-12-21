@@ -44,14 +44,15 @@ function ReferenceCard({ reference }) {
             {reference.academic.title}
           </ReferenceDetail>
         )}
+        <ReferenceDetail icon="Location">{reference.location}</ReferenceDetail>
       </div>
-      <ReferenceDetail icon="Location">{reference.location}</ReferenceDetail>
       <ReferenceFooter name={reference.name} links={reference.links} />
     </Card>
   )
 }
 
 function ReferenceDetail({ icon, children }) {
+  if (!children) return null
   return (
     <div className="reference-row">
       <IconText icon={icon} size={16}>
@@ -65,7 +66,7 @@ function ReferenceFooter({ name, links = {} }) {
   const availableLinks = referenceLinkTypes.filter(({ key }) => links[key])
   if (availableLinks.length === 0) return null
   return (
-    <div className="reference-footer reference-links">
+    <div className="reference-links">
       {availableLinks.map((type) => (
         <ReferenceLink
           key={type.key}
