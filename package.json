@@ -12,7 +12,8 @@
     "test:interaction": "node scripts/interactions.mjs",
     "test": "npm run test:icons && npm run test:data && npm run test:content",
     "check:format": "prettier --single-quote --no-semi --check app scripts README.md docs",
-    "test:content": "node scripts/validate-content.mjs"
+    "test:content": "node scripts/validate-content.mjs",
+    "test:spacing": "node scripts/spacing.mjs"
   },
   "keywords": [],
   "author": "",
