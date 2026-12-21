@@ -1,4 +1,11 @@
 export const technologies = {
+  mcp: { name: 'MCP', icon: 'plug' },
+  openstreetmap: { name: 'OpenStreetMap', icon: 'openstreetmap' },
+  vite: { name: 'Vite', icon: 'vite' },
+  firebase: { name: 'Firebase', icon: 'firebase' },
+  nextdotjs: { name: 'Next.js', icon: 'nextdotjs' },
+  nodedotjs: { name: 'Node.js', icon: 'nodedotjs' },
+  flask: { name: 'Flask', icon: 'flask' },
   ollama: { name: 'Ollama', icon: 'brain' },
   'sentence-transformers': { name: 'Sentence Transformers', icon: 'layers' },
   pgpool: { name: 'Pgpool', icon: 'database' },
