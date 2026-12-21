@@ -23,3 +23,5 @@ Keep SVG view boxes intact. For raster-only sources, use a small lossless WebP w
 - Python persistence modules use Lucide conceptual marks: binary for pickle serialization and archive for shelve storage.
 
 - Oracle Database uses the monochrome Simple Icons Oracle mark. IBM Db2 uses the existing neutral Lucide database pictogram.
+
+- C# uses the [Devicon monochrome C# mark](https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-plain.svg) with currentColor and the original view box. The MIT license is included.

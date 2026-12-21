@@ -43,6 +43,10 @@ export const technologies = {
     name: 'CDN',
     icon: 'network',
   },
+  csharp: {
+    name: 'C#',
+    icon: 'csharp',
+  },
   celery: {
     name: 'Celery',
     icon: 'celery',

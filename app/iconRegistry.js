@@ -54,6 +54,7 @@ const canonicalIcons = {
 }
 
 const aliases = {
+  'C# (earlier experience)': 'C#',
   GCP: 'Google Cloud Platform',
   'Google Cloud': 'Google Cloud Platform',
   Azure: 'Microsoft Azure',
