@@ -27,7 +27,7 @@ li {
 }
 .card h4 {
   justify-content: start;
-  gap: clamp(5px, 0.7vw, 9px);
+  gap: var(--icon-gap);
 }
 .card h4 > svg:last-child {
   flex: none;

@@ -342,7 +342,11 @@ ul {
   border-radius: var(--radius);
 }
 .card {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 0;
   overflow: hidden;
 }
 .card:is(:hover, :focus-visible) {
@@ -353,6 +357,9 @@ ul {
   border-bottom: var(--line);
 }
 .card > div {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
   padding: clamp(16px, 1.7vw, 24px);
 }
 h4 {

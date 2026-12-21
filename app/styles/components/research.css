@@ -27,7 +27,7 @@
 .research-card .kind {
   display: flex;
   align-items: center;
-  gap: 7px;
+  gap: var(--icon-gap);
   color: var(--muted);
   font: 500 12px var(--body);
 }
