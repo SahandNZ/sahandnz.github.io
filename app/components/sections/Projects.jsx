@@ -8,7 +8,7 @@ import { DateRange } from '../ui/Metadata'
 import InterfaceIcon from '../ui/InterfaceIcon'
 import Section from '../layout/Section'
 
-function ProjectCard({ name, domain, slug, description, technical }) {
+function ProjectCard({ name, domain, slug, subtitle, description, technical }) {
   return (
     <Card className="card" href={'https://' + domain}>
       <ProjectMedia name={name} slug={slug} />
@@ -18,6 +18,11 @@ function ProjectCard({ name, domain, slug, description, technical }) {
           {name}
           <InterfaceIcon name="external" />
         </h4>
+        {subtitle && (
+          <p>
+            <strong>{subtitle}</strong>
+          </p>
+        )}
         <p>{description}</p>
         {technical && <ProjectTechnicalDetails technical={technical} />}
       </div>

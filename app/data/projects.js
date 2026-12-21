@@ -64,12 +64,13 @@ export const eosensing = [
     name: 'WildfirePath',
     domain: 'wildfirepath.com',
     slug: 'wildfirepath',
+    subtitle: 'Wildfire Simulation Platform',
     description:
-      'Simulate wildfire spread and retrieve burn probabilities and fire perimeters through an API.',
+      'Transformed an existing wildfire simulation engine into an asynchronous web service with API key management, interactive dashboards and animated fire spread visualization.',
     technical: {
       contribution:
-        'Led the end-to-end software engineering of the platform, including system architecture, frontend and backend development, integration of the simulation engine, infrastructure and deployment. The underlying scientific wildfire simulation engine was developed separately.',
-      tags: ['react', 'rest-apis', 'gis', 'geojson', 'geotiff', 'csv'],
+        'Built the application platform using Python, Flask and Celery for background jobs, and Next.js and React for the visualization. The research team developed the scientific simulation engine.',
+      tags: ['python', 'flask', 'celery', 'nextdotjs', 'react'],
     },
   },
   {
@@ -77,20 +78,23 @@ export const eosensing = [
     name: 'EyeShine Alert',
     domain: 'eyeshinealert.com',
     slug: 'eyeshine-alert',
+    subtitle: 'Wildlife Collision Warning Platform',
     description:
-      'Warn drivers about wildlife ahead using collision hotspots and live driver reports.',
+      'Built the backend and web interfaces for a Canadian wildlife collision warning application, including geospatial risk maps, administrative dashboards and Firebase notifications.',
     technical: {
       contribution:
-        'Built the backend, background processing, monitoring dashboard, admin panel and typed API client, integrating geospatial data storage.',
+        'Used Flask and Celery for backend workflows, PostgreSQL, PostGIS and Redis for data services, and OpenStreetMap for the web maps.',
       tags: [
-        'python',
-        'fastapi',
+        'flask',
         'celery',
         'postgresql',
         'postgis',
         'redis',
-        'minio',
-        'typescript',
+        'firebase',
+        'openstreetmap',
+        'nextdotjs',
+        'react',
+        'vite',
       ],
     },
   },
@@ -99,20 +103,13 @@ export const eosensing = [
     name: 'MapCanva',
     domain: 'mapcanva.com',
     slug: 'mapcanva',
+    subtitle: 'AI-Powered GIS Editor',
     description:
-      'An AI-powered mapping platform for discovering geospatial data, performing GIS analysis and designing maps through conversational interactions.',
+      'Refactored an interactive GIS editor and developed MCP-based tools that allow AI agents to manage map layers, perform spatial queries and display changes in real time.',
     technical: {
       contribution:
-        'Developed a substantial portion of the application, including FastAPI backend services, a React and TypeScript dashboard, interactive map editor, admin panel, Claude and ChatGPT plugins, and deployment.',
-      tags: [
-        'python',
-        'fastapi',
-        'react',
-        'typescript',
-        'docker-compose',
-        'gis',
-        'applied-ai',
-      ],
+        'Built Node.js GIS tools for agent function calling, connected them to the client-side map editor with real-time updates and persisted conversations in PostgreSQL.',
+      tags: ['mcp', 'nodedotjs', 'gis', 'postgresql'],
     },
   },
 ]
