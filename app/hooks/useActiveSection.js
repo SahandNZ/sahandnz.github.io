@@ -27,6 +27,14 @@ export default function useActiveSection() {
     function schedule() {
       frame ??= requestAnimationFrame(update)
     }
+    const headerObserver = new ResizeObserver(() => {
+      document.documentElement.style.setProperty(
+        '--offset',
+        header.offsetHeight + 'px',
+      )
+      schedule()
+    })
+    headerObserver.observe(header)
     update()
     window.addEventListener('scroll', schedule, { passive: true })
     window.addEventListener('resize', schedule)
@@ -42,6 +50,8 @@ export default function useActiveSection() {
 
     return () => {
       cancelAnimationFrame(frame)
+      headerObserver.disconnect()
+      document.documentElement.style.removeProperty('--offset')
       observer.disconnect()
       window.removeEventListener('scroll', schedule)
       window.removeEventListener('resize', schedule)
