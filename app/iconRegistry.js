@@ -54,6 +54,7 @@ const canonicalIcons = {
 }
 
 const aliases = {
+  'GitLab CI/CD': 'GitLab CI',
   'C# (earlier experience)': 'C#',
   'Time Series Forecasting': 'Time-Series Forecasting',
   GCP: 'Google Cloud Platform',

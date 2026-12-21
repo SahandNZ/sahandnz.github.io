@@ -38,80 +38,46 @@ export const jobs = [
     website: 'https://chatyar.ir',
     companyDescription:
       'Enterprise conversational AI and intelligent automation platform.',
-    title: 'DevOps & Platform Engineer',
+    title: 'DevOps Engineer',
     location: 'Tehran, Iran',
     employmentType: 'Full-time',
-    achievements: [
-      'Implemented document ingestion services, embeddings, retrieval workflows and LLM integrations for chatbot, agentic AI and retrieval-augmented generation (RAG) systems.',
-      'Built FastAPI services and AI and reply workers for AI-powered customer communication, including an OpenAI-compatible proxy.',
-      'Conducted prompt engineering and question-answering experiments for the conversational assistant.',
-      'Migrated production data to a PostgreSQL cluster under business-critical deadlines.',
-      [
-        { text: 'Built and operated a ' },
-        { text: 'six-node Kubernetes cluster', emphasis: true },
-        { text: ' supporting ' },
-        { text: 'more than 300 production services', emphasis: true },
-        { text: ', with replicated services ' },
-        { text: 'at least doubling throughput', emphasis: true },
-        { text: '. Deployed and scaled AI workloads on the cluster.' },
-      ],
-      [
-        {
-          text: 'Replaced manual releases taking one to two days with CI/CD pipelines deploying in ',
-        },
-        {
-          text: 'under 15 minutes',
-          emphasis: true,
-        },
-        {
-          text: '.',
-        },
-      ],
-      'Automated Kubernetes provisioning and packaged services with Helm charts.',
-      [
-        {
-          text: 'Built and managed in-house virtualization infrastructure with VMware ESXi and consolidated servers, reducing infrastructure costs by ',
-        },
-        {
-          text: 'more than 50%',
-          emphasis: true,
-        },
-        {
-          text: '.',
-        },
-      ],
-      'Configured networking, firewall policies, routing and IPsec VPNs using pfSense.',
-      [
-        {
-          text: 'Moved content delivery to a CDN and reworked routing with Traefik, reducing page-load times by ',
-        },
-        {
-          text: 'approximately 50%',
-          emphasis: true,
-        },
-        {
-          text: '.',
-        },
-      ],
+    achievementGroups: [
+      {
+        title: 'Platform & Infrastructure',
+        items: [
+          'Cut infrastructure spending by about 50% by moving workloads from rented VPS instances to two dedicated VMware ESXi servers.',
+          'Built a highly available six-node Kubernetes cluster with kubeadm, Flannel and Longhorn, and routed traffic with HAProxy and Traefik.',
+          'Replaced manual releases with GitLab CI/CD, Helm and Argo CD across isolated development, staging and production environments. Simplified Dockerfiles and enabled caching so builds with a warm cache could finish in 1–2 minutes.',
+          'Managed PostgreSQL high availability with Pgpool, daily off-cluster backups and disaster recovery.',
+          'Designed the initial service architecture for ChatYar’s RAG-based customer support platform and advised the backend team as it evolved.',
+        ],
+      },
+      {
+        title: 'Enterprise Email Search',
+        items: [
+          'Built and operated Python and FastAPI services for email search and personalized suggestions for recipients, CC and forwarding.',
+          'Combined Elasticsearch keyword and vector search with Sentence Transformers and cross-encoder reranking. Contributed to model fine-tuning and used GPUs for training and inference.',
+        ],
+      },
     ],
     stack: [
-      'python',
-      'fastapi',
-      'rag',
-      'llms',
-      'ai-agents',
-      'embeddings',
-      'document-ingestion',
-      'prompt-engineering',
       'kubernetes',
+      { id: 'gitlab-ci', label: 'GitLab CI/CD' },
+      'argo-cd',
       'helm',
+      'vmware-esxi',
       'docker',
       'postgresql',
-      'vmware-esxi',
+      'pgpool',
+      'python',
+      'fastapi',
+      'elasticsearch',
+      'sentence-transformers',
       'pfsense',
-      'traefik',
-      'networking',
-      'ci-cd',
+      'ipsec-vpn',
+      'minio',
+      'redis',
+      'ollama',
     ],
     id: 'chatyar',
   },

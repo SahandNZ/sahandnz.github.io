@@ -118,7 +118,11 @@ for (const job of jobs) {
       job.title &&
       job.date &&
       job.location &&
-      job.achievements.length &&
+      (job.achievements?.length ||
+        (job.achievementGroups?.every(
+          ({ title, items }) => title && items.length,
+        ) &&
+          job.achievementGroups.length)) &&
       job.stack.length,
   )
   if (job.website) assertUrl(job.website)

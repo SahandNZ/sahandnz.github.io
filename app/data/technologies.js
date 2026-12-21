@@ -1,4 +1,8 @@
 export const technologies = {
+  ollama: { name: 'Ollama', icon: 'brain' },
+  'sentence-transformers': { name: 'Sentence Transformers', icon: 'layers' },
+  pgpool: { name: 'Pgpool', icon: 'database' },
+  'argo-cd': { name: 'Argo CD', icon: 'workflow' },
   'database-connection-pooling': {
     name: 'Database Connection Pooling',
     icon: 'layers',

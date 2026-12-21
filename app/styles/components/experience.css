@@ -23,7 +23,16 @@
   font-weight: 650;
   color: var(--ink);
 }
+#experience .achievement-group + .achievement-group {
+  margin-top: 14px;
+}
+#experience .achievement-group h4 {
+  font-size: inherit;
+}
 @media print {
+  #experience .achievement-group h4 {
+    font-size: 9pt;
+  }
   #experience .achievements {
     font-size: 9pt;
     line-height: 1.4;
