@@ -143,7 +143,7 @@ for (const job of jobs) {
     assert(
       position.title &&
         position.introduction?.trim() &&
-        position.sections?.length >= 2 &&
+        position.sections?.length >= 1 &&
         position.sections.every(
           ({ title, bullets }) =>
             title.trim() &&

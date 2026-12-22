@@ -118,13 +118,14 @@ function ExperienceContent({
 }
 
 function ExperienceSubsection({
-  section: { title, bullets },
+  section: { title, bullets, url },
   heading: Heading,
 }) {
   return (
     <div className="achievement-group">
       <Heading>{title}</Heading>
       <AchievementList items={bullets} />
+      {url && <ExternalLink href={url}>{url}</ExternalLink>}
     </div>
   )
 }

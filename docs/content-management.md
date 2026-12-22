@@ -20,7 +20,7 @@ Append the ID to the desired skill group's `items` array in `skills.js`. Use the
 ## Add a project or work experience
 
 - In `projects.js`, add a named record with a stable ID, name, domain, screenshot slug, description, and optional technical details. Add the record to the appropriate collection. Supply matching JPG and WebP files under `public/assets/images/projects/`.
-- In `experience.js`, add a record with a stable ID, company, role, date, context, and technology IDs. Include an `introduction` and at least two ordered `sections`, each with a `title` and a list of `bullets`. The achievement list accepts plain strings and arrays of text segments with optional `emphasis: true`. This preserves bold text without embedding HTML.
+- In `experience.js`, add a record with a stable ID, company, role, date, context, and technology IDs. Include an `introduction` and one or more ordered `sections`, each with a `title` and a list of `bullets`. The achievement list accepts plain strings and arrays of text segments with optional `emphasis: true`. This preserves bold text without embedding HTML.
 - Project collections may reference an employment record by its ID for their displayed period. This avoids dependence on the first entry of the experience array.
 
 ## Add a research entry

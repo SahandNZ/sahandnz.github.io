@@ -8,31 +8,32 @@ export const jobs = [
     companyDescription:
       'Geospatial research and environmental software solutions',
     title: 'Lead Software Engineer',
-    location: 'Trondheim, Norway',
+    location: 'Trondheim, Trøndelag, Norway',
     employmentType: 'Part-time',
     arrangement: 'Remote',
     introduction:
-      'I led software development for three geospatial research applications, from FastAPI services and real-time interfaces using WebSockets and Server-Sent Events to deployment and operations on dedicated OVH servers with Docker Compose and Traefik.',
+      'I built the Python and FastAPI backends for three geospatial applications. I led software development with a research team, turning prototypes into web applications and deploying all three on a dedicated OVH server with Docker Compose and Traefik.',
     sections: [
       {
         title: 'MapCanva',
         bullets: [
-          'Refactored the GIS editor and integrated the OpenAI and Anthropic Claude APIs directly for conversational map editing.',
-          'Built Node.js GIS tooling and exposed it through a Model Context Protocol (MCP) server so compatible agents could manage layers, run spatial queries and edit maps.',
+          'Refactored an existing GIS editor to separate the browser interface from backend logic.',
+          'Integrated the OpenAI API and Anthropic’s Claude API directly into MapCanva.',
+          'Exposed GIS tools through a Model Context Protocol (MCP) server so AI agents could add and extract map layers and run spatial queries. Users could see changes in the editor in real time.',
         ],
       },
       {
         title: 'WildfirePath',
         bullets: [
-          'Integrated the research team’s wildfire simulation engine into asynchronous Python web services using FastAPI and Celery.',
-          'Built interactive dashboards and animated fire spread visualizations with Next.js and React.',
+          'Wrapped the team’s wildfire simulation engine in a FastAPI service and ran simulations asynchronously with Celery.',
+          'Built the Next.js web interface for API key management and animated fire spread maps.',
         ],
       },
       {
         title: 'EyeShine Alert',
         bullets: [
-          'Developed geospatial services using PostgreSQL and PostGIS for a wildlife collision warning application.',
-          'Built interactive risk maps and administrative dashboards and integrated Firebase notifications.',
+          'Built the FastAPI backend, web dashboard and admin panel for a Canadian wildlife collision warning app.',
+          'Used PostGIS to map high-risk areas and Firebase to send alerts to drivers.',
         ],
       },
     ],
@@ -61,7 +62,7 @@ export const jobs = [
     website: 'https://chatyar.ir',
     companyDescription:
       'Enterprise conversational AI and intelligent automation platform.',
-    location: 'Tehran, Iran',
+    location: 'Tehran Province, Iran',
     employmentType: 'Full-time',
     arrangement: 'On-site',
     positions: [
@@ -70,30 +71,15 @@ export const jobs = [
         start: '2025-09',
         end: '2026-08',
         introduction:
-          'I managed infrastructure, deployments and disaster recovery for 300+ production services across ChatYar and related products.',
+          'I managed infrastructure, deployments and disaster recovery for 300+ production services across ChatYar and related products. I cut deployment time from 1 to 2 days to under 15 minutes and reduced infrastructure costs by about 50%.',
         sections: [
           {
-            title: 'Infrastructure and Networking',
+            title: 'Platform Engineering',
             bullets: [
-              'Cut infrastructure spending by about 50% by moving workloads from rented VPS instances to two dedicated servers running VMware ESXi. Kept some external VPS capacity.',
-              'Managed Linux systems and connected environments with pfSense, IPsec tunnels and virtual tunnel interfaces. Used a CDN for web assets.',
-              'Built a highly available six-node Kubernetes cluster with kubeadm, three control-plane nodes and three workers. Used Flannel for networking and Longhorn for persistent storage.',
-              'Balanced Kubernetes API traffic across the control plane with HAProxy and routed application traffic to Traefik ingress controllers on the workers.',
-            ],
-          },
-          {
-            title: 'Deployment Automation',
-            bullets: [
-              'Automated releases with GitLab CI/CD, Helm and Argo CD. Deployments that previously took 1 to 2 days finished in under 15 minutes.',
-              'Isolated development, staging and production environments and managed self-hosted container registries outside Kubernetes.',
-              'Simplified Dockerfiles and enabled layer caching. With a warm cache, the build stage took about 1 to 2 minutes.',
-            ],
-          },
-          {
-            title: 'Reliability and Recovery',
-            bullets: [
-              'Ran PostgreSQL and Pgpool as system services outside Kubernetes for high availability. Managed MinIO object storage and daily backups to off-cluster object storage.',
-              'Operated services with Prometheus and Grafana monitoring. Other engineers set up monitoring and logging.',
+              'Moved workloads from rented VPS instances to two dedicated servers running VMware ESXi. Connected the remaining VPS instances using pfSense and IPsec tunnels.',
+              'Built a highly available six-node Kubernetes cluster with kubeadm, Flannel and Longhorn. Used HAProxy for control-plane load balancing and Traefik for application ingress.',
+              'Replaced manual release handoffs with GitLab CI/CD, Helm and Argo CD across isolated development, staging and production environments. Simplified Dockerfiles and added layer caching so cached builds could finish in 1 to 2 minutes.',
+              'Managed PostgreSQL high availability with Pgpool outside Kubernetes, operated MinIO object storage and backed up data daily to storage outside the cluster.',
             ],
           },
         ],
@@ -120,22 +106,21 @@ export const jobs = [
         start: '2024-03',
         end: '2025-08',
         introduction:
-          'I designed the initial architecture for ChatYar’s customer support platform and built a separate enterprise email search and recommendation API.',
+          'I built AI services for customer support and enterprise email search at ChatYar.',
         sections: [
           {
-            title: 'Customer Support Platform',
+            title: 'Customer Support & RAG',
             bullets: [
-              'Defined the initial service boundaries, API gateway, service communication and deployment approach. Advised backend engineers as the team expanded the design.',
-              'The platform used retrieval-augmented generation (RAG) to answer customer questions. It ingested documents from each organization’s knowledge base, retrieved relevant passages and used an LLM to generate responses.',
+              'Designed the initial service boundaries and API gateway for ChatYar’s customer support platform. It used retrieval-augmented generation (RAG) to answer questions from each customer’s knowledge base.',
+              'Built FastAPI services for document ingestion, retrieval and LLM-generated responses.',
             ],
           },
           {
-            title: 'Enterprise NLP and Email Intelligence',
+            title: 'Enterprise NLP & Search',
             bullets: [
-              'Built and operated Python and FastAPI services and the search infrastructure for email retrieval and recommendations.',
-              'Combined Elasticsearch keyword and vector search using cosine similarity over Sentence Transformers embeddings. Reranked results with a cross-encoder and cached results in Redis.',
-              'Suggested recipients, CC addresses and forwarding targets based on past behavior and message context. Users reviewed suggestions before sending. The service did not generate email text.',
-              'Fine-tuned models with the AI team, used GPUs for training and inference, and served models with Ollama.',
+              'Built and operated Python and FastAPI services for email search and suggestions for recipients, CC and forwarding based on each user’s email history.',
+              'Combined keyword and vector search in Elasticsearch with Sentence Transformers embeddings and cross-encoder reranking. Used Redis for caching and Ollama for model serving.',
+              'Worked with the AI team on model fine-tuning and used GPUs for training and inference.',
             ],
           },
         ],
@@ -160,25 +145,26 @@ export const jobs = [
     company: 'Behsazan Mellat',
     companyDescription: 'Banking technology provider for Bank Mellat',
     title: 'Data Scientist',
-    location: 'Tehran, Iran',
+    location: 'Tehran Province, Iran',
     employmentType: 'Full-time',
+    arrangement: 'On-site',
     introduction:
-      'I developed and maintained my team’s Python web services within Behsazan Mellat’s Business Intelligence department, focusing on transaction tracing and high-volume financial reporting.',
+      'I was responsible for my team’s Python web services within Behsazan Mellat’s Business Intelligence department. My work focused on tracing transactions and delivering high-volume financial reports.',
     sections: [
       {
         title: 'Banking Services',
         bullets: [
-          'Designed asynchronous, queue-based reporting with paginated data processing, delivery tracking and completion notifications.',
-          'Refactored synchronous Python web services and introduced database connection pooling.',
-          'Introduced Git-based version control and containerized Python services with Docker.',
-          'Worked with dedicated ETL teams and external service stakeholders to stabilize financial data integrations.',
+          'Refactored the Python web service framework to handle requests asynchronously and added database connection pooling.',
+          'Built a reporting queue with asynchronous workers that read transaction records in batches, tracked delivery progress and notified recipients when each report was complete.',
+          'Worked with the ETL and integration teams to resolve data format mismatches and stabilize report delivery across systems.',
+          'Introduced Git to the team’s workflow, containerized Python services and simplified Docker image builds.',
         ],
       },
       {
         title: 'Transaction Analytics',
         bullets: [
-          'Implemented graph-based transaction tracing with breadth-first search and transaction matching rules supplied by the bank.',
-          'Proposed statistical analysis and K-means clustering to identify and rerank suspicious account activity in anti-money laundering investigations. A teammate implemented the experimental models.',
+          'Implemented the bank’s transaction matching rules and used breadth-first search to trace funds across accounts, including transfers that split into multiple payments.',
+          'Proposed using statistical methods and K-means clustering to flag unusual transaction patterns and prioritize accounts for anti-money laundering review. A teammate ran the experiments.',
         ],
       },
     ],
@@ -208,25 +194,30 @@ export const jobs = [
     companyDescription:
       'Fintech startup developing quantitative trading systems.',
     title: 'Machine Learning Engineer, Quantitative Finance',
-    location: 'Tehran, Iran',
+    location: 'Tehran, Tehran Province, Iran',
     employmentType: 'Part-time',
+    arrangement: 'On-site',
     introduction:
-      'I designed and developed FinTorch, a modular Python framework for financial machine learning and quantitative research, with interchangeable feature sets, labels, models, trading strategies and evaluation methods.',
+      'I built a modular pipeline for financial time series research. The pipeline let me vary feature sets, labels and models independently to measure how each change affected forecast quality and trading performance.',
     sections: [
       {
         title: 'Machine Learning',
         bullets: [
-          'Developed PyTorch models using recurrent neural networks, LSTMs and Transformers for financial time-series forecasting.',
-          'Evaluated predictions using precision, recall, F1 and ROC-AUC.',
-          'Supported distributed research workloads across four cloud servers and two local systems.',
+          'Trained recurrent neural networks, including LSTMs, and Transformers in PyTorch to forecast market movements and generate trading signals.',
+          'Measured prediction quality with precision, recall, F1 and AUC.',
+          'Tuned data processing and model retraining for low latency. Used PostgreSQL, Redis and local files with Python’s pickle and shelve.',
+          'Connected four cloud servers and two on-premises machines using pfSense and network routing. Supported research workloads on Linux and Docker.',
         ],
       },
       {
         title: 'Quantitative Finance',
         bullets: [
-          'Implemented vectorized backtesting and trading simulation. Evaluated strategies using the Sharpe ratio, Sortino ratio, profit factor and maximum drawdown.',
-          'Contributed backend functionality to an internal research platform for comparing predictions and trading strategies.',
+          'Built a vectorized backtester with NumPy and pandas and a market simulator that executed strategies against historical data.',
+          'Compared strategies using Sharpe and Sortino ratios, profit factor, win rate and maximum drawdown.',
+          'Contributed to the backend of an internal dashboard for reviewing daily forecasts by asset and comparing strategies.',
+          'FinTorch grew out of trading tools I started in C# in July 2020 and extended to Python that December. In 2023, I packaged the research workflow as FinTorch.',
         ],
+        url: 'https://github.com/SahandNZ/fintorch',
       },
     ],
     stack: [
