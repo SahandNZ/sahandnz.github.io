@@ -3,8 +3,6 @@ export const jobs = [
     date: 'Sep 2026 to Dec 2026',
     company: 'EOSensing',
     showLogo: false,
-    website: 'https://eosensing.com/',
-    linkedin: 'https://www.linkedin.com/company/eosensing/',
     companyDescription:
       'Geospatial research and environmental software solutions',
     title: 'Lead Software Engineer',
@@ -59,7 +57,6 @@ export const jobs = [
   {
     date: 'Mar 2024 to Aug 2026',
     company: 'ChatYar',
-    website: 'https://chatyar.ir',
     companyDescription:
       'Enterprise conversational AI and intelligent automation platform.',
     location: 'Tehran Province, Iran',

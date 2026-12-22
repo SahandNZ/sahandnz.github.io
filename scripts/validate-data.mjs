@@ -157,7 +157,7 @@ for (const job of jobs) {
         position.stack.length,
     )
   }
-  if (job.website) assertUrl(job.website)
+  assert(!('website' in job || 'linkedin' in job))
 }
 for (const collection of projectCollections) {
   assert(collection.title && collection.items.length)
