@@ -48,6 +48,44 @@ const researchEntries = [
     id: 'pyccx',
   },
   {
+    id: 'mtseb',
+    title: 'MTSEB',
+    startYear: 2026,
+    category: 'Benchmark',
+    platform: 'GitHub',
+    publisher: 'Massive Time Series Embedding Benchmark',
+    layoutVariant: 'wide',
+    url: 'https://github.com/mtseb',
+    cta: 'View Project',
+    links: [
+      { label: 'Repository', url: 'https://github.com/mtseb/mtseb' },
+      {
+        label: 'Leaderboard',
+        url: 'https://huggingface.co/spaces/mtseb/leaderboard',
+      },
+    ],
+    description:
+      'I built MTSEB to compare how well frozen models represent time series. Each model turns a series or window into a vector, which a fixed pipeline evaluates for each task.',
+    tags: [
+      'python',
+      'embeddings',
+      'machine-learning',
+      'anomaly-detection',
+      'vector-retrieval',
+    ],
+    details: [
+      {
+        label: 'Tasks',
+        value:
+          'Classification, clustering, regression, anomaly detection, segmentation and retrieval',
+      },
+      {
+        label: 'Run records',
+        value: 'Model, dataset and code revisions, hardware and task scores',
+      },
+    ],
+  },
+  {
     title: 'GeoMind',
     startYear: 2026,
     category: 'Repository',

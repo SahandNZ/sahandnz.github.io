@@ -80,6 +80,7 @@ relativeOrder(projects, [
   'mapcanva',
 ])
 relativeOrder(research, [
+  'mtseb',
   'geomind',
   'gemini',
   'crypto-news-price-momentum-dataset',
