@@ -32,7 +32,7 @@
 #experience .achievement-group {
   margin-top: 18px;
 }
-#experience .achievement-group h4 {
+#experience .achievement-group :is(h4, h5) {
   margin: 0 0 5px;
   font-size: 16px;
   font-weight: 650;
@@ -43,12 +43,12 @@
   #experience .achievement-group {
     margin-top: 16px;
   }
-  #experience .achievement-group h4 {
+  #experience .achievement-group :is(h4, h5) {
     margin-bottom: 4px;
   }
 }
 @media print {
-  #experience .achievement-group h4 {
+  #experience .achievement-group :is(h4, h5) {
     font-size: 9pt;
   }
   #experience .employment-summary,
@@ -59,4 +59,60 @@
   #experience .employment-context {
     font-size: 8pt;
   }
+}
+#experience .company-tenure {
+  text-transform: none;
+}
+#experience .company-tenure span {
+  color: inherit;
+  white-space: nowrap;
+}
+#experience .position-list {
+  --rail: 5px;
+  --indent: clamp(16px, 2vw, 25px);
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+#experience .position {
+  position: relative;
+  display: block;
+  padding-left: var(--indent);
+  font-size: 17px;
+  line-height: 1.4;
+}
+#experience .position:not(:last-child) {
+  padding-bottom: 26px;
+}
+#experience .position:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  left: var(--rail);
+  top: 0.7em;
+  height: 100%;
+  border-left: var(--line);
+}
+#experience .position > h4 {
+  position: relative;
+  display: block;
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+#experience .position > h4::before {
+  content: '';
+  position: absolute;
+  left: calc(var(--rail) - var(--indent) + 0.5px);
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+#experience .position-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 16px;
+  margin-top: 14px;
 }

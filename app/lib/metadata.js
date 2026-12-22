@@ -1,3 +1,4 @@
+import { jobs } from '../data/experience.js'
 import { base, branding, socialPreview, portrait } from '../assets.js'
 import { name, shortName, role, site } from '../data/profile.js'
 import { socialProfiles } from '../data/social.js'
@@ -51,6 +52,15 @@ export const person = {
   jobTitle: role,
   url: site,
   image: new URL(portrait, site).href,
+  worksFor: jobs.flatMap(({ company, website, positions = [] }) =>
+    positions.map(({ title, start, end }) => ({
+      '@type': 'EmployeeRole',
+      roleName: title,
+      startDate: start,
+      endDate: end,
+      worksFor: { '@type': 'Organization', name: company, url: website },
+    })),
+  ),
   alumniOf: { '@type': 'CollegeOrUniversity', name: education.institution },
   knowsAbout: [
     'Backend engineering',

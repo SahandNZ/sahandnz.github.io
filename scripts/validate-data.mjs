@@ -10,7 +10,7 @@ import {
   resume,
   socialPreview,
 } from '../app/assets.js'
-import { jobs } from '../app/data/experience.js'
+import { jobs, positionsOf, positionPeriod } from '../app/data/experience.js'
 import { projectCollections } from '../app/data/projects.js'
 import { research } from '../app/data/research.js'
 import { skills } from '../app/data/skills.js'
@@ -102,7 +102,7 @@ relativeOrder(sections, [
   'references',
 ])
 for (const list of [
-  ...jobs.map(({ stack }) => stack),
+  ...jobs.flatMap(positionsOf).map(({ stack }) => stack),
   ...projects.map(({ technical }) => technical?.tags ?? []),
   ...research.map(({ tags }) => tags),
   ...skills.map(({ items }) => items),
@@ -112,26 +112,51 @@ for (const list of [
     'technology in list',
   )
 }
+assert.deepEqual(
+  jobs
+    .find(({ id }) => id === 'chatyar')
+    .positions.map(({ title, start, end }) => [
+      title,
+      positionPeriod(start, end).range,
+      positionPeriod(start, end).duration,
+    ]),
+  [
+    ['DevOps Engineer', 'Sep 2025 to Aug 2026', '1 yr'],
+    ['AI Engineer', 'Mar 2024 to Aug 2025', '1 yr 6 mos'],
+  ],
+)
+assert.equal(positionPeriod('2024-03', '2026-08').duration, '2 yrs 6 mos')
 for (const job of jobs) {
-  assert(
-    job.company &&
-      job.title &&
-      job.date &&
-      job.location &&
-      job.introduction?.trim() &&
-      job.sections?.length >= 2 &&
-      job.sections.every(
-        ({ title, bullets }) =>
-          title.trim() &&
-          bullets.length &&
-          bullets.every((bullet) =>
-            typeof bullet === 'string'
-              ? bullet.trim()
-              : bullet.some(({ text }) => text.trim()),
-          ),
-      ) &&
-      job.stack.length,
-  )
+  assert(job.company && job.date && job.location)
+  if (job.positions) {
+    assert(job.positions.length >= 2)
+    assert.equal(
+      positionPeriod(job.positions.at(-1).start, job.positions[0].end).range,
+      job.date,
+    )
+    job.positions.forEach(({ start, end }, index) => {
+      assert(start <= end)
+      if (index) assert(end < job.positions[index - 1].start)
+    })
+  }
+  for (const position of positionsOf(job)) {
+    assert(
+      position.title &&
+        position.introduction?.trim() &&
+        position.sections?.length >= 2 &&
+        position.sections.every(
+          ({ title, bullets }) =>
+            title.trim() &&
+            bullets.length &&
+            bullets.every((bullet) =>
+              typeof bullet === 'string'
+                ? bullet.trim()
+                : bullet.some(({ text }) => text.trim()),
+            ),
+        ) &&
+        position.stack.length,
+    )
+  }
   if (job.website) assertUrl(job.website)
 }
 for (const collection of projectCollections) {

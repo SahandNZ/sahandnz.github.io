@@ -23,6 +23,23 @@ function measureLayout() {
     if (!Number.isFinite(a - b) || Math.abs(a - b) > 1)
       errors.push(`${label}: ${a} vs ${b}`)
   }
+  for (const item of all('#experience .position')) {
+    const title = item.querySelector('h4')
+    const marker = getComputedStyle(title, '::before')
+    const line = getComputedStyle(item, '::before')
+    const center = box(title).top + box(title).height / 2
+    near(box(title).top + parseFloat(marker.top), center, 'role marker')
+    if (item.nextElementSibling) {
+      const next = box(item.nextElementSibling.querySelector('h4'))
+      const start = box(item).top + parseFloat(line.top)
+      near(start, center, 'timeline start')
+      near(
+        start + parseFloat(line.height),
+        next.top + next.height / 2,
+        'timeline end',
+      )
+    } else if (line.content !== 'none') errors.push('Trailing timeline')
+  }
   const cards = all('.reference-card')
   if (!cards.length) errors.push('Missing references')
   for (const card of cards) {

@@ -1,4 +1,4 @@
-import { jobs } from '../../data/experience'
+import { jobs, positionPeriod } from '../../data/experience'
 import BrandIcon from '../ui/BrandIcon'
 import TechnologyList from '../shared/TechnologyList'
 import { DateRange } from '../ui/Metadata'
@@ -28,12 +28,23 @@ function ExperienceEntry({ job }) {
     employmentType,
     arrangement,
     stack,
+    positions,
   } = job
+  const tenure =
+    positions && positionPeriod(positions.at(-1).start, positions[0].end)
   return (
     <article>
       <div className="meta">
-        <DateRange range={date} />
-        <TechnologyList items={stack} />
+        {tenure ? (
+          <div className="date company-tenure">
+            {tenure.range} · <span>{tenure.duration}</span>
+          </div>
+        ) : (
+          <>
+            <DateRange range={date} />
+            <TechnologyList items={stack} />
+          </>
+        )}
       </div>
       <div>
         <div className="company-header">
@@ -57,31 +68,67 @@ function ExperienceEntry({ job }) {
           </h3>
           <p className="company-description">{companyDescription}</p>
         </div>
-        <b>{title}</b>
+        {!positions && <b>{title}</b>}
         <p className="employment-context">
           {[employmentType, arrangement, location].filter(Boolean).join(' · ')}
         </p>
-        <ExperienceContent job={job} />
+        {positions ? (
+          <ol className="position-list" aria-label={company + ' positions'}>
+            {positions.map((position) => (
+              <Position key={position.start} position={position} />
+            ))}
+          </ol>
+        ) : (
+          <ExperienceContent job={job} />
+        )}
       </div>
     </article>
   )
 }
 
-function ExperienceContent({ job: { introduction, sections } }) {
+function Position({ position }) {
+  const { range, duration } = positionPeriod(position.start, position.end)
+  return (
+    <li className="position">
+      <h4>{position.title}</h4>
+      <p className="employment-context">
+        {range} · {duration}
+      </p>
+      <ExperienceContent job={position} heading="h5" />
+      <TechnologyList
+        items={position.stack}
+        className="position-stack"
+        label={position.title + ' technologies'}
+      />
+    </li>
+  )
+}
+
+function ExperienceContent({
+  job: { introduction, sections },
+  heading = 'h4',
+}) {
   return (
     <>
       <p className="employment-summary">{introduction}</p>
       {sections.map((group) => (
-        <ExperienceSubsection key={group.title} section={group} />
+        <ExperienceSubsection
+          key={group.title}
+          section={group}
+          heading={heading}
+        />
       ))}
     </>
   )
 }
 
-function ExperienceSubsection({ section: { title, bullets } }) {
+function ExperienceSubsection({
+  section: { title, bullets },
+  heading: Heading,
+}) {
   return (
     <div className="achievement-group">
-      <h4>{title}</h4>
+      <Heading>{title}</Heading>
       <AchievementList items={bullets} />
     </div>
   )
