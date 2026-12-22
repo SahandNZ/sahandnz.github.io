@@ -27,9 +27,11 @@ function ExperienceEntry({ job }) {
     location,
     employmentType,
     arrangement,
-    stack,
     positions,
   } = job
+  const stack = positions
+    ? positions.flatMap((position) => position.stack)
+    : job.stack
   const tenure =
     positions && positionPeriod(positions.at(-1).start, positions[0].end)
   return (
@@ -40,11 +42,9 @@ function ExperienceEntry({ job }) {
             {tenure.range} · <span>{tenure.duration}</span>
           </div>
         ) : (
-          <>
-            <DateRange range={date} />
-            <TechnologyList items={stack} />
-          </>
+          <DateRange range={date} />
         )}
+        <TechnologyList items={stack} />
       </div>
       <div>
         <div className="company-header">
@@ -95,11 +95,6 @@ function Position({ position }) {
         {range} · {duration}
       </p>
       <ExperienceContent job={position} heading="h5" />
-      <TechnologyList
-        items={position.stack}
-        className="position-stack"
-        label={position.title + ' technologies'}
-      />
     </li>
   )
 }
