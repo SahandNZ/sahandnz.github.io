@@ -73,7 +73,7 @@ export function ResearchCard({ entry }) {
 export function Research() {
   return (
     <Section id="research">
-      <p>Python packages, public datasets, and research software.</p>
+      <p>Software projects, public datasets and research tools.</p>
       <div className="research-grid">
         {research.map((entry) => (
           <ResearchCard key={entry.id} entry={entry} />

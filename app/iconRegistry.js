@@ -58,6 +58,7 @@ const canonicalIcons = {
 const aliases = {
   'Anthropic Claude API': 'Claude API',
   'GitLab CI/CD': 'GitLab CI',
+  'C++ (earlier experience)': 'C++',
   'C# (earlier experience)': 'C#',
   'Time Series Forecasting': 'Time-Series Forecasting',
   GCP: 'Google Cloud Platform',

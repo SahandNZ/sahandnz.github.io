@@ -177,6 +177,27 @@ const researchEntries = [
     ],
     id: 'crypto-news-price-momentum-dataset',
   },
+  {
+    id: 'atari-pilot',
+    title: 'Atari Pilot',
+    startYear: 2019,
+    category: 'Academic Project',
+    platform: 'GitHub',
+    publisher: 'SahandNZ/atari-pilot',
+    layoutVariant: 'wide',
+    url: 'https://github.com/SahandNZ/atari-pilot',
+    cta: 'View Repository',
+    description:
+      'A C++ and SDL2 remake of the arcade game my team built in our first semester at Iran University of Science and Technology. Players steer through a moving corridor and shoot approaching aircraft.',
+    tags: ['cpp', 'sdl2', 'cmake'],
+    details: [
+      { label: 'Game loop', value: 'Keyboard input, movement and rendering' },
+      {
+        label: 'Gameplay',
+        value: 'Scrolling walls, collision detection, scoring and lives',
+      },
+    ],
+  },
 ]
 
 // Preserve source order for equal years across all resource types.

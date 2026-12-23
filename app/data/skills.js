@@ -3,6 +3,7 @@ export const skills = [
     label: 'Languages & Frameworks',
     items: [
       'python',
+      { id: 'cpp', label: 'C++ (earlier experience)' },
       { id: 'csharp', label: 'C# (earlier experience)' },
       'bash',
       'typescript',

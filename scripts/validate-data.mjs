@@ -86,6 +86,7 @@ relativeOrder(research, [
   'crypto-news-price-momentum-dataset',
   'pyccx',
   'fintorch',
+  'atari-pilot',
 ])
 relativeOrder(references, [
   'masoud-mahdianpari',

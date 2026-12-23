@@ -94,6 +94,9 @@ export const technologies = {
     name: 'CDN',
     icon: 'network',
   },
+  cpp: { name: 'C++', icon: 'cplusplus' },
+  cmake: { name: 'CMake', icon: 'cmake' },
+  sdl2: { name: 'SDL2', icon: 'sdl' },
   csharp: {
     name: 'C#',
     icon: 'csharp',

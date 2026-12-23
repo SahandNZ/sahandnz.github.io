@@ -25,3 +25,5 @@ Keep SVG view boxes intact. For raster-only sources, use a small lossless WebP w
 - Oracle Database uses the monochrome Simple Icons Oracle mark. IBM Db2 uses the existing neutral Lucide database pictogram.
 
 - C# uses the [Devicon monochrome C# mark](https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-plain.svg) with currentColor and the original view box. The MIT license is included.
+
+- C++ and CMake use Simple Icons 13.21.0. SDL2 uses the [Devicon monochrome SDL mark](https://github.com/devicons/devicon/blob/master/icons/sdl/sdl-plain.svg) under the included MIT license.
